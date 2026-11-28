@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:Pictorium:version:1.28.6",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Pictorium إلى الإصدار 1.28.6",
+      "en": "Pictorium updated to version 1.28.6"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.28.5 إلى 1.28.6.",
+      "en": "Updated from version 1.28.5 to 1.28.6."
+    },
+    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "publishedAt": "2026-11-28T21:00:10.269456Z",
+    "expiresAt": "2026-11-29T21:00:10.269456Z"
+  },
+  {
+    "id": "addon:RosettaSubs:version:1.1.4",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث RosettaSubs إلى الإصدار 1.1.4",
+      "en": "RosettaSubs updated to version 1.1.4"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.0.0 إلى 1.1.4.",
+      "en": "Updated from version 1.0.0 to 1.1.4."
+    },
+    "url": "https://rosettasubs.onrender.com/manifest.json",
+    "publishedAt": "2026-11-28T21:00:10.269456Z",
+    "expiresAt": "2026-11-29T21:00:10.269456Z"
+  },
+  {
     "id": "addon:CinemaBox:version:2.1.9",
     "type": "addon",
     "title": {
