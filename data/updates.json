@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:Pictorium:version:1.28.8",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Pictorium إلى الإصدار 1.28.8",
+      "en": "Pictorium updated to version 1.28.8"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.28.6 إلى 1.28.8.",
+      "en": "Updated from version 1.28.6 to 1.28.8."
+    },
+    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "publishedAt": "2026-11-29T18:46:30.021207Z",
+    "expiresAt": "2026-11-30T18:46:30.021207Z"
+  },
+  {
+    "id": "addon:RosettaSubs:version:1.1.5",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث RosettaSubs إلى الإصدار 1.1.5",
+      "en": "RosettaSubs updated to version 1.1.5"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.1.4 إلى 1.1.5.",
+      "en": "Updated from version 1.1.4 to 1.1.5."
+    },
+    "url": "https://rosettasubs.onrender.com/manifest.json",
+    "publishedAt": "2026-11-29T18:46:30.021207Z",
+    "expiresAt": "2026-11-30T18:46:30.021207Z"
+  },
+  {
     "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.4",
     "type": "app",
     "title": {
@@ -118,20 +148,5 @@
     "url": "https://rosettasubs.onrender.com/manifest.json",
     "publishedAt": "2026-11-28T21:00:10.269456Z",
     "expiresAt": "2026-11-29T21:00:10.269456Z"
-  },
-  {
-    "id": "addon:CinemaBox:version:2.1.9",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث CinemaBox إلى الإصدار 2.1.9",
-      "en": "CinemaBox updated to version 2.1.9"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.1.8 إلى 2.1.9.",
-      "en": "Updated from version 2.1.8 to 2.1.9."
-    },
-    "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
-    "publishedAt": "2026-11-28T13:06:48.717198Z",
-    "expiresAt": "2026-11-29T13:06:48.717198Z"
   }
 ]
