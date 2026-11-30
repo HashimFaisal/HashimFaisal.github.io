@@ -514,5 +514,25 @@
     "source_url": "https://rosettasubs.onrender.com/manifest.json",
     "old_version": "1.1.4",
     "new_version": "1.1.5"
+  },
+  {
+    "date": "2026-11-30T09:41:57.554531+00:00",
+    "type": "version",
+    "title": "تحديث إصدار CinemaBox",
+    "detail": "من 2.1.9 إلى 2.4.0.",
+    "source": "CinemaBox",
+    "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+    "old_version": "2.1.9",
+    "new_version": "2.4.0"
+  },
+  {
+    "date": "2026-11-30T09:41:57.554531+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Rodrigo's Catalog",
+    "detail": "من 1.20261123.0901 إلى 1.20261130.0901.",
+    "source": "Rodrigo's Catalog",
+    "source_url": "https://digok.github.io/nuvio-catalog/manifest.json",
+    "old_version": "1.20261123.0901",
+    "new_version": "1.20261130.0901"
   }
 ]
