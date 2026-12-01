@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:CinemaBox:version:2.6.3",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث CinemaBox إلى الإصدار 2.6.3",
+      "en": "CinemaBox updated to version 2.6.3"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.4.0 إلى 2.6.3.",
+      "en": "Updated from version 2.4.0 to 2.6.3."
+    },
+    "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+    "publishedAt": "2026-12-01T11:42:24.870357Z",
+    "expiresAt": "2026-12-02T11:42:24.870357Z"
+  },
+  {
+    "id": "addon:StremList:version:2.21.2",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.21.2",
+      "en": "StremList updated to version 2.21.2"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.21.1 إلى 2.21.2.",
+      "en": "Updated from version 2.21.1 to 2.21.2."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-01T11:42:24.870357Z",
+    "expiresAt": "2026-12-02T11:42:24.870357Z"
+  },
+  {
     "id": "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.1.9",
     "type": "app",
     "title": {
@@ -43,35 +73,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-11-30T22:58:45.384757Z",
     "expiresAt": "2026-12-01T22:58:45.384757Z"
-  },
-  {
-    "id": "addon:CinemaBox:version:2.4.0",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث CinemaBox إلى الإصدار 2.4.0",
-      "en": "CinemaBox updated to version 2.4.0"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.1.9 إلى 2.4.0.",
-      "en": "Updated from version 2.1.9 to 2.4.0."
-    },
-    "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
-    "publishedAt": "2026-11-30T09:41:57.554531Z",
-    "expiresAt": "2026-12-01T09:41:57.554531Z"
-  },
-  {
-    "id": "addon:Rodrigo's Catalog:version:1.20261130.0901",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث Rodrigo's Catalog إلى الإصدار 1.20261130.0901",
-      "en": "Rodrigo's Catalog updated to version 1.20261130.0901"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.20261123.0901 إلى 1.20261130.0901.",
-      "en": "Updated from version 1.20261123.0901 to 1.20261130.0901."
-    },
-    "url": "https://digok.github.io/nuvio-catalog/manifest.json",
-    "publishedAt": "2026-11-30T09:41:57.554531Z",
-    "expiresAt": "2026-12-01T09:41:57.554531Z"
   }
 ]

@@ -554,5 +554,25 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.20.0",
     "new_version": "2.21.1"
+  },
+  {
+    "date": "2026-12-01T11:42:24.870357+00:00",
+    "type": "version",
+    "title": "تحديث إصدار CinemaBox",
+    "detail": "من 2.4.0 إلى 2.6.3.",
+    "source": "CinemaBox",
+    "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+    "old_version": "2.4.0",
+    "new_version": "2.6.3"
+  },
+  {
+    "date": "2026-12-01T11:42:24.870357+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.21.1 إلى 2.21.2.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.21.1",
+    "new_version": "2.21.2"
   }
 ]
