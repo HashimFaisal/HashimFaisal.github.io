@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.1.9",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق NuvioCodeineXO: v6.1.9",
+      "en": "New NuvioCodeineXO app release: v6.1.9"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من NuvioCodeineXO برقم v6.1.9. اضغط للتفاصيل.",
+      "en": "A new NuvioCodeineXO release (v6.1.9) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/tag/v6.1.9",
+    "publishedAt": "2026-12-01T02:12:59.402703Z",
+    "expiresAt": "2026-12-02T02:12:59.402703Z"
+  },
+  {
     "id": "addon:Pictorium:version:1.28.9",
     "type": "addon",
     "title": {
