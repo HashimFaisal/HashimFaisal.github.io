@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T11:42:24.869573+00:00",
+  "checked_at": "2026-12-02T09:32:13.530883+00:00",
   "ok": true,
   "passed": 73,
   "total": 73,
@@ -1721,34 +1721,11 @@
     }
   ],
   "change_summary": {
-    "count": 2,
-    "by_type": {
-      "version": 2
-    },
-    "events": [
-      {
-        "date": "2026-12-01T11:42:24.870357+00:00",
-        "type": "version",
-        "title": "تحديث إصدار CinemaBox",
-        "detail": "من 2.4.0 إلى 2.6.3.",
-        "source": "CinemaBox",
-        "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
-        "old_version": "2.4.0",
-        "new_version": "2.6.3"
-      },
-      {
-        "date": "2026-12-01T11:42:24.870357+00:00",
-        "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.21.1 إلى 2.21.2.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.21.1",
-        "new_version": "2.21.2"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 2,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "healthy",
     "alert_count": 0,
