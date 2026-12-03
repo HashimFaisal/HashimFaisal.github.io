@@ -574,5 +574,45 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.21.1",
     "new_version": "2.21.2"
+  },
+  {
+    "date": "2026-12-03T12:02:31.636992+00:00",
+    "type": "version",
+    "title": "تحديث إصدار CinemaBox",
+    "detail": "من 2.6.3 إلى 2.6.5.",
+    "source": "CinemaBox",
+    "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+    "old_version": "2.6.3",
+    "new_version": "2.6.5"
+  },
+  {
+    "date": "2026-12-03T12:02:31.636992+00:00",
+    "type": "version",
+    "title": "تحديث إصدار RosettaSubs",
+    "detail": "من 1.1.5 إلى 1.1.6.",
+    "source": "RosettaSubs",
+    "source_url": "https://rosettasubs.onrender.com/manifest.json",
+    "old_version": "1.1.5",
+    "new_version": "1.1.6"
+  },
+  {
+    "date": "2026-12-03T12:02:31.636992+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Subtitles: Extended",
+    "detail": "من 0.28.0 إلى 0.28.2.",
+    "source": "Subtitles: Extended",
+    "source_url": "https://popcorn-notes.lsoares.workers.dev/manifest.json",
+    "old_version": "0.28.0",
+    "new_version": "0.28.2"
+  },
+  {
+    "date": "2026-12-03T12:02:31.636992+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.21.2 إلى 2.22.0.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.21.2",
+    "new_version": "2.22.0"
   }
 ]
