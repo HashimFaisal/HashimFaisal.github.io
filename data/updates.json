@@ -1,5 +1,65 @@
 [
   {
+    "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.5",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Mobile: 1.1.0-beta.5",
+      "en": "New Nuvio Mobile app release: 1.1.0-beta.5"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Mobile برقم 1.1.0-beta.5. اضغط للتفاصيل.",
+      "en": "A new Nuvio Mobile release (1.1.0-beta.5) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.5",
+    "publishedAt": "2026-12-04T19:07:58.317792Z",
+    "expiresAt": "2026-12-05T19:07:58.317792Z"
+  },
+  {
+    "id": "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.5",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Mobile for iOS: 1.1.0-beta.5",
+      "en": "New Nuvio Mobile for iOS app release: 1.1.0-beta.5"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Mobile for iOS برقم 1.1.0-beta.5. اضغط للتفاصيل.",
+      "en": "A new Nuvio Mobile for iOS release (1.1.0-beta.5) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.5",
+    "publishedAt": "2026-12-04T19:07:58.317792Z",
+    "expiresAt": "2026-12-05T19:07:58.317792Z"
+  },
+  {
+    "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.5",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio TV: 1.2.0-beta.5",
+      "en": "New Nuvio TV app release: 1.2.0-beta.5"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio TV برقم 1.2.0-beta.5. اضغط للتفاصيل.",
+      "en": "A new Nuvio TV release (1.2.0-beta.5) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.5",
+    "publishedAt": "2026-12-04T19:07:58.317792Z",
+    "expiresAt": "2026-12-05T19:07:58.317792Z"
+  },
+  {
+    "id": "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.0-lite",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق NuvioTV-Lite: v2.5.0-lite",
+      "en": "New NuvioTV-Lite app release: v2.5.0-lite"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من NuvioTV-Lite برقم v2.5.0-lite. اضغط للتفاصيل.",
+      "en": "A new NuvioTV-Lite release (v2.5.0-lite) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/hackerslash/NuvioTV-Lite/releases/tag/v2.5.0-lite",
+    "publishedAt": "2026-12-04T19:07:58.317792Z",
+    "expiresAt": "2026-12-05T19:07:58.317792Z"
+  },
+  {
     "id": "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.0",
     "type": "app",
     "title": {
