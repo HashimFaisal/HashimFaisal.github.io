@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T07:51:03.705682+00:00",
+  "checked_at": "2026-12-04T16:48:25.264945+00:00",
   "ok": true,
   "passed": 73,
   "total": 73,
@@ -379,10 +379,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/download/v6.1.9/NuvioCodeineXO-v6.1.9.exe",
+        "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/download/v6.2.0/NuvioCodeineXO-v6.2.0.exe",
         "card": "NuvioCodeineXO",
         "label": "تنزيل Windows · EXE",
-        "tag": "v6.1.9",
+        "tag": "v6.2.0",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -1341,10 +1341,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/download/v6.1.9/NuvioCodeineXO-v6.1.9.exe",
+      "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/download/v6.2.0/NuvioCodeineXO-v6.2.0.exe",
       "card": "NuvioCodeineXO",
       "label": "تنزيل Windows · EXE",
-      "tag": "v6.1.9",
+      "tag": "v6.2.0",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1721,34 +1721,11 @@
     }
   ],
   "change_summary": {
-    "count": 2,
-    "by_type": {
-      "version": 2
-    },
-    "events": [
-      {
-        "date": "2026-12-04T07:51:03.706330+00:00",
-        "type": "version",
-        "title": "تحديث إصدار Subtitles: Extended",
-        "detail": "من 0.28.2 إلى 0.28.4.",
-        "source": "Subtitles: Extended",
-        "source_url": "https://popcorn-notes.lsoares.workers.dev/manifest.json",
-        "old_version": "0.28.2",
-        "new_version": "0.28.4"
-      },
-      {
-        "date": "2026-12-04T07:51:03.706330+00:00",
-        "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.22.0 إلى 2.23.2.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.22.0",
-        "new_version": "2.23.2"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 2,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "healthy",
     "alert_count": 0,
