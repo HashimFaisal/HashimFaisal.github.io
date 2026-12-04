@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:Subtitles: Extended:version:0.28.4",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Subtitles: Extended إلى الإصدار 0.28.4",
+      "en": "Subtitles: Extended updated to version 0.28.4"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 0.28.2 إلى 0.28.4.",
+      "en": "Updated from version 0.28.2 to 0.28.4."
+    },
+    "url": "https://popcorn-notes.lsoares.workers.dev/manifest.json",
+    "publishedAt": "2026-12-04T07:51:03.706330Z",
+    "expiresAt": "2026-12-05T07:51:03.706330Z"
+  },
+  {
+    "id": "addon:StremList:version:2.23.2",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.23.2",
+      "en": "StremList updated to version 2.23.2"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.22.0 إلى 2.23.2.",
+      "en": "Updated from version 2.22.0 to 2.23.2."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-04T07:51:03.706330Z",
+    "expiresAt": "2026-12-05T07:51:03.706330Z"
+  },
+  {
     "id": "addon:CinemaBox:version:2.6.5",
     "type": "addon",
     "title": {

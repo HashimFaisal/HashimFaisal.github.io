@@ -614,5 +614,25 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.21.2",
     "new_version": "2.22.0"
+  },
+  {
+    "date": "2026-12-04T07:51:03.706330+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Subtitles: Extended",
+    "detail": "من 0.28.2 إلى 0.28.4.",
+    "source": "Subtitles: Extended",
+    "source_url": "https://popcorn-notes.lsoares.workers.dev/manifest.json",
+    "old_version": "0.28.2",
+    "new_version": "0.28.4"
+  },
+  {
+    "date": "2026-12-04T07:51:03.706330+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.22.0 إلى 2.23.2.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.22.0",
+    "new_version": "2.23.2"
   }
 ]
