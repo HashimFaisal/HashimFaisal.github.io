@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.5",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.5",
+      "en": "New Nuvio Enhanced app release: 1.1.0-beta.5"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.5. اضغط للتفاصيل.",
+      "en": "A new Nuvio Enhanced release (1.1.0-beta.5) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.5",
+    "publishedAt": "2026-12-05T10:45:38.701326Z",
+    "expiresAt": "2026-12-06T10:45:38.701326Z"
+  },
+  {
     "id": "addon:Pictorium:version:1.29.0",
     "type": "addon",
     "title": {
@@ -88,50 +103,5 @@
     "url": "https://github.com/hackerslash/NuvioTV-Lite/releases/tag/v2.5.0-lite",
     "publishedAt": "2026-12-04T19:07:58.317792Z",
     "expiresAt": "2026-12-05T19:07:58.317792Z"
-  },
-  {
-    "id": "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.0",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق NuvioCodeineXO: v6.2.0",
-      "en": "New NuvioCodeineXO app release: v6.2.0"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من NuvioCodeineXO برقم v6.2.0. اضغط للتفاصيل.",
-      "en": "A new NuvioCodeineXO release (v6.2.0) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/tag/v6.2.0",
-    "publishedAt": "2026-12-04T09:43:37.372629Z",
-    "expiresAt": "2026-12-05T09:43:37.372629Z"
-  },
-  {
-    "id": "addon:Subtitles: Extended:version:0.28.4",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث Subtitles: Extended إلى الإصدار 0.28.4",
-      "en": "Subtitles: Extended updated to version 0.28.4"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 0.28.2 إلى 0.28.4.",
-      "en": "Updated from version 0.28.2 to 0.28.4."
-    },
-    "url": "https://popcorn-notes.lsoares.workers.dev/manifest.json",
-    "publishedAt": "2026-12-04T07:51:03.706330Z",
-    "expiresAt": "2026-12-05T07:51:03.706330Z"
-  },
-  {
-    "id": "addon:StremList:version:2.23.2",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.23.2",
-      "en": "StremList updated to version 2.23.2"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.22.0 إلى 2.23.2.",
-      "en": "Updated from version 2.22.0 to 2.23.2."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-04T07:51:03.706330Z",
-    "expiresAt": "2026-12-05T07:51:03.706330Z"
   }
 ]
