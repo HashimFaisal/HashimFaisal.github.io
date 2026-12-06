@@ -28,20 +28,5 @@
     "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
     "publishedAt": "2026-12-05T21:58:43.693606Z",
     "expiresAt": "2026-12-06T21:58:43.693606Z"
-  },
-  {
-    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.5",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.5",
-      "en": "New Nuvio Enhanced app release: 1.1.0-beta.5"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.5. اضغط للتفاصيل.",
-      "en": "A new Nuvio Enhanced release (1.1.0-beta.5) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.5",
-    "publishedAt": "2026-12-05T10:45:38.701326Z",
-    "expiresAt": "2026-12-06T10:45:38.701326Z"
   }
 ]
