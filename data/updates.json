@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:Pictorium:version:1.29.3",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Pictorium إلى الإصدار 1.29.3",
+      "en": "Pictorium updated to version 1.29.3"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.29.1 إلى 1.29.3.",
+      "en": "Updated from version 1.29.1 to 1.29.3."
+    },
+    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "publishedAt": "2026-12-06T20:24:44.618284Z",
+    "expiresAt": "2026-12-07T20:24:44.618284Z"
+  },
+  {
     "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.5",
     "type": "app",
     "title": {
