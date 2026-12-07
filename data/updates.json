@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:Rodrigo's Catalog:version:1.20261207.0900",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Rodrigo's Catalog إلى الإصدار 1.20261207.0900",
+      "en": "Rodrigo's Catalog updated to version 1.20261207.0900"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.20261130.0901 إلى 1.20261207.0900.",
+      "en": "Updated from version 1.20261130.0901 to 1.20261207.0900."
+    },
+    "url": "https://digok.github.io/nuvio-catalog/manifest.json",
+    "publishedAt": "2026-12-07T11:10:16.630672Z",
+    "expiresAt": "2026-12-08T11:10:16.630672Z"
+  },
+  {
     "id": "addon:Pictorium:version:1.29.3",
     "type": "addon",
     "title": {

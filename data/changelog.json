@@ -675,5 +675,15 @@
     "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
     "old_version": "1.29.1",
     "new_version": "1.29.3"
+  },
+  {
+    "date": "2026-12-07T11:10:16.630672+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Rodrigo's Catalog",
+    "detail": "من 1.20261130.0901 إلى 1.20261207.0900.",
+    "source": "Rodrigo's Catalog",
+    "source_url": "https://digok.github.io/nuvio-catalog/manifest.json",
+    "old_version": "1.20261130.0901",
+    "new_version": "1.20261207.0900"
   }
 ]
