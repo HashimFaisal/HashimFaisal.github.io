@@ -22,6 +22,53 @@ Nuvio Control Center is an independent project that organizes useful resources f
 
 The projects and add-ons listed here are independent community resources and are not official Nuvio products unless explicitly stated by their maintainers.
 
+## Live website
+
+**[https://hashimfaisal.github.io/](https://hashimfaisal.github.io/)**
+
+The site is a static page on GitHub Pages. Every merge to `main` deploys automatically. It works on phones, tablets, computers, and TV browsers, and it supports Arabic (default) and English. Use the language button in the header to switch.
+
+## How to use
+
+1. **Download Nuvio.** Open **Download Center**, pick your device (Mobile, TV, or Computer), and download the matching build. Most modern phones use **ARM64**. Use ARMv7 for older devices and x86 for emulators.
+2. **Choose an add-on.** Open **Add-on Library** and use the category filters (Streaming Sources, Catalogs, Subtitles, Ratings & Metadata) or the search box.
+3. **Install it in Nuvio.** Tap **Install in Nuvio** to open the app directly. The Manifest link is copied at the same time. You can also copy the Manifest link and paste it in Nuvio under **Settings → Add-ons**. Some add-ons need setup first. Open the setup page, create your configuration, then install the generated link.
+4. **Stay up to date.** **System Status** shows automatic health-check results. **Changelog** lists every new add-on, version update, and status change. It has type filters and loads more entries on demand.
+
+### Sections
+
+| Section | What it is for |
+|---|---|
+| **Add-on Library** | Every listed add-on with its description, live status, version, and install or copy actions. |
+| **Download Center** | Official and community Nuvio builds, grouped by device, linking to the original release files. |
+| **System Status** | Results of the automated checks: healthy and unavailable sources, latest release, last check time. |
+| **Changelog** | Dated history of additions, version updates, and status changes, with filters. |
+| **Support & Contact** | Report a problem or suggest an add-on through GitHub issues. |
+| **Site guide** | The home page section that explains the site, the four steps above, and common questions. |
+
+### Shortcuts
+
+- **Quick search:** press `Ctrl K` (`⌘ K` on Mac) or `/`, or tap the search button on phones. It finds any section, add-on, or Nuvio edition and can copy a Manifest link directly.
+- **Section bar:** inside any section, the bar at the top switches between sections. The bottom of each section has previous, next, and back-to-top links.
+- **TV remotes:** the arrow keys move between buttons and cards, and Enter opens them.
+
+<div dir="rtl">
+
+### طريقة الاستخدام (بالعربي)
+
+رابط الموقع: **[hashimfaisal.github.io](https://hashimfaisal.github.io/)**
+
+1. **نزّل التطبيق:** افتح **مركز التنزيلات** واختر جهازك (موبايل، تلفاز، كمبيوتر) ثم نزّل النسخة المناسبة. معظم الهواتف الحديثة تستخدم ARM64.
+2. **اختر إضافة:** من **مكتبة الإضافات**، استخدم التصنيفات أو البحث.
+3. **ثبّتها:** اضغط **تثبيت في Nuvio** لفتح التطبيق مباشرة، ويُنسخ رابط Manifest بنفس الوقت. أو الصق الرابط يدوياً في Nuvio من **الإعدادات ← الإضافات**.
+4. **تابع التحديثات:** **حالة النظام** تعرض نتائج الفحص التلقائي، و**سجل التغييرات** يعرض كل جديد مع فلاتر حسب النوع.
+
+للبحث السريع اضغط `Ctrl K` أو `/`. وداخل أي قسم يوجد شريط بالأعلى للتنقل بين الأقسام.
+
+</div>
+
+The site is a guide only. It does not host media or app files. Every link points to the original developers' sources, and add-ons should be used in line with local laws.
+
 ## Resource categories
 
 | Category | Purpose |
@@ -61,8 +108,11 @@ A successful endpoint check confirms that the tested URL responded as expected a
 ├── index.html
 ├── app.js
 ├── premium-ui.js
+├── nebula-ui.js        # starfield, quick search, section bar, guide links, TV navigation
 ├── style.css
 ├── premium-ui.css
+├── nebula-ui.css
+├── assets/
 ├── data/
 │   ├── status.json
 │   ├── changelog.json
@@ -89,6 +139,8 @@ To run the syntax checks locally:
 ```bash
 node --check app.js
 node --check premium-ui.js
+node --check nebula-ui.js
+python3 scripts/validate_site.py
 python -m py_compile scripts/check_links.py
 ```
 
