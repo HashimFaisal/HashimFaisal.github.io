@@ -113,3 +113,6 @@ python -m py_compile scripts/check_links.py
 - [Contact the maintainer on GitHub](https://github.com/HashimFaisal)
 
 When reporting an issue, include the affected add-on, what you expected to happen, what happened instead, and the steps to reproduce it. Do not include passwords, API tokens, or other private credentials.
+
+<!-- GITCOMMENT:START -->
+<!-- GITCOMMENT:END -->
