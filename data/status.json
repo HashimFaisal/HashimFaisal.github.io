@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-07T12:53:12.686832+00:00",
+  "checked_at": "2026-12-07T13:03:09.402763+00:00",
   "ok": true,
-  "passed": 73,
-  "total": 73,
+  "passed": 96,
+  "total": 96,
   "manifest_coverage": {
-    "configured": 27,
-    "healthy": 27,
+    "configured": 50,
+    "healthy": 50,
     "failed": 0
   },
   "source_retrieval": {
@@ -1045,6 +1045,305 @@
       "recommended_action": "No action required."
     },
     {
+      "name": "Radios",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.0.0",
+      "manifest_id": "org.radios",
+      "url": "https://1fe84bc728af-stremio-radios.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Peario",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.1.0",
+      "manifest_id": "community.peario",
+      "url": "https://addon.peario.xyz/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Streaming Catalogs",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.1.1",
+      "manifest_id": "pw.ers.netflix-catalog",
+      "url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Rotten Tomatoes",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.0.9",
+      "manifest_id": "pw.ers.rottentomatoes",
+      "url": "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "IMDB Catalogs",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.0.5",
+      "manifest_id": "org.imdbcatalogs",
+      "url": "https://1fe84bc728af-imdb-catalogs.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Best of IMDb",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.1.0",
+      "manifest_id": "community.coisan.best-of-imdb",
+      "url": "https://bestofimdb.netlify.app/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "TMDB Collections",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "2.2.1",
+      "manifest_id": "org.stremio.tmdbcollections",
+      "url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Animes' season",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.21.1",
+      "manifest_id": "animes-season-addon",
+      "url": "https://victorgveloso.github.io/animes-season-addon/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "MCU Timeline – Official Chronology",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "3.3.0",
+      "manifest_id": "com.freakforest.mcutimeline",
+      "url": "https://0f9587522331-mcu-timeline-stremio-addon.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "DC Timeline",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "3.2.0",
+      "manifest_id": "community.dc.timeline.catalog",
+      "url": "https://dc-timeline-stremio.onrender.com/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Christmas Movies",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.0.0",
+      "manifest_id": "org.stremio.cinemeta-catalogs-christmaspopular",
+      "url": "https://cinemeta-catalogs.strem.io/christmaspopular/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "AIOCatalogs",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.5.1",
+      "manifest_id": "community.aiocatalogs.default",
+      "url": "https://aio.pantelx.com/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Watch Atlas",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.0.0",
+      "manifest_id": "community.watchatlas",
+      "url": "https://watch-atlas.pages.dev/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "OTTCatalog",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.0.1",
+      "manifest_id": "community.OTTCatalog",
+      "url": "https://5c338d22c948-ott-catalog.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Digital Release Radar",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.2.0",
+      "manifest_id": "uk.yoshevbot.release-notifier.radar",
+      "url": "https://release-notifier.yoshevbot.uk/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "TMDB Dice",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.0.3",
+      "manifest_id": "community.tmdbdice",
+      "url": "https://tmdb-dice.stremio.homes/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "SubSync",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.2.0",
+      "manifest_id": "community.subsync",
+      "url": "https://aa70b04b669d-subsync.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Trakt Tv",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.2.7",
+      "manifest_id": "community.trakt-tv",
+      "url": "https://2ecbbd610840-trakt.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Better Metadata",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.1.8",
+      "manifest_id": "com.bettermetadata.addon",
+      "url": "https://addon.bettermetadata.com/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Made By",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.1.0",
+      "manifest_id": "com.zorak.madeby",
+      "url": "https://addons.zrk.app/made-by/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Watch Next",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.0.1",
+      "manifest_id": "community.watch.next",
+      "url": "https://099757617587-watch-next.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "DoesTheDogDie (Jump Scares)",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.0.1",
+      "manifest_id": "org.stremio.doesTheDogDie",
+      "url": "https://a00f518e60ff-doesthedogdie.baby-beamup.club/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
+      "name": "Discussio",
+      "type": "manifest",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.4.0",
+      "manifest_id": "com.discussio",
+      "url": "https://discussio.elfhosted.com/manifest.json",
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
+    },
+    {
       "name": "Posters+",
       "type": "setup",
       "ok": true,
@@ -1721,11 +2020,221 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 23,
+    "by_type": {
+      "added": 23
+    },
+    "events": [
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Radios",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Radios",
+        "source_url": "https://1fe84bc728af-stremio-radios.baby-beamup.club/manifest.json",
+        "new_version": "1.0.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Peario",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Peario",
+        "source_url": "https://addon.peario.xyz/manifest.json",
+        "new_version": "0.1.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Streaming Catalogs",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Streaming Catalogs",
+        "source_url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+        "new_version": "1.1.1"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Rotten Tomatoes",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Rotten Tomatoes",
+        "source_url": "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json",
+        "new_version": "1.0.9"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: IMDB Catalogs",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "IMDB Catalogs",
+        "source_url": "https://1fe84bc728af-imdb-catalogs.baby-beamup.club/manifest.json",
+        "new_version": "0.0.5"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Best of IMDb",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Best of IMDb",
+        "source_url": "https://bestofimdb.netlify.app/manifest.json",
+        "new_version": "1.1.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: TMDB Collections",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "TMDB Collections",
+        "source_url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
+        "new_version": "2.2.1"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Animes' season",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Animes' season",
+        "source_url": "https://victorgveloso.github.io/animes-season-addon/manifest.json",
+        "new_version": "1.21.1"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: MCU Timeline – Official Chronology",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "MCU Timeline – Official Chronology",
+        "source_url": "https://0f9587522331-mcu-timeline-stremio-addon.baby-beamup.club/manifest.json",
+        "new_version": "3.3.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: DC Timeline",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "DC Timeline",
+        "source_url": "https://dc-timeline-stremio.onrender.com/manifest.json",
+        "new_version": "3.2.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Christmas Movies",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Christmas Movies",
+        "source_url": "https://cinemeta-catalogs.strem.io/christmaspopular/manifest.json",
+        "new_version": "1.0.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: AIOCatalogs",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "AIOCatalogs",
+        "source_url": "https://aio.pantelx.com/manifest.json",
+        "new_version": "1.5.1"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Watch Atlas",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Watch Atlas",
+        "source_url": "https://watch-atlas.pages.dev/manifest.json",
+        "new_version": "1.0.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: OTTCatalog",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "OTTCatalog",
+        "source_url": "https://5c338d22c948-ott-catalog.baby-beamup.club/manifest.json",
+        "new_version": "0.0.1"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Digital Release Radar",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Digital Release Radar",
+        "source_url": "https://release-notifier.yoshevbot.uk/manifest.json",
+        "new_version": "1.2.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: TMDB Dice",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "TMDB Dice",
+        "source_url": "https://tmdb-dice.stremio.homes/manifest.json",
+        "new_version": "0.0.3"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: SubSync",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "SubSync",
+        "source_url": "https://aa70b04b669d-subsync.baby-beamup.club/manifest.json",
+        "new_version": "0.2.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Trakt Tv",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Trakt Tv",
+        "source_url": "https://2ecbbd610840-trakt.baby-beamup.club/manifest.json",
+        "new_version": "0.2.7"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Better Metadata",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Better Metadata",
+        "source_url": "https://addon.bettermetadata.com/manifest.json",
+        "new_version": "0.1.8"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Made By",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Made By",
+        "source_url": "https://addons.zrk.app/made-by/manifest.json",
+        "new_version": "1.1.0"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Watch Next",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Watch Next",
+        "source_url": "https://099757617587-watch-next.baby-beamup.club/manifest.json",
+        "new_version": "0.0.1"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: DoesTheDogDie (Jump Scares)",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "DoesTheDogDie (Jump Scares)",
+        "source_url": "https://a00f518e60ff-doesthedogdie.baby-beamup.club/manifest.json",
+        "new_version": "1.0.1"
+      },
+      {
+        "date": "2026-12-07T13:03:09.403339+00:00",
+        "type": "added",
+        "title": "إضافة مصدر جديد: Discussio",
+        "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
+        "source": "Discussio",
+        "source_url": "https://discussio.elfhosted.com/manifest.json",
+        "new_version": "1.4.0"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 23,
   "proactive_monitoring": {
     "status": "healthy",
     "alert_count": 0,
@@ -1735,11 +2244,11 @@
   "risk_forecast": {
     "status": "healthy",
     "integrity": {
-      "input_result_count": 73,
+      "input_result_count": 96,
       "evaluated_failure_count": 0,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
-      "history_window_size": 75,
+      "history_window_size": 98,
       "history_evidence_deduplicated": true
     },
     "overall_level": "low",
