@@ -499,6 +499,14 @@ const translations = {
   'مصدر تشغيل': 'Playback source',
   'كتالوج': 'Catalog',
   'التقييمات': 'Ratings',
+  // Full-site review (December 2026)
+  'Manifest وصفحات إعداد': 'Manifest + setup pages',
+  'ملفات الإصدار الرسمي': 'Official release files',
+  'ملفات APK وIPA': 'APK & IPA assets',
+  'Manifest أو صفحة إعداد': 'Manifest / setup page',
+  'كيف أثبّت ملف IPA على الآيفون؟': 'How do I install an IPA file on iPhone?',
+  'ملف IPA لا يُثبَّت بالضغط عليه مباشرة. استخدم برنامج Sideloadly أو AltStore على الكمبيوتر مع Apple ID مجاني، ثم فعّل الثقة بالمطوّر من الإعدادات ← عام ← VPN وإدارة الجهاز، وفعّل وضع المطوّر من الخصوصية والأمن. التطبيق يعمل 7 أيام ثم تعيد تثبيته.': 'An IPA file does not install by tapping it. Use Sideloadly or AltStore on a computer with a free Apple ID, then trust the developer in Settings → General → VPN & Device Management and turn on Developer Mode in Privacy & Security. The app runs for 7 days, then you reinstall it.',
+  'كل المصادر تعمل': 'All sources working',
 };
 
 const reverseTranslations = Object.fromEntries(
@@ -583,17 +591,19 @@ function translateChangelogText(value) {
 function applyLanguage() {
   document.documentElement.lang = currentLang;
   document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+  // Lead with "Nuvio" so search results and tabs match what people search for.
   document.title = currentLang === 'ar'
-    ? 'Hashim Faisal — Nuvio Control Center'
-    : 'Hashim Faisal — Nuvio Control Center';
+    ? 'Nuvio: إضافات وتحميل التطبيق | Nuvio Control Center'
+    : 'Nuvio Add-ons & Downloads | Nuvio Control Center';
 
   translateStaticText();
   updateShareButtonLabels();
   if (latestReport) {
     renderDeviceCardStatuses(latestReport);
+    renderUnhealthyNote(Number($('#unhealthy-count')?.textContent));
     const healthDetail = $('#health-detail');
     if (healthDetail && Number.isFinite(latestReport.passed) && Number.isFinite(latestReport.total)) {
-      healthDetail.textContent = `${latestReport.passed}/${latestReport.total} ${t('فحوصات ناجحة')}`;
+      healthDetail.textContent = formatChecksPassed(latestReport.passed, latestReport.total);
     }
     const healthState = $('#health-state');
     if (healthState && typeof latestReport.ok === 'boolean') {
@@ -798,6 +808,32 @@ function installShareButtons() {
   });
 }
 
+// Correct Arabic number agreement: 1 مورد واحد, 2 موردان, 3-10 موارد,
+// 11-99 مورداً, 100+ مورد.
+function formatResourceCount(count) {
+  if (currentLang !== 'ar') return `${count} ${count === 1 ? 'add-on' : 'add-ons'}`;
+  if (count === 0) return 'لا توجد موارد';
+  if (count === 1) return 'مورد واحد';
+  if (count === 2) return 'موردان';
+  const rest = count % 100;
+  if (rest >= 3 && rest <= 10) return `${count} موارد`;
+  if (rest >= 11 && rest <= 99) return `${count} مورداً`;
+  return `${count} مورد`;
+}
+
+// "Needs review" only makes sense when something is actually broken.
+function renderUnhealthyNote(count) {
+  const note = $('#unhealthy-count')?.closest('.stat-card')?.querySelector('small');
+  if (!note || !Number.isFinite(count)) return;
+  note.textContent = t(count > 0 ? 'تحتاج مراجعة' : 'كل المصادر تعمل');
+}
+
+function formatChecksPassed(passed, total) {
+  return currentLang === 'ar'
+    ? `الفحوصات الناجحة: ${passed}/${total}`
+    : `${passed}/${total} checks passed`;
+}
+
 function filterCards() {
   const term = $('#search').value.trim().toLowerCase();
   let count = 0;
@@ -811,7 +847,7 @@ function filterCards() {
     card.hidden = !(matchType && matchText);
     if (!card.hidden) count++;
   });
-  $('#visible-count').textContent = String(count).padStart(2, '0') + ' ' + t('موارد');
+  $('#visible-count').textContent = formatResourceCount(count);
   $('#empty-state').hidden = count !== 0;
 }
 
@@ -1186,8 +1222,7 @@ async function loadStatus() {
     const report = await loadSiteData('status', 'data/status.json');
 
     $('#health-state').textContent = t(report.ok ? 'سليم' : 'يحتاج مراجعة');
-    $('#health-detail').textContent =
-      `${report.passed}/${report.total} ${t('فحوصات ناجحة')}`;
+    $('#health-detail').textContent = formatChecksPassed(report.passed, report.total);
 
     const checks = report.checks || [];
     const addonChecks = checks.filter(item => ['manifest', 'setup'].includes(item.type));
@@ -1205,6 +1240,7 @@ async function loadStatus() {
     if (healthCard) healthCard.dataset.health = report.ok ? 'healthy' : 'warning';
     if (healthyCard) healthyCard.dataset.health = healthyManifests.length ? 'healthy' : 'unknown';
     if (unhealthyCard) unhealthyCard.dataset.health = unhealthyManifests.length ? 'warning' : 'healthy';
+    renderUnhealthyNote(unhealthyManifests.length);
 
     latestReport = report;
     updateLastChecked();
@@ -1240,7 +1276,12 @@ async function loadStatus() {
     console.error('Status loading failed:', error);
   }
 }
-const CORS_BLOCKED_MANIFEST_HOSTS = new Set(['subtitlevideo.com', 'www.subtitlevideo.com']);
+// Hosts that reject browser requests from this site (no CORS headers or 403
+// for cross-origin requests). The scheduled checker still verifies them.
+const CORS_BLOCKED_MANIFEST_HOSTS = new Set([
+  'subtitlevideo.com', 'www.subtitlevideo.com',
+  'addon.peario.xyz', 'aio.pantelx.com', 'addons.zrk.app',
+]);
 
 function versionNodes(text) {
   const parts = String(text).split(/(\d+(?:\.\d+)+(?:-[A-Za-z0-9.]+)*)/);
