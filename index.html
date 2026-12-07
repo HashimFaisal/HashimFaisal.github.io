@@ -65,6 +65,21 @@
   </script>
   <title>Nuvio Control Center | Hashim Faisal</title>
   <link rel="icon" href="assets/hero.svg?v=20261123-restore2">
+  <script>
+    /* Hide inactive views before the parser reaches them so their images
+       and third-party logos are not fetched on the home screen. */
+    (function () {
+      var view = location.hash.slice(1);
+      document.documentElement.setAttribute('data-boot',
+        /^(plugins|downloads|status|changelog|resources)$/.test(view) ? view : 'home');
+    })();
+  </script>
+  <style>
+    html[data-boot]:not([data-boot="plugins"]) #plugins,
+    html[data-boot]:not([data-boot="downloads"]) #downloads,
+    html[data-boot]:not([data-boot="changelog"]) #changelog,
+    html[data-boot]:not([data-boot="resources"]) #resources { display: none !important; }
+  </style>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Inter:wght@400;500;600;700;800;900&amp;display=swap">
@@ -72,14 +87,24 @@
   <link rel="stylesheet" href="premium-ui.css?v=20261124-globeframe2">
   <link rel="stylesheet" href="touch-effects.css?v=20261120-liquid1">
   <link rel="stylesheet" href="downloads-redesign.css?v=20261122-clean3">
-  <link rel="stylesheet" href="nebula-ui.css?v=20261207-nebula4">
+  <link rel="stylesheet" href="nebula-ui.css?v=20261207-nebula6">
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-474M30FF5N"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-474M30FF5N');
+    /* Load analytics after the page is interactive; queued events still send. */
+    window.addEventListener('load', function () {
+      var start = function () {
+        var tag = document.createElement('script');
+        tag.async = true;
+        tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-474M30FF5N';
+        document.head.appendChild(tag);
+      };
+      if ('requestIdleCallback' in window) requestIdleCallback(start, { timeout: 4000 });
+      else setTimeout(start, 1500);
+    });
   </script>
 </head>
 <body>
@@ -814,8 +839,9 @@
   <footer><div class="brand footer-brand"><bdi dir="ltr">HASHIM<span class="accent">FAISAL</span></bdi></div><span>Independent Nuvio Projects · </span><span id="year"></span><a href="https://github.com/HashimFaisal" target="_blank" rel="noopener">GitHub ↗</a></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js?v=20261207-guide1"></script>
-  <script src="premium-ui.js?v=20261124-dashboardart5"></script>
+  <script src="premium-ui.js?v=20261207-boot1"></script>
+  <script>document.documentElement.removeAttribute('data-boot');</script>
   <script src="touch-effects.js?v=20261120-liquid1" defer></script>
-  <script src="nebula-ui.js?v=20261207-nebula4" defer></script>
+  <script src="nebula-ui.js?v=20261207-nebula6" defer></script>
 </body>
 </html>

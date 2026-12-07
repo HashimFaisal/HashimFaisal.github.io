@@ -1607,3 +1607,42 @@ html.nebula-tv .nebula-sectionbar {
     font-size: 9.5px;
   }
 }
+
+/* Freshness badges on add-on cards */
+.plugin-top .nebula-fresh {
+  margin-inline-start: auto;
+  margin-inline-end: 8px;
+  padding: 3px 9px;
+  border: 1px solid rgba(66, 200, 121, 0.45);
+  border-radius: 999px;
+  color: #a9e8c1;
+  background: rgba(66, 200, 121, 0.12);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.plugin-top .nebula-fresh--version {
+  border-color: rgba(99, 217, 233, 0.45);
+  color: #98edf5;
+  background: rgba(99, 217, 233, 0.11);
+}
+
+.plugin-top .nebula-fresh + .type-tag {
+  margin-inline-start: 0;
+}
+
+/* Section bar sits flush under the header with an opaque backing, so the
+   page never shows through the gap while scrolling. */
+.nebula-sectionbar {
+  top: 72px;
+  background: rgba(7, 11, 22, 0.98);
+  box-shadow: 0 -14px 0 8px #070b16, 0 14px 34px rgba(0, 0, 0, 0.3);
+}
+
+@media (max-width: 760px) {
+  .nebula-sectionbar {
+    top: 65px;
+  }
+}
