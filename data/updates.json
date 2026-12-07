@@ -13,35 +13,5 @@
     "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
     "publishedAt": "2026-12-06T20:24:44.618284Z",
     "expiresAt": "2026-12-07T20:24:44.618284Z"
-  },
-  {
-    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.5",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.5",
-      "en": "New Nuvio Arc app release: 1.2.0-arc.5"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.5. اضغط للتفاصيل.",
-      "en": "A new Nuvio Arc release (1.2.0-arc.5) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.5",
-    "publishedAt": "2026-12-06T01:43:05.967365Z",
-    "expiresAt": "2026-12-07T01:43:05.967365Z"
-  },
-  {
-    "id": "addon:Pictorium:version:1.29.1",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث Pictorium إلى الإصدار 1.29.1",
-      "en": "Pictorium updated to version 1.29.1"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.29.0 إلى 1.29.1.",
-      "en": "Updated from version 1.29.0 to 1.29.1."
-    },
-    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
-    "publishedAt": "2026-12-05T21:58:43.693606Z",
-    "expiresAt": "2026-12-06T21:58:43.693606Z"
   }
 ]
