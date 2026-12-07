@@ -38,6 +38,7 @@
       hintClose: 'إغلاق',
       switchLang: 'التبديل إلى English',
       home: 'العودة إلى الرئيسية',
+      guide: 'دليل الموقع وطريقة الاستخدام',
       github: 'فتح GitHub',
       dialog: 'البحث السريع في مركز Nuvio',
       results: count => `${count} نتيجة`
@@ -60,6 +61,7 @@
       hintClose: 'Close',
       switchLang: 'Switch to العربية',
       home: 'Back to dashboard',
+      guide: 'Site guide and how to use it',
       github: 'Open GitHub',
       dialog: 'Nuvio Control Center quick search',
       results: count => `${count} results`
@@ -605,11 +607,39 @@
         link.click();
         link.remove();
       } },
+      { group: 'actions', title: t('guide'), meta: 'Guide', keywords: 'guide help faq how دليل شرح مساعدة اسئلة طريقة', icon: '?', run: openGuide },
       { group: 'actions', title: t('switchLang'), meta: 'Language', keywords: 'language lang english arabic لغة', icon: 'A', run: () => languageToggle?.click() },
       { group: 'actions', title: t('github'), meta: 'github.com/HashimFaisal', keywords: 'github source code', icon: '↗', run: () => window.open('https://github.com/HashimFaisal', '_blank', 'noopener') }
     );
     return result;
   }
+
+  function openGuide() {
+    const go = () => {
+      const guide = document.getElementById('guide');
+      if (!guide) return;
+      guide.scrollIntoView({ behavior: motionOK() ? 'smooth' : 'auto', block: 'start' });
+      const heading = guide.querySelector('h2');
+      if (heading) {
+        if (!heading.hasAttribute('tabindex')) heading.setAttribute('tabindex', '-1');
+        heading.focus({ preventScroll: true });
+      }
+    };
+    if ((body.dataset.nuvioView || 'home') !== 'home') {
+      const link = document.createElement('a');
+      link.href = '#home';
+      body.append(link);
+      link.click();
+      link.remove();
+      window.setTimeout(go, 120);
+    } else go();
+  }
+  document.addEventListener('click', event => {
+    const link = event.target.closest?.('a[data-open-guide]');
+    if (!link) return;
+    event.preventDefault();
+    openGuide();
+  });
 
   const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -870,6 +900,195 @@
     if (!hasControlFocus && !tvAgent) return;
     if (moveFocus(event.key)) event.preventDefault();
   });
+
+  /* ------------------------------------------------------------------------
+     6b. In-section browsing: a section switcher shown inside every view,
+         previous/next links at the end of each view, a filterable and
+         paginated changelog, and a search orb that steps aside on scroll.
+     ------------------------------------------------------------------------ */
+  const navCopy = {
+    ar: {
+      nav: 'التنقل بين الأقسام', home: 'الرئيسية', guide: 'دليل الموقع',
+      plugins: 'الإضافات', downloads: 'التنزيلات', status: 'الحالة', changelog: 'السجل', resources: 'الدعم',
+      prev: 'القسم السابق', next: 'القسم التالي', top: 'العودة للأعلى',
+      all: 'الكل', more: count => `عرض المزيد (${count})`, filter: 'تصفية سجل التغييرات',
+      shown: (shown, total) => `يعرض ${shown} من ${total}`
+    },
+    en: {
+      nav: 'Section navigation', home: 'Home', guide: 'Site guide',
+      plugins: 'Add-ons', downloads: 'Downloads', status: 'Status', changelog: 'Changelog', resources: 'Support',
+      prev: 'Previous section', next: 'Next section', top: 'Back to top',
+      all: 'All', more: count => `Show more (${count})`, filter: 'Filter changelog',
+      shown: (shown, total) => `Showing ${shown} of ${total}`
+    }
+  };
+  const nt = key => navCopy[lang()][key];
+  const viewOrder = ['plugins', 'downloads', 'status', 'changelog', 'resources'];
+  const sectionIcons = { plugins: '◇', downloads: '⇣', status: '◎', changelog: '≡', resources: '✉' };
+
+  const sectionBar = document.createElement('div');
+  sectionBar.setAttribute('role', 'navigation');
+  sectionBar.className = 'nebula-sectionbar';
+  const firstView = $('#status') || $('#plugins');
+  if (firstView) firstView.before(sectionBar);
+
+  function renderSectionBar() {
+    const current = body.dataset.nuvioView || 'home';
+    sectionBar.setAttribute('aria-label', nt('nav'));
+    sectionBar.innerHTML = `<a class="nebula-sectionbar-home" href="#home"><span aria-hidden="true">⌂</span>${escapeText(nt('home'))}</a>` +
+      viewOrder.map(id => `<a href="#${id}"${id === current ? ' aria-current="page"' : ''}><span aria-hidden="true">${sectionIcons[id]}</span>${escapeText(nt(id))}</a>`).join('');
+    const active = sectionBar.querySelector('[aria-current]');
+    if (active && sectionBar.scrollWidth > sectionBar.clientWidth) {
+      const offset = active.offsetLeft - (sectionBar.clientWidth - active.offsetWidth) / 2;
+      sectionBar.scrollLeft = offset;
+    }
+  }
+
+  function escapeText(value) {
+    return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
+  }
+
+  const pagers = new Map();
+  function renderPagers() {
+    viewOrder.forEach((id, index) => {
+      const section = document.getElementById(id);
+      if (!section) return;
+      let pager = pagers.get(id);
+      if (!pager) {
+        pager = document.createElement('div');
+        pager.setAttribute('role', 'navigation');
+        pager.className = 'nebula-pager';
+        section.append(pager);
+        pagers.set(id, pager);
+      }
+      const prev = viewOrder[index - 1];
+      const next = viewOrder[index + 1];
+      pager.setAttribute('aria-label', nt('nav'));
+      pager.innerHTML =
+        (prev ? `<button type="button" class="nebula-pager-prev" data-nebula-go="${prev}"><small>${escapeText(nt('prev'))}</small><b>${escapeText(nt(prev))}</b></button>` : `<button type="button" class="nebula-pager-prev" data-nebula-go="home"><small>${escapeText(nt('prev'))}</small><b>${escapeText(nt('home'))}</b></button>`) +
+        `<button type="button" class="nebula-pager-top"><span aria-hidden="true">↑</span>${escapeText(nt('top'))}</button>` +
+        (next ? `<button type="button" class="nebula-pager-next" data-nebula-go="${next}"><small>${escapeText(nt('next'))}</small><b>${escapeText(nt(next))}</b></button>` : `<button type="button" class="nebula-pager-next" data-nebula-go="home"><small>${escapeText(nt('next'))}</small><b>${escapeText(nt('home'))}</b></button>`);
+    });
+  }
+  document.addEventListener('click', event => {
+    const go = event.target.closest?.('[data-nebula-go]');
+    if (!go) return;
+    const link = document.createElement('a');
+    link.href = `#${go.dataset.nebulaGo}`;
+    body.append(link);
+    link.click();
+    link.remove();
+  });
+  document.addEventListener('click', event => {
+    if (!event.target.closest?.('.nebula-pager-top')) return;
+    window.scrollTo({ top: 0, behavior: motionOK() ? 'smooth' : 'auto' });
+    const heading = $('.nuvio-view-active h1, .nuvio-view-active h2');
+    if (heading) heading.focus?.({ preventScroll: true });
+  });
+
+  // Changelog: type filters with counts plus batches of 15 entries.
+  const changelogList = $('#changelog-list');
+  const changelogTools = document.createElement('div');
+  changelogTools.className = 'nebula-log-tools';
+  const changelogMore = document.createElement('button');
+  changelogMore.type = 'button';
+  changelogMore.className = 'nebula-log-more';
+  const logState = { filter: 'all', limit: 15 };
+  if (changelogList) {
+    changelogList.before(changelogTools);
+    changelogList.after(changelogMore);
+  }
+
+  function changelogEntries() {
+    return changelogList ? $$('.changelog-entry', changelogList) : [];
+  }
+  function entryType(entry) {
+    const match = [...entry.classList].find(name => name.startsWith('changelog-entry--'));
+    return match ? match.slice('changelog-entry--'.length) : 'update';
+  }
+
+  function applyChangelogView() {
+    const entries = changelogEntries();
+    const matching = entries.filter(entry => logState.filter === 'all' || entryType(entry) === logState.filter);
+    entries.forEach(entry => { entry.hidden = true; });
+    matching.slice(0, logState.limit).forEach(entry => { entry.hidden = false; });
+    const remaining = Math.max(0, matching.length - logState.limit);
+    changelogMore.hidden = remaining === 0;
+    changelogMore.textContent = remaining ? nt('more')(remaining) : '';
+    const status = changelogTools.querySelector('.nebula-log-count');
+    if (status) status.textContent = nt('shown')(Math.min(matching.length, logState.limit), matching.length);
+    $$('button[data-log-filter]', changelogTools).forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.logFilter === logState.filter));
+    });
+  }
+
+  function renderChangelogTools() {
+    const entries = changelogEntries();
+    if (!entries.length) {
+      changelogTools.hidden = true;
+      changelogMore.hidden = true;
+      return;
+    }
+    const types = new Map();
+    entries.forEach(entry => {
+      const type = entryType(entry);
+      const label = entry.querySelector('.changelog-type')?.textContent.trim() || type;
+      const record = types.get(type) || { label, count: 0 };
+      record.count += 1;
+      types.set(type, record);
+    });
+    if (logState.filter !== 'all' && !types.has(logState.filter)) logState.filter = 'all';
+    changelogTools.hidden = false;
+    changelogTools.setAttribute('role', 'group');
+    changelogTools.setAttribute('aria-label', nt('filter'));
+    changelogTools.innerHTML =
+      `<button type="button" data-log-filter="all">${escapeText(nt('all'))}<span>${entries.length}</span></button>` +
+      [...types.entries()].map(([type, record]) =>
+        `<button type="button" data-log-filter="${escapeText(type)}">${escapeText(record.label)}<span>${record.count}</span></button>`
+      ).join('') +
+      '<small class="nebula-log-count" aria-live="polite"></small>';
+    applyChangelogView();
+  }
+
+  changelogTools.addEventListener('click', event => {
+    const button = event.target.closest('button[data-log-filter]');
+    if (!button) return;
+    logState.filter = button.dataset.logFilter;
+    logState.limit = 15;
+    applyChangelogView();
+  });
+  changelogMore.addEventListener('click', () => {
+    const firstNew = changelogEntries().filter(entry => entry.hidden && (logState.filter === 'all' || entryType(entry) === logState.filter))[0];
+    logState.limit += 15;
+    applyChangelogView();
+    if (firstNew) {
+      firstNew.setAttribute('tabindex', firstNew.getAttribute('tabindex') || '-1');
+      firstNew.focus({ preventScroll: true });
+    }
+  });
+  if (changelogList) {
+    new MutationObserver(renderChangelogTools).observe(changelogList, { childList: true });
+    renderChangelogTools();
+  }
+
+  function renderNavigation() {
+    renderSectionBar();
+    renderPagers();
+    if (changelogEntries().length) renderChangelogTools();
+  }
+  renderNavigation();
+  new MutationObserver(renderNavigation).observe(root, { attributes: true, attributeFilter: ['lang'] });
+  new MutationObserver(renderSectionBar).observe(body, { attributes: true, attributeFilter: ['data-nuvio-view'] });
+
+  // Hide the floating search orb while reading downwards; bring it back on
+  // any upward scroll so it never sits on top of buttons for long.
+  let lastFabY = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (Math.abs(y - lastFabY) < 12) return;
+    fab.classList.toggle('is-tucked', y > lastFabY && y > 240);
+    lastFabY = y;
+  }, { passive: true });
 
   /* ------------------------------------------------------------------------
      7. Opening sequence: once per browser session, purely visual and never
