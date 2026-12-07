@@ -22,7 +22,7 @@ test.beforeEach(async ({ page }) => {
 
   await page.goto('/');
   await expect(page.locator('#nuvio-launch-grid .nuvio-launch-card')).toHaveCount(5);
-  await expect(page.locator('#plugins .plugin-card')).toHaveCount(30);
+  await expect(page.locator('#plugins .plugin-card')).toHaveCount(53);
   await expect(page.locator('#plugins .plugin-card h3', { hasText: /^Ratings$/ })).toHaveCount(0);
   await expect(page.locator('#plugins .plugin-card h3', { hasText: /^Age Ratings$/ })).toHaveCount(0);
 });
@@ -113,12 +113,12 @@ test('changelog target navigation returns to the originating changelog list', as
   await expect(page).toHaveURL(/#changelog$/);
 });
 
-test('all 28 monitored cards receive their published health status', async ({ page }) => {
+test('all 51 monitored cards receive their published health status', async ({ page }) => {
   const names = await page.locator('#plugins .plugin-card .card-status').evaluateAll(nodes =>
     nodes.map(node => node.dataset.check).filter(Boolean)
   );
-  expect(names).toHaveLength(28);
-  expect(new Set(names).size).toBe(28);
+  expect(names).toHaveLength(51);
+  expect(new Set(names).size).toBe(51);
 
   const setupNames = new Set(["Pictorium","Posters+"]);
   const checks = names.map(name => ({
@@ -153,8 +153,8 @@ test('all 28 monitored cards receive their published health status', async ({ pa
 
   await page.reload();
   await expect(page.locator('#health-state')).toHaveText('سليم');
-  await expect(page.locator('#addon-count')).toHaveText('28');
-  await expect(page.locator('#plugins .plugin-card .card-status[data-check]')).toHaveCount(28);
+  await expect(page.locator('#addon-count')).toHaveText('51');
+  await expect(page.locator('#plugins .plugin-card .card-status[data-check]')).toHaveCount(51);
   await expect.poll(() => page.locator('#plugins .plugin-card .card-status').evaluateAll(nodes =>
     nodes.every(node => !node.textContent.includes('جارٍ التحقق'))
   )).toBe(true);
@@ -259,20 +259,20 @@ test('plugin search and category filters return the expected cards', async ({ pa
   await page.locator('#language-toggle').click();
   await expect(page.locator('[data-filter="nuvio"]')).toHaveText('مصادر البث');
   await page.locator('[data-filter="nuvio"]').click();
-  await expect(page.locator('.plugin-card:visible')).toHaveCount(4);
-  await expect(page.locator('.plugin-card:visible h3')).toContainText(['CinemaBox', 'Cinemana', 'ALL-IN-ONE', 'Torrentio']);
+  await expect(page.locator('.plugin-card:visible')).toHaveCount(6);
+  await expect(page.locator('.plugin-card:visible h3')).toContainText(['CinemaBox', 'Cinemana', 'ALL-IN-ONE', 'Torrentio', 'Radios', 'Peario']);
 
   await page.locator('[data-filter="subtitles"]').click();
-  await expect(page.locator('.plugin-card:visible')).toHaveCount(7);
+  await expect(page.locator('.plugin-card:visible')).toHaveCount(8);
 
   await page.locator('[data-filter="catalog"]').click();
-  await expect(page.locator('.plugin-card:visible')).toHaveCount(9);
+  await expect(page.locator('.plugin-card:visible')).toHaveCount(23);
 
   await page.locator('[data-filter="ratings"]').click();
-  await expect(page.locator('.plugin-card:visible')).toHaveCount(10);
+  await expect(page.locator('.plugin-card:visible')).toHaveCount(16);
 
   await page.locator('[data-filter="all"]').click();
-  await expect(page.locator('.plugin-card:visible')).toHaveCount(30);
+  await expect(page.locator('.plugin-card:visible')).toHaveCount(53);
 
   await page.locator('#search').fill('no-such-addon-987');
   await expect(page.locator('#empty-state')).toBeVisible();
@@ -636,7 +636,7 @@ test('plugin library cards never overlap across responsive widths and languages'
         expect(card.rect.width, JSON.stringify(card)).toBeGreaterThan(width * 0.85);
       }
     }
-    expect(layout.cards, JSON.stringify(layout)).toHaveLength(30);
+    expect(layout.cards, JSON.stringify(layout)).toHaveLength(53);
     expect(layout.cardCollisions, JSON.stringify(layout)).toEqual([]);
     for (const card of layout.cards) {
       expect(card.collisions, JSON.stringify(card)).toEqual([]);
