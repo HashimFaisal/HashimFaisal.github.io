@@ -64,9 +64,6 @@ html[dir="ltr"] .nebula-progress { transform-origin: left center; }
   opacity: .8;
 }
 
-.nebula-motion .topbar::after {
-  animation: nebula-scan 7s linear infinite;
-}
 
 .nebula-cmd-trigger {
   display: inline-flex;
@@ -147,9 +144,6 @@ html[dir="ltr"] .nebula-progress { transform-origin: left center; }
   mask-image: linear-gradient(to top, #000 0%, transparent 92%);
 }
 
-.nebula-motion .nebula-hero-grid {
-  animation: nebula-grid-flow 3.8s linear infinite;
-}
 
 .nebula-motion .hero .visual-globe {
   translate: calc(var(--px) * -26px) calc(var(--py) * -20px);
@@ -176,7 +170,6 @@ html[dir="ltr"] .nebula-progress { transform-origin: left center; }
   background-size: 220% 100%;
   background-clip: text;
   -webkit-background-clip: text;
-  filter: drop-shadow(0 0 28px rgba(99, 217, 233, 0.22));
 }
 
 .nebula-motion .hero h1 span {
@@ -301,14 +294,6 @@ html[dir="ltr"] .nebula-progress { transform-origin: left center; }
 }
 
 /* ------------------------------------------------- View transitions */
-.nebula-enter {
-  animation: nebula-section-in .9s cubic-bezier(.16, .8, .2, 1) both !important;
-}
-
-.nebula-jumping .topbar::after {
-  opacity: 1;
-  background-size: 100% 100%;
-}
 
 /* ---------------------------------------------------------- Reveal */
 .nebula-motion .nebula-reveal {
@@ -317,7 +302,7 @@ html[dir="ltr"] .nebula-progress { transform-origin: left center; }
 
 .nebula-motion .nebula-reveal.is-in {
   opacity: 1;
-  animation: nebula-reveal .75s cubic-bezier(.16, .8, .2, 1) var(--reveal-delay, 0ms) both;
+  animation: nebula-reveal .42s cubic-bezier(.2, .7, .2, 1) var(--reveal-delay, 0ms) both;
 }
 
 /* ------------------------------------------------- Command palette */
@@ -652,16 +637,6 @@ html.nebula-ready main {
 }
 
 /* -------------------------------------------------------- Keyframes */
-@keyframes nebula-scan {
-  from { background-position: -60% 0; }
-  to { background-position: 160% 0; }
-}
-
-@keyframes nebula-grid-flow {
-  from { background-position: 0 0, 0 0; }
-  to { background-position: 0 56px, 0 0; }
-}
-
 @keyframes nebula-shimmer {
   0%, 100% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
@@ -678,14 +653,10 @@ html.nebula-ready main {
 }
 
 @keyframes nebula-reveal {
-  from { opacity: 0; translate: 0 28px; scale: .975; filter: blur(5px); }
-  to { opacity: 1; translate: 0 0; scale: 1; filter: blur(0); }
+  from { opacity: 0; transform: translate3d(0, 14px, 0); }
+  to { opacity: 1; transform: none; }
 }
 
-@keyframes nebula-section-in {
-  from { opacity: 0; scale: .965; filter: blur(10px); }
-  to { opacity: 1; scale: 1; filter: blur(0); }
-}
 
 @keyframes nebula-ring {
   from { opacity: .9; scale: .3; }
