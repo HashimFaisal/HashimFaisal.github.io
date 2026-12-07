@@ -6,17 +6,17 @@
   <meta name="theme-color" content="#070b16">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nuvio Control Center">
-  <meta property="og:title" content="Nuvio Control Center | Hashim Faisal">
-  <meta property="og:description" content="Nuvio Control Center by Hashim Faisal (هاشم فيصل): the Nuvio add-ons and downloads hub. مركز تحكم Nuvio الذي يطوّره هاشم فيصل.">
+  <meta property="og:title" content="Nuvio: إضافات وتحميل التطبيق | Nuvio Control Center">
+  <meta property="og:description" content="أكثر من 50 إضافة Nuvio مجرّبة تُثبَّت بضغطة، وتحميل Nuvio لكل الأجهزة، مع فحص تلقائي لحالة كل إضافة. Nuvio add-ons & downloads hub by Hashim Faisal.">
   <meta property="og:url" content="https://hashimfaisal.github.io/">
   <meta property="og:image" content="https://hashimfaisal.github.io/assets/social-preview.png">
   <meta property="og:image:alt" content="Nuvio Control Center by Hashim Faisal">
   <meta property="og:image:type" content="image/png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://hashimfaisal.github.io/assets/social-preview.png">
-  <meta name="twitter:title" content="Nuvio Control Center | Hashim Faisal">
-  <meta name="twitter:description" content="Nuvio Control Center by Hashim Faisal (هاشم فيصل)، مركز إضافات وتنزيلات Nuvio.">
-  <meta name="description" content="هاشم فيصل (Hashim Faisal) مطوّر Nuvio Control Center، مركز إضافات وتنزيلات Nuvio. Hashim Faisal — Nuvio add-ons, catalogs, subtitles, and downloads.">
+  <meta name="twitter:title" content="Nuvio: إضافات وتحميل التطبيق | Nuvio Control Center">
+  <meta name="twitter:description" content="أكثر من 50 إضافة Nuvio مجرّبة وتحميل Nuvio لكل الأجهزة. Nuvio add-ons & downloads.">
+  <meta name="description" content="مركز Nuvio بالعربي: أكثر من 50 إضافة Nuvio مجرّبة (كتالوجات، ترجمات، تقييمات) تُثبَّت بضغطة، وتحميل تطبيق Nuvio للأندرويد والآيفون والتلفاز والكمبيوتر. Nuvio add-ons, catalogs, subtitles & downloads.">
   <link rel="canonical" href="https://hashimfaisal.github.io/">
   <meta property="og:locale" content="ar_IQ">
   <meta name="author" content="Hashim Faisal">
@@ -49,7 +49,8 @@
       {
         "@type": "CollectionPage",
         "@id": "https://hashimfaisal.github.io/#webpage",
-        "name": "Nuvio Control Center — Add-ons & Downloads",
+        "name": "Nuvio: إضافات وتحميل التطبيق — Nuvio Add-ons & Downloads",
+        "description": "مركز Nuvio بالعربي: أكثر من 50 إضافة Nuvio مجرّبة (كتالوجات، ترجمات، تقييمات) تُثبَّت بضغطة، وتحميل تطبيق Nuvio للأندرويد والآيفون والتلفاز والكمبيوتر. Nuvio add-ons, catalogs, subtitles & downloads.",
         "url": "https://hashimfaisal.github.io/",
         "isPartOf": { "@id": "https://hashimfaisal.github.io/#website" },
         "inLanguage": ["ar", "en"],
@@ -59,11 +60,74 @@
           "name": "Nuvio",
           "url": "https://nuvio.tv"
         }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://hashimfaisal.github.io/#faq",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "ما هو رابط Manifest؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "رابط ينتهي غالباً بـ manifest.json يعرّف Nuvio بما تقدمه الإضافة من كتالوجات أو بيانات أو ترجمات. يكفي لصقه في قسم الإضافات داخل التطبيق."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "لماذا تحتاج بعض الإضافات إلى إعداد؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "بعض الإضافات تتيح اختيار اللغات أو المصادر أو إضافة مفتاح API. اضغط زر الإعداد، أنشئ إعدادك في صفحة المزود، ثم ثبّت الرابط الناتج."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "أي نسخة أنزّل لجهازي؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "معظم الهواتف الحديثة تستخدم ARM64. إذا لم تعرف معمارية جهازك اختر ARM64 أولاً، وARMv7 للأجهزة القديمة، وx86 للمحاكيات وبعض أجهزة الكمبيوتر."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "كيف أثبّت ملف IPA على الآيفون؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ملف IPA لا يُثبَّت بالضغط عليه مباشرة. استخدم برنامج Sideloadly أو AltStore على الكمبيوتر مع Apple ID مجاني، ثم فعّل الثقة بالمطوّر من الإعدادات ← عام ← VPN وإدارة الجهاز، وفعّل وضع المطوّر من الخصوصية والأمن. التطبيق يعمل 7 أيام ثم تعيد تثبيته."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ما الفرق بين رسمي ومجتمعي؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "النسخ الرسمية تصدر من فريق Nuvio، أما المجتمعية فيطوّرها مطورون مستقلون بميزات إضافية وقد تكون تجريبية."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ماذا تعني حالة الإضافة؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "يفحص النظام كل إضافة تلقائياً. متاح يعني أن الرابط يستجيب الآن، ويظهر بجانبه رقم الإصدار ووقت آخر فحص."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل الموقع يستضيف الملفات أو المحتوى؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "لا. الموقع دليل فقط، وكل الروابط تفتح المصادر الأصلية لدى المطورين. استخدم الإضافات بما يتوافق مع القوانين في بلدك."
+            }
+          }
+        ]
       }
     ]
   }
   </script>
-  <title>Nuvio Control Center | Hashim Faisal</title>
+  <title>Nuvio: إضافات وتحميل التطبيق | Nuvio Control Center</title>
   <link rel="icon" href="assets/hero.svg?v=20261123-restore2">
   <script>
     /* Hide inactive views before the parser reaches them so their images
@@ -191,11 +255,11 @@
     <section class="stats-grid" id="status">
       <div class="section-heading stats-heading"><div><div class="eyebrow">03 / SYSTEM STATUS</div><h2>حالة النظام</h2><p>راقب نتائج الفحص ومصادر الإضافات وتحديثات الخدمات.</p></div></div>
       <article class="stat-card"><span>حالة الفحص</span><strong id="health-state" aria-live="polite" aria-atomic="true">—</strong><small id="health-detail"></small></article>
-      <article class="stat-card"><span>الإضافات المفحوصة</span><strong id="addon-count">—</strong><small>Manifest + setup pages</small></article>
+      <article class="stat-card"><span>الإضافات المفحوصة</span><strong id="addon-count">—</strong><small>Manifest وصفحات إعداد</small></article>
       <article class="stat-card"><span>أحدث إصدار</span><strong id="release-version">—</strong><small id="release-date">Nuvio Mobile</small></article>
-      <article class="stat-card"><span>ملفات التنزيل</span><strong id="download-count">—</strong><small>APK & IPA assets</small></article>
+      <article class="stat-card"><span>ملفات الإصدار الرسمي</span><strong id="download-count">—</strong><small>ملفات APK وIPA</small></article>
 
-      <article class="stat-card"><span>مصادر سليمة</span><strong id="healthy-count">—</strong><small>Manifest / setup page</small></article>
+      <article class="stat-card"><span>مصادر سليمة</span><strong id="healthy-count">—</strong><small>Manifest أو صفحة إعداد</small></article>
       <article class="stat-card"><span>مصادر متعطلة</span><strong id="unhealthy-count">—</strong><small>تحتاج مراجعة</small></article>
       <article class="stat-card">
         <span>آخر فحص</span>
@@ -1028,6 +1092,10 @@
           <p>معظم الهواتف الحديثة تستخدم ARM64. إذا لم تعرف معمارية جهازك اختر ARM64 أولاً، وARMv7 للأجهزة القديمة، وx86 للمحاكيات وبعض أجهزة الكمبيوتر.</p>
         </details>
         <details>
+          <summary>كيف أثبّت ملف IPA على الآيفون؟</summary>
+          <p>ملف IPA لا يُثبَّت بالضغط عليه مباشرة. استخدم برنامج Sideloadly أو AltStore على الكمبيوتر مع Apple ID مجاني، ثم فعّل الثقة بالمطوّر من الإعدادات ← عام ← VPN وإدارة الجهاز، وفعّل وضع المطوّر من الخصوصية والأمن. التطبيق يعمل 7 أيام ثم تعيد تثبيته.</p>
+        </details>
+        <details>
           <summary>ما الفرق بين رسمي ومجتمعي؟</summary>
           <p>النسخ الرسمية تصدر من فريق Nuvio، أما المجتمعية فيطوّرها مطورون مستقلون بميزات إضافية وقد تكون تجريبية.</p>
         </details>
@@ -1045,7 +1113,7 @@
 
   <footer><div class="brand footer-brand"><bdi dir="ltr">HASHIM<span class="accent">FAISAL</span></bdi></div><span>Independent Nuvio Projects · </span><span id="year"></span><a href="https://github.com/HashimFaisal" target="_blank" rel="noopener">GitHub ↗</a></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=20261207-addons1"></script>
+  <script src="app.js?v=20261207-audit1"></script>
   <script src="premium-ui.js?v=20261207-boot1"></script>
   <script>document.documentElement.removeAttribute('data-boot');</script>
   <script src="touch-effects.js?v=20261120-liquid1" defer></script>

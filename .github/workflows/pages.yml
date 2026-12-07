@@ -48,6 +48,8 @@ jobs:
           cp downloads-redesign.css public/
           cp nebula-ui.css nebula-ui.js sw.js public/
           cp robots.txt sitemap.xml public/
+          # Tell search engines the page changed on every deploy.
+          sed -i "s|<lastmod>[^<]*</lastmod>|<lastmod>$(date -u +%F)</lastmod>|" public/sitemap.xml
           cp data/status.json public/data/
           if [ -f data/changelog.json ]; then cp data/changelog.json public/data/; fi
           if [ -f data/updates.json ]; then cp data/updates.json public/data/; fi
