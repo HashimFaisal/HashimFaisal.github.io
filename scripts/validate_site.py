@@ -17,6 +17,7 @@ CSS_FILES = (
     ROOT / "premium-ui.css",
     ROOT / "touch-effects.css",
     ROOT / "downloads-redesign.css",
+    ROOT / "nebula-ui.css",
 )
 JSON_FILES = (ROOT / "data/status.json", ROOT / "data/changelog.json", ROOT / "data/updates.json")
 errors = []
@@ -145,7 +146,7 @@ if repository_svg != set(ACTIVE_ARTWORK):
     fail(f"Unreviewed or orphaned SVG assets: {sorted(repository_svg ^ set(ACTIVE_ARTWORK))}")
 # Scan HTML and JavaScript sources too, so inline styles or script-injected
 # color literals cannot bypass the stylesheet palette checks.
-for source_path in (HTML, ROOT / "app.js", ROOT / "premium-ui.js"):
+for source_path in (HTML, ROOT / "app.js", ROOT / "premium-ui.js", ROOT / "nebula-ui.js"):
     source_text = source_path.read_text(encoding="utf-8")
     # Match color values only when attached to a CSS/DOM color property;
     # selectors such as $("#add") are not color declarations.

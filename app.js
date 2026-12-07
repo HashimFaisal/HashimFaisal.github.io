@@ -149,6 +149,7 @@ const translations = {
 
   'التنزيلات': 'Downloads',
   'حالة النظام': 'System Status',
+  'راقب نتائج الفحص ومصادر الإضافات وتحديثات الخدمات.': 'Monitor health checks, add-on sources, and service updates.',
   'سجل التغييرات': 'Changelog',
   'كل إضافات Nuvio': 'All Nuvio add-ons',
   'في مركز واحد': 'in one place',
@@ -503,6 +504,9 @@ function translateChangelogText(value) {
 
   match = value.match(/^الإصدار السابق كان (.+)\.$/);
   if (match) return `Previous version was ${match[1]}.`;
+
+  match = value.match(/^(\d+\/\d+) فحوصات ناجحة$/);
+  if (match) return `${match[1]} checks passed`;
 
   match = value.match(/^من (.+) إلى (.+)\.$/);
   if (match) return `From ${match[1]} to ${match[2]}.`;
@@ -902,7 +906,7 @@ function renderManifestStatuses(report) {
             ? `${t('متاح')} · ${versionLabel}`
             : `${t('فشل الفحص')} · ${versionLabel}`;
         })();
-      status.replaceChildren(indicator, document.createTextNode(label));
+      status.replaceChildren(indicator, ...versionNodes(label));
       renderSourceDetail();
     };
 
@@ -964,7 +968,7 @@ function renderDeviceCardStatuses(report) {
     )).filter(Boolean);
 
     if (!links.length || checkedItems.length !== links.length) {
-      status.textContent = `${versionText} · ${t('تعذر التحقق من روابط الإصدار')}`;
+      status.replaceChildren(...versionNodes(`${versionText} · ${t('تعذر التحقق من روابط الإصدار')}`));
       status.dataset.state = 'unknown';
       status.classList.remove('ok', 'bad');
       return;
@@ -975,9 +979,9 @@ function renderDeviceCardStatuses(report) {
     status.classList.add('card-status');
     status.classList.toggle('ok', !failed);
     status.classList.toggle('bad', Boolean(failed));
-    status.textContent = failed
+    status.replaceChildren(...versionNodes(failed
       ? `${versionText} · ${failed} · ${t('رابط تنزيل غير متاح')}`
-      : versionText;
+      : versionText));
     status.title = `${t('فحص روابط التنزيل')}: ${checkedItems.length}`;
   });
 }
@@ -1142,6 +1146,18 @@ async function loadStatus() {
     console.error('Status loading failed:', error);
   }
 }
+function versionNodes(text) {
+  const parts = String(text).split(/(\d+(?:\.\d+)+(?:-[A-Za-z0-9.]+)*)/);
+  return parts.filter(Boolean).map((part, index) => {
+    if (index % 2 === 0 && !/^\d+(?:\.\d+)+/.test(part)) return document.createTextNode(part);
+    if (!/^\d+(?:\.\d+)+/.test(part)) return document.createTextNode(part);
+    const bdi = document.createElement('bdi');
+    bdi.dir = 'ltr';
+    bdi.textContent = part;
+    return bdi;
+  });
+}
+
 function escapeHTML(value) {
   return String(value ?? '').replace(/[&<>"']/g, char => ({
     '&': '&amp;',

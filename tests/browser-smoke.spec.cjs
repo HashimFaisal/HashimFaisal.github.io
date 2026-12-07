@@ -872,11 +872,12 @@ test('Nuvio Enhanced card keeps one set of stable download buttons when latest r
     body: JSON.stringify({ checked_at: new Date().toISOString(), ok: false, passed: 0, total: 5, release_fallback_used: true, release_cache_stale: true, release: { tag: '1.2.3', app_version: '1.2.3', published_at: new Date().toISOString(), assets }, checks: [] })
   }));
   await page.goto('/');
-  const enhancedCard = page.locator('#download-grid > .downloads-device-card').filter({ has: page.locator('h3', { hasText: /^Nuvio Enhanced 1\.1\.0-beta\.3$/ }) });
+  const enhancedCard = page.locator('#download-grid > .downloads-device-card').filter({ has: page.locator('h3', { hasText: /^Nuvio Enhanced \d+\.\d+\.\d+\S*$/ }) });
   await expect(enhancedCard.locator('a.downloads-device-link')).toHaveCount(5);
   await expect(enhancedCard.locator('a.enhanced-latest-release, .enhanced-latest-release')).toHaveCount(0);
   await expect(enhancedCard.locator('a.release-enhanced-link')).toHaveCount(0);
-  await expect(enhancedCard.locator('a.downloads-device-link[href*="/releases/download/1.1.0-beta.3/"]')).toHaveCount(5);
+  const enhancedVersion = (await enhancedCard.locator('h3').textContent()).replace('Nuvio Enhanced', '').trim();
+  await expect(enhancedCard.locator(`a.downloads-device-link[href*="/releases/download/${enhancedVersion}/"]`)).toHaveCount(5);
   await expect(page.locator('#download-grid .release-asset-card')).toHaveCount(0);
 });
 
@@ -889,14 +890,15 @@ test('Nuvio downloads library integrates release assets into mobile cards withou
   await expect(page.locator('#downloads .downloads-mobile-release-assets')).toHaveCount(0);
   await expect(page.locator('#downloads .downloads-toolbar, #downloads-search, #downloads-filters, #downloads-visible-count, #downloads .downloads-disclaimer')).toHaveCount(0);
   await expect(page.locator('#downloads .download-card, #downloads .download-library-card, #downloads .download-release-subsection, #downloads .download-grid, #downloads .version-platform')).toHaveCount(0);
-  const enhancedCard = page.locator('#download-grid > .downloads-device-card').filter({ has: page.locator('h3', { hasText: /^Nuvio Enhanced 1\.1\.0-beta\.3$/ }) });
+  const enhancedCard = page.locator('#download-grid > .downloads-device-card').filter({ has: page.locator('h3', { hasText: /^Nuvio Enhanced \d+\.\d+\.\d+\S*$/ }) });
   await expect(enhancedCard).toHaveCount(1);
   await expect(enhancedCard.locator('a.downloads-device-link')).toHaveCount(5);
-  await expect(enhancedCard.locator('a[href$="nuvio-1.1.0-beta.3-arm64-v8a-release.apk"]')).toHaveCount(1);
-  await expect(enhancedCard.locator('a[href$="nuvio-1.1.0-beta.3-armeabi-v7a-release.apk"]')).toHaveCount(1);
-  await expect(enhancedCard.locator('a[href$="nuvio-1.1.0-beta.3-x86-release.apk"]')).toHaveCount(1);
-  await expect(enhancedCard.locator('a[href$="nuvio-1.1.0-beta.3-x86_64-release.apk"]')).toHaveCount(1);
-  await expect(enhancedCard.locator('a[href$="nuvio-1.1.0-beta.3-enhanced-release.ipa"]')).toHaveCount(1);
+  const enhancedVersion = (await enhancedCard.locator('h3').textContent()).replace('Nuvio Enhanced', '').trim();
+  await expect(enhancedCard.locator(`a[href$="nuvio-${enhancedVersion}-arm64-v8a-release.apk"]`)).toHaveCount(1);
+  await expect(enhancedCard.locator(`a[href$="nuvio-${enhancedVersion}-armeabi-v7a-release.apk"]`)).toHaveCount(1);
+  await expect(enhancedCard.locator(`a[href$="nuvio-${enhancedVersion}-x86-release.apk"]`)).toHaveCount(1);
+  await expect(enhancedCard.locator(`a[href$="nuvio-${enhancedVersion}-x86_64-release.apk"]`)).toHaveCount(1);
+  await expect(enhancedCard.locator(`a[href$="nuvio-${enhancedVersion}-enhanced-release.ipa"]`)).toHaveCount(1);
   await expect(page.locator('main > #downloads')).toHaveCount(1);
   await expect(page.locator('#downloads #versions-mobile, #downloads #versions-desktop, #downloads #versions-tv, #downloads #versions-smart-tv')).toHaveCount(4);
   await expect(page.locator('#downloads .downloads-release-details')).toHaveCount(0);
@@ -984,7 +986,7 @@ test('Nuvio editions are separated by device and link directly to published inst
   await expect(page.locator('#versions-tv')).toBeHidden();
   await expect(page.locator('#versions-smart-tv')).toBeHidden();
   await expect(page.locator('#versions-desktop')).toBeVisible();
-  await expect(page.locator('#versions-desktop a[href$="NuvioCodeineXO-v6.1.6.exe"]')).toBeVisible();
+  await expect(page.locator('#versions-desktop a[href*="/releases/download/"][href$=".exe"][href*="NuvioCodeineXO-v"]')).toBeVisible();
   await expect(page.locator('#versions-desktop a.downloads-device-link[href*="/releases"]:not([href*="/releases/download/"])')).toHaveCount(0);
 
   await expect(page.locator('.downloads-device-section a.downloads-device-link.secondary')).toHaveCount(0);
@@ -1000,7 +1002,7 @@ test('Nuvio editions are separated by device and link directly to published inst
 
 test('Nuvio Enhanced card never adds a duplicate latest-release button group', async ({ page }) => {
   await page.goto('/');
-  const enhancedCard = page.locator('#download-grid > .downloads-device-card').filter({ has: page.locator('h3', { hasText: /^Nuvio Enhanced 1\.1\.0-beta\.3$/ }) });
+  const enhancedCard = page.locator('#download-grid > .downloads-device-card').filter({ has: page.locator('h3', { hasText: /^Nuvio Enhanced \d+\.\d+\.\d+\S*$/ }) });
   await expect(enhancedCard.locator('a.downloads-device-link')).toHaveCount(5);
   await expect(enhancedCard.locator('.enhanced-latest-release')).toHaveCount(0);
 

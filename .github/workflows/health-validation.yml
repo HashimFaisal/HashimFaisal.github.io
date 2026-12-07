@@ -26,6 +26,7 @@ jobs:
         run: |
           node --check app.js
           node --check premium-ui.js
+          node --check nebula-ui.js
       - name: Validate Python syntax and release sync tests
         run: |
           python -m py_compile scripts/check_links.py scripts/sync_download_releases.py
