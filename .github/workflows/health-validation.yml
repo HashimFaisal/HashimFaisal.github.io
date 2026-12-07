@@ -96,12 +96,12 @@ jobs:
           )
           filters = set(re.findall(r'data-filter="([^"]+)"', html))
           expected = {"nuvio", "catalog", "subtitles", "ratings"}
-          if len(categories) != 30 or set(categories) != expected:
+          if len(categories) != 53 or set(categories) != expected:
               raise SystemExit(f"Unexpected resource categories: {categories}")
           if filters != expected | {"all"}:
               raise SystemExit(f"Filters do not match categories: {filters}")
-          if categories.count("ratings") != 10:
-              raise SystemExit(f"Expected 10 ratings/metadata resources, found {categories.count('ratings')}")
+          if categories.count("ratings") != 16:
+              raise SystemExit(f"Expected 16 ratings/metadata resources, found {categories.count('ratings')}")
           required_resources = (
               "Torrentio", "AIOMetadata", "TMDB Discover+", "Anime Kitsu", "IMDb Ratings",
               "BetterPosters for Nuvio",
