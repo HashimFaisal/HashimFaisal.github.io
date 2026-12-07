@@ -69,7 +69,7 @@
 
   /* ------------------------------------------------------------------------
      1. Cosmic canvas: depth starfield, pointer parallax, constellation lines
-        and a hyperspace jump whenever the dashboard view changes.
+        and a calm pause while the dashboard switches views.
      ------------------------------------------------------------------------ */
   const canvas = document.createElement('canvas');
   canvas.className = 'nebula-canvas';
@@ -93,6 +93,8 @@
   let scrollShift = 0;
   let rafId = 0;
   let lastFrame = 0;
+  let pausedUntil = 0;
+  const coarsePointer = window.matchMedia('(pointer: coarse)');
 
   function makeStar(fresh = false) {
     return {
@@ -106,19 +108,26 @@
   }
 
   function resizeCanvas() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 1.6);
+    const dpr = Math.min(window.devicePixelRatio || 1, coarsePointer.matches ? 1 : 1.25);
     width = window.innerWidth;
     height = window.innerHeight;
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const target = Math.round(Math.min(240, Math.max(80, (width * height) / 6500)));
+    const cap = coarsePointer.matches ? 70 : 140;
+    const target = Math.round(Math.min(cap, Math.max(50, (width * height) / 9000)));
     while (stars.length < target) stars.push(makeStar());
     stars.length = target;
   }
 
   function drawFrame(now) {
     rafId = 0;
+    // ~25 fps is plenty for slow drifting stars, and leaves the main thread
+    // free; skip frames entirely while a section transition is running.
+    if (now < pausedUntil || now - lastFrame < 40) {
+      schedule();
+      return;
+    }
     const delta = Math.min(48, now - (lastFrame || now));
     lastFrame = now;
     const step = delta / 16.67;
@@ -193,14 +202,6 @@
       }
     }
 
-    if (warp > 0.02) {
-      const glow = ctx.createRadialGradient(cx, cy, 0, cx, cy, Math.max(width, height) * 0.6);
-      glow.addColorStop(0, `rgba(170, 155, 255, ${(warp * 0.16).toFixed(3)})`);
-      glow.addColorStop(1, 'rgba(7, 11, 22, 0)');
-      ctx.fillStyle = glow;
-      ctx.fillRect(0, 0, width, height);
-    }
-
     schedule();
   }
 
@@ -220,14 +221,10 @@
     }
   }
 
-  function jump(power = 1) {
-    if (!motionOK()) return;
-    warpTarget = Math.max(warpTarget, power);
-    body.classList.remove('nebula-jumping');
-    void body.offsetWidth;
-    body.classList.add('nebula-jumping');
-    window.setTimeout(() => body.classList.remove('nebula-jumping'), 900);
-    schedule();
+  // Section changes: hold the starfield still for a moment so the incoming
+  // section animates on an idle main thread (no warp, no forced reflow).
+  function pauseForTransition(ms = 650) {
+    pausedUntil = performance.now() + ms;
   }
 
   resizeCanvas();
@@ -403,7 +400,7 @@
   onScroll();
 
   /* ------------------------------------------------------------------------
-     3. View transitions: hyperspace jump + staged entrance when the
+     3. View transitions: pause the starfield and arm scroll reveal when the
         premium dashboard switches views (premium-ui.js sets the dataset).
      ------------------------------------------------------------------------ */
   let lastView = body.dataset.nuvioView || 'home';
@@ -411,15 +408,9 @@
     const view = body.dataset.nuvioView || 'home';
     if (view === lastView) return;
     lastView = view;
-    jump(1);
-    const active = view === 'home' ? $('#nuvio-dashboard') : $('.nuvio-view-active');
-    if (active && motionOK()) {
-      active.classList.remove('nebula-enter');
-      void active.offsetWidth;
-      active.classList.add('nebula-enter');
-      window.setTimeout(() => active.classList.remove('nebula-enter'), 1100);
-    }
-    queueReveal();
+    pauseForTransition();
+    // Let premium-ui's own light entrance run first, then arm scroll reveal.
+    window.setTimeout(queueReveal, 520);
   }).observe(body, { attributes: true, attributeFilter: ['data-nuvio-view'] });
 
   /* ------------------------------------------------------------------------
@@ -894,7 +885,7 @@
     intro.innerHTML = '<div class="nebula-intro-core"><span class="nebula-intro-ring"></span><span class="nebula-intro-ring"></span><b dir="ltr">HASHIM<i>FAISAL</i></b><small dir="ltr">NUVIO CONTROL CENTER</small></div>';
     body.append(intro);
     root.classList.add('nebula-intro-active');
-    warp = 1.4;
+    warp = 0.9;
     warpTarget = 0;
     window.setTimeout(() => {
       intro.classList.add('is-leaving');
