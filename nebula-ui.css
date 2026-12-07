@@ -911,10 +911,6 @@ html.nebula-ready footer a {
    Large screens and TVs. The layout is authored in px for a 1200px page, so
    scale the whole document proportionally instead of stretching rows.
    ========================================================================== */
-@media (min-width: 1800px) and (min-height: 860px) {
-  body { zoom: 1.15; }
-}
-
 @media (min-width: 2300px) and (min-height: 1200px) {
   body { zoom: 1.55; }
 }
