@@ -918,6 +918,9 @@ function renderManifestStatuses(report) {
     const manifestNode = card?.querySelector('.manifest-url');
     const manifestUrl = manifestNode?.textContent.trim();
     if (!manifestUrl || !/^https:\/\//i.test(manifestUrl)) return;
+    // These hosts do not send CORS headers, so a browser fetch always fails
+    // with a console error. The server-side health report already has the version.
+    if (CORS_BLOCKED_MANIFEST_HOSTS.has(new URL(manifestUrl).hostname)) return;
 
     fetch(manifestUrl, { cache: 'no-store' })
       .then(response => {
@@ -1146,6 +1149,8 @@ async function loadStatus() {
     console.error('Status loading failed:', error);
   }
 }
+const CORS_BLOCKED_MANIFEST_HOSTS = new Set(['subtitlevideo.com', 'www.subtitlevideo.com']);
+
 function versionNodes(text) {
   const parts = String(text).split(/(\d+(?:\.\d+)+(?:-[A-Za-z0-9.]+)*)/);
   return parts.filter(Boolean).map((part, index) => {
