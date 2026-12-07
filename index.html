@@ -72,7 +72,7 @@
   <link rel="stylesheet" href="premium-ui.css?v=20261124-globeframe2">
   <link rel="stylesheet" href="touch-effects.css?v=20261120-liquid1">
   <link rel="stylesheet" href="downloads-redesign.css?v=20261122-clean3">
-  <link rel="stylesheet" href="nebula-ui.css?v=20261207-nebula3">
+  <link rel="stylesheet" href="nebula-ui.css?v=20261207-nebula4">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-474M30FF5N"></script>
   <script>
@@ -88,7 +88,7 @@
 
   <header class="topbar">
     <a class="brand" href="#">
-      <img src="assets/hero.svg?v=20261123-restore1" alt="Hashim Faisal">
+      <img src="assets/brand-mark.svg?v=20261207-mark1" alt="Hashim Faisal">
       <span><bdi dir="ltr">HASHIM<span class="accent">FAISAL</span></bdi><small>NUVIO CONTROL CENTER</small></span>
     </a>
     <nav>
@@ -116,6 +116,7 @@
           <span><i></i> فحص تلقائي</span>
           <span><i></i> تحديثات الإصدارات</span>
         </div>
+        <a class="nebula-hero-guide" href="#guide" data-open-guide><span aria-hidden="true">?</span>اقرأ دليل الموقع</a>
       </div>
 
       <div class="hero-visual" aria-hidden="true">
@@ -495,7 +496,7 @@
     <section class="section" id="changelog">
       <div class="section-heading">
         <div>
-          <span class="eyebrow">02 / AUTOMATED HISTORY</span>
+          <span class="eyebrow">04 / AUTOMATED HISTORY</span>
           <h2>سجل التغييرات</h2>
           <p class="muted">تحديثات المصادر وحالات الفحص وإصدارات Nuvio.</p>
         </div>
@@ -711,7 +712,7 @@
     
 
     </section><section class="section about" id="resources">
-      <div class="eyebrow">04 / SUPPORT & COMMUNITY</div>
+      <div class="eyebrow">05 / SUPPORT & COMMUNITY</div>
       <h2>الدعم والتواصل</h2>
       <p class="muted">مركز مستقل يطوّره هاشم فيصل (Hashim Faisal) لتسهيل اكتشاف إضافات Nuvio ومتابعة تحديثاتها. واجهت مشكلة أو عندك اقتراح؟ نرحّب بملاحظاتك.</p>
       <div class="resource-links">
@@ -723,13 +724,98 @@
       </div>
       <small class="muted">يتطلب إرسال البلاغ أو الاقتراح تسجيل الدخول إلى GitHub.</small>
     </section>
+    <section class="section nebula-guide" id="guide" aria-labelledby="guide-title">
+      <div class="nebula-guide-head">
+        <div class="eyebrow">06 / SITE GUIDE</div>
+        <h2 id="guide-title">ما هو هذا الموقع؟</h2>
+        <p class="muted">مركز Nuvio دليل مستقل ومجاني يجمع كل ما تحتاجه لتطبيق Nuvio في مكان واحد: إضافات جاهزة للتثبيت، روابط تنزيل التطبيق لكل جهاز، وفحص تلقائي يخبرك أي الخدمات تعمل الآن.</p>
+      </div>
+      <div class="nebula-guide-intro">
+        <article>
+          <span class="nebula-guide-icon" aria-hidden="true">N</span>
+          <h3>ما هو Nuvio؟</h3>
+          <p>Nuvio تطبيق مجاني ومفتوح المصدر لتنظيم مكتبة الأفلام والمسلسلات وتشغيلها على الموبايل والتلفاز والكمبيوتر. يعتمد على إضافات (Add-ons) متوافقة مع Stremio تضيف الكتالوجات والبيانات والترجمات.</p>
+        </article>
+        <article>
+          <span class="nebula-guide-icon" aria-hidden="true">◇</span>
+          <h3>لماذا تستخدم هذا الموقع؟</h3>
+          <ul>
+            <li>إضافات مختارة مع رابط Manifest جاهز للنسخ أو التثبيت بضغطة.</li>
+            <li>روابط التنزيل الرسمية والمجتمعية مرتبة حسب نوع الجهاز.</li>
+            <li>حالة كل إضافة وإصدارها، تُحدَّث تلقائياً من تقرير الفحص.</li>
+            <li>سجل يوضح كل إضافة جديدة وكل تحديث وتغيّر في الحالة.</li>
+          </ul>
+        </article>
+      </div>
+      <h3 class="nebula-guide-subtitle">ابدأ في أربع خطوات</h3>
+      <ol class="nebula-guide-steps">
+        <li>
+          <b aria-hidden="true">01</b>
+          <h4>نزّل التطبيق</h4>
+          <p>افتح مركز التنزيلات واختر جهازك: موبايل أو تلفاز أو كمبيوتر، ثم نزّل النسخة المناسبة.</p>
+          <a href="#downloads">مركز التنزيلات <span aria-hidden="true">←</span></a>
+        </li>
+        <li>
+          <b aria-hidden="true">02</b>
+          <h4>اختر إضافة</h4>
+          <p>تصفّح مكتبة الإضافات واستخدم التصنيفات أو البحث للوصول إلى الكتالوجات والترجمات والتقييمات.</p>
+          <a href="#plugins">مكتبة الإضافات <span aria-hidden="true">←</span></a>
+        </li>
+        <li>
+          <b aria-hidden="true">03</b>
+          <h4>ثبّتها في Nuvio</h4>
+          <p>اضغط زر التثبيت لفتحها مباشرة في Nuvio، أو انسخ رابط Manifest والصقه في الإعدادات ثم الإضافات.</p>
+        </li>
+        <li>
+          <b aria-hidden="true">04</b>
+          <h4>تابع التحديثات</h4>
+          <p>راجع حالة النظام وسجل التغييرات لتعرف أي إضافة تعمل الآن وما الذي تغيّر مؤخراً.</p>
+          <a href="#status">حالة النظام <span aria-hidden="true">←</span></a>
+        </li>
+      </ol>
+      <h3 class="nebula-guide-subtitle">دليل الأقسام</h3>
+      <div class="nebula-guide-map">
+        <a href="#plugins"><span class="nebula-guide-icon" aria-hidden="true">◇</span><strong>مكتبة الإضافات</strong><small>كل الإضافات مع وصفها وحالتها ورابط التثبيت.</small></a>
+        <a href="#downloads"><span class="nebula-guide-icon" aria-hidden="true">⇣</span><strong>مركز التنزيلات</strong><small>نسخ Nuvio الرسمية والمجتمعية لكل جهاز.</small></a>
+        <a href="#status"><span class="nebula-guide-icon" aria-hidden="true">◎</span><strong>حالة النظام</strong><small>نتائج الفحص التلقائي وعدد الإضافات المتاحة.</small></a>
+        <a href="#changelog"><span class="nebula-guide-icon" aria-hidden="true">≡</span><strong>سجل التغييرات</strong><small>كل إضافة جديدة وتحديث إصدار وتغيّر حالة بالتاريخ.</small></a>
+        <a href="#resources"><span class="nebula-guide-icon" aria-hidden="true">✉</span><strong>الدعم والتواصل</strong><small>الإبلاغ عن مشكلة أو اقتراح إضافة جديدة.</small></a>
+      </div>
+      <h3 class="nebula-guide-subtitle">أسئلة شائعة</h3>
+      <div class="nebula-guide-faq">
+        <details>
+          <summary>ما هو رابط Manifest؟</summary>
+          <p>رابط ينتهي غالباً بـ manifest.json يعرّف Nuvio بما تقدمه الإضافة من كتالوجات أو بيانات أو ترجمات. يكفي لصقه في قسم الإضافات داخل التطبيق.</p>
+        </details>
+        <details>
+          <summary>لماذا تحتاج بعض الإضافات إلى إعداد؟</summary>
+          <p>بعض الإضافات تتيح اختيار اللغات أو المصادر أو إضافة مفتاح API. اضغط زر الإعداد، أنشئ إعدادك في صفحة المزود، ثم ثبّت الرابط الناتج.</p>
+        </details>
+        <details>
+          <summary>أي نسخة أنزّل لجهازي؟</summary>
+          <p>معظم الهواتف الحديثة تستخدم ARM64. إذا لم تعرف معمارية جهازك اختر ARM64 أولاً، وARMv7 للأجهزة القديمة، وx86 للمحاكيات وبعض أجهزة الكمبيوتر.</p>
+        </details>
+        <details>
+          <summary>ما الفرق بين رسمي ومجتمعي؟</summary>
+          <p>النسخ الرسمية تصدر من فريق Nuvio، أما المجتمعية فيطوّرها مطورون مستقلون بميزات إضافية وقد تكون تجريبية.</p>
+        </details>
+        <details>
+          <summary>ماذا تعني حالة الإضافة؟</summary>
+          <p>يفحص النظام كل إضافة تلقائياً. متاح يعني أن الرابط يستجيب الآن، ويظهر بجانبه رقم الإصدار ووقت آخر فحص.</p>
+        </details>
+        <details>
+          <summary>هل الموقع يستضيف الملفات أو المحتوى؟</summary>
+          <p>لا. الموقع دليل فقط، وكل الروابط تفتح المصادر الأصلية لدى المطورين. استخدم الإضافات بما يتوافق مع القوانين في بلدك.</p>
+        </details>
+      </div>
+    </section>
   </main>
 
   <footer><div class="brand footer-brand"><bdi dir="ltr">HASHIM<span class="accent">FAISAL</span></bdi></div><span>Independent Nuvio Projects · </span><span id="year"></span><a href="https://github.com/HashimFaisal" target="_blank" rel="noopener">GitHub ↗</a></footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=20261124-changelogback1"></script>
+  <script src="app.js?v=20261207-guide1"></script>
   <script src="premium-ui.js?v=20261124-dashboardart5"></script>
   <script src="touch-effects.js?v=20261120-liquid1" defer></script>
-  <script src="nebula-ui.js?v=20261207-nebula3" defer></script>
+  <script src="nebula-ui.js?v=20261207-nebula4" defer></script>
 </body>
 </html>

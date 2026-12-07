@@ -954,3 +954,656 @@ html.nebula-ready [tabindex="-1"]:focus {
   .nuvio-launch-card > :not(.nuvio-launch-art) { position: relative; z-index: 2; }
   .nuvio-launch-card > .nuvio-launch-art { opacity: .4; }
 }
+
+/* ------------------------------------------------------------ Review fixes */
+/* Support view: keep the eyebrow on its own line under the back button. */
+html.nebula-ready #resources.nuvio-view-active > .eyebrow {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+}
+
+html.nebula-ready #resources > small.muted {
+  display: block;
+  margin-top: 18px;
+  line-height: 1.7;
+}
+
+/* Reduced motion shows the ticker as a static list: keep items inside it. */
+@media (prefers-reduced-motion: reduce) {
+  .live-updates__content {
+    min-width: 0;
+    max-width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .live-updates__item {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .live-updates__item strong {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+.nebula-cmd-fab {
+  transition: transform .28s ease, opacity .28s ease;
+}
+
+.nebula-cmd-fab.is-tucked {
+  opacity: 0;
+  transform: translateY(90px);
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------ Section bar */
+.nebula-sectionbar {
+  position: sticky;
+  top: 78px;
+  z-index: 40;
+  display: flex;
+  gap: 6px;
+  width: min(100% - 32px, var(--page, 1200px));
+  margin: 18px auto 0;
+  padding: 6px;
+  overflow-x: auto;
+  border: 1px solid rgba(99, 217, 233, 0.16);
+  border-radius: 16px;
+  background: rgba(7, 11, 22, 0.92);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.3);
+  scrollbar-width: none;
+}
+
+.nebula-sectionbar::-webkit-scrollbar {
+  display: none;
+}
+
+body[data-nuvio-view="home"] .nebula-sectionbar {
+  display: none;
+}
+
+.nebula-sectionbar a {
+  display: inline-flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  color: #a2b1c8;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .2s ease, background-color .2s ease, border-color .2s ease;
+}
+
+.nebula-sectionbar a span {
+  color: #63d9e9;
+  font-size: 13px;
+}
+
+.nebula-sectionbar a:hover,
+.nebula-sectionbar a:focus-visible {
+  color: #f2f6ff;
+  background: rgba(99, 217, 233, 0.08);
+}
+
+.nebula-sectionbar a[aria-current="page"] {
+  color: #f2f6ff;
+  border-color: rgba(99, 217, 233, 0.45);
+  background: linear-gradient(145deg, rgba(99, 217, 233, 0.16), rgba(163, 148, 255, 0.12));
+}
+
+.nebula-sectionbar .nebula-sectionbar-home {
+  flex: 0 0 auto;
+}
+
+/* The bar replaces the floating back button visually but keeps it usable. */
+@media (max-width: 760px) {
+  .nebula-sectionbar {
+    top: 64px;
+    width: calc(100% - 24px);
+    margin-top: 12px;
+    border-radius: 14px;
+  }
+
+  .nebula-sectionbar a {
+    flex: 0 0 auto;
+    min-height: 40px;
+    padding: 0 13px;
+    font-size: 13px;
+  }
+}
+
+/* ------------------------------------------------------------ Pager */
+.nebula-pager {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  align-items: stretch;
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(99, 217, 233, 0.16);
+}
+
+.nebula-pager a,
+.nebula-pager button {
+  display: grid;
+  gap: 4px;
+  align-content: center;
+  min-height: 64px;
+  padding: 12px 18px;
+  border: 1px solid rgba(99, 217, 233, 0.16);
+  border-radius: 14px;
+  color: #f2f6ff;
+  background: rgba(17, 29, 51, 0.6);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color .2s ease, background-color .2s ease, transform .2s ease;
+}
+
+.nebula-pager a:hover,
+.nebula-pager button:hover,
+.nebula-pager a:focus-visible,
+.nebula-pager button:focus-visible {
+  border-color: rgba(99, 217, 233, 0.45);
+  background: rgba(17, 29, 51, 0.92);
+}
+
+.nebula-pager small {
+  color: #a2b1c8;
+  font-size: 12px;
+}
+
+.nebula-pager b {
+  font-size: 16px;
+}
+
+.nebula-pager-next {
+  text-align: end;
+}
+
+.nebula-pager-prev b::before { content: "→ "; color: #63d9e9; }
+.nebula-pager-next b::after { content: " ←"; color: #63d9e9; }
+html[dir="ltr"] .nebula-pager-prev b::before { content: "← "; }
+html[dir="ltr"] .nebula-pager-next b::after { content: " →"; }
+
+.nebula-pager-top {
+  display: inline-flex !important;
+  align-items: center;
+  gap: 8px;
+  color: #a2b1c8 !important;
+  font-size: 13px;
+}
+
+.nebula-pager-top span {
+  color: #63d9e9;
+}
+
+@media (max-width: 760px) {
+  .nebula-pager {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .nebula-pager-top {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: center;
+    min-height: 48px !important;
+  }
+}
+
+/* ------------------------------------------------------------ Changelog tools */
+.nebula-log-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 0 0 22px;
+}
+
+.nebula-log-tools button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid rgba(99, 217, 233, 0.16);
+  border-radius: 999px;
+  color: #a2b1c8;
+  background: rgba(17, 29, 51, 0.6);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nebula-log-tools button span {
+  min-width: 24px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  color: #63d9e9;
+  background: rgba(99, 217, 233, 0.11);
+  font-size: 12px;
+  text-align: center;
+}
+
+.nebula-log-tools button[aria-pressed="true"] {
+  color: #070b16;
+  border-color: transparent;
+  background: linear-gradient(135deg, #63d9e9, #a394ff);
+}
+
+.nebula-log-tools button[aria-pressed="true"] span {
+  color: #070b16;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.nebula-log-count {
+  margin-inline-start: auto;
+  color: #a2b1c8;
+  font-size: 13px;
+}
+
+.nebula-log-more {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: min(100%, 320px);
+  min-height: 48px;
+  margin: 24px auto 0;
+  border: 1px solid rgba(99, 217, 233, 0.45);
+  border-radius: 14px;
+  color: #f2f6ff;
+  background: rgba(17, 29, 51, 0.92);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nebula-log-more[hidden],
+.nebula-log-tools[hidden] {
+  display: none;
+}
+
+/* ------------------------------------------------------------ Hero guide link */
+.nebula-hero-guide {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 10px 16px 10px 18px;
+  border: 1px solid rgba(99, 217, 233, 0.3);
+  border-radius: 999px;
+  color: #f2f6ff;
+  background: rgba(17, 29, 51, 0.6);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color .2s ease, background-color .2s ease;
+}
+
+.nebula-hero-guide span {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: #070b16;
+  background: linear-gradient(135deg, #63d9e9, #a394ff);
+  font-size: 13px;
+}
+
+.nebula-hero-guide:hover,
+.nebula-hero-guide:focus-visible {
+  border-color: rgba(99, 217, 233, 0.6);
+  background: rgba(17, 29, 51, 0.92);
+}
+
+/* ------------------------------------------------------------ Guide */
+body:not([data-nuvio-view="home"]) #guide {
+  display: none;
+}
+
+.nebula-guide {
+  width: min(100% - 32px, var(--page, 1200px));
+  margin: 72px auto 40px;
+  padding: 0;
+  scroll-margin-top: 96px;
+}
+
+.nebula-guide-head {
+  max-width: 820px;
+  margin-bottom: 28px;
+}
+
+.nebula-guide-head h2 {
+  margin: 10px 0 12px;
+  font-size: clamp(28px, 4vw, 44px);
+}
+
+.nebula-guide-head p {
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.nebula-guide-intro {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.nebula-guide-intro article,
+.nebula-guide-steps li,
+.nebula-guide-map a,
+.nebula-guide-faq details {
+  border: 1px solid rgba(99, 217, 233, 0.16);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(17, 29, 51, 0.82), rgba(7, 11, 22, 0.82));
+}
+
+.nebula-guide-intro article {
+  padding: 24px;
+}
+
+.nebula-guide-intro h3 {
+  margin: 14px 0 10px;
+  font-size: 20px;
+}
+
+.nebula-guide-intro p,
+.nebula-guide-intro li {
+  color: #b2bfd4;
+  line-height: 1.85;
+}
+
+.nebula-guide-intro ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nebula-guide-intro li {
+  position: relative;
+  padding-inline-start: 20px;
+}
+
+.nebula-guide-intro li::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 2px;
+  top: .8em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #42c879;
+  box-shadow: 0 0 10px rgba(66, 200, 121, 0.45);
+}
+
+.nebula-guide-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(99, 217, 233, 0.3);
+  border-radius: 12px;
+  color: #63d9e9;
+  background: rgba(99, 217, 233, 0.08);
+  font-weight: 800;
+}
+
+.nebula-guide-subtitle {
+  margin: 44px 0 16px;
+  font-size: 22px;
+}
+
+.nebula-guide-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: none;
+}
+
+.nebula-guide-steps li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 22px;
+}
+
+.nebula-guide-steps b {
+  color: #63d9e9;
+  font-size: 13px;
+  letter-spacing: .12em;
+}
+
+.nebula-guide-steps h4 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.nebula-guide-steps p {
+  flex: 1;
+  margin: 0;
+  color: #b2bfd4;
+  line-height: 1.8;
+}
+
+.nebula-guide-steps a {
+  align-self: flex-start;
+  color: #98edf5;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nebula-guide-steps a:hover,
+.nebula-guide-steps a:focus-visible {
+  text-decoration: underline;
+}
+
+html[dir="ltr"] .nebula-guide-steps a span {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+.nebula-guide-map {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.nebula-guide-map a {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  padding: 18px;
+  color: #f2f6ff;
+  text-decoration: none;
+  transition: border-color .2s ease, transform .2s ease;
+}
+
+.nebula-guide-map a:hover,
+.nebula-guide-map a:focus-visible {
+  border-color: rgba(99, 217, 233, 0.45);
+  transform: translateY(-2px);
+}
+
+.nebula-guide-map strong {
+  font-size: 16px;
+}
+
+.nebula-guide-map small {
+  color: #a2b1c8;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.nebula-guide-faq {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.nebula-guide-faq details {
+  padding: 0;
+}
+
+.nebula-guide-faq summary {
+  position: relative;
+  padding: 18px 20px;
+  padding-inline-end: 48px;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+
+.nebula-guide-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.nebula-guide-faq summary::after {
+  content: "+";
+  position: absolute;
+  inset-inline-end: 20px;
+  top: 50%;
+  color: #63d9e9;
+  font-size: 20px;
+  transform: translateY(-50%);
+}
+
+.nebula-guide-faq details[open] {
+  border-color: rgba(99, 217, 233, 0.3);
+}
+
+.nebula-guide-faq details[open] summary::after {
+  content: "−";
+}
+
+.nebula-guide-faq p {
+  margin: 0;
+  padding: 0 20px 18px;
+  color: #b2bfd4;
+  line-height: 1.85;
+}
+
+@media (max-width: 1100px) {
+  .nebula-guide-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nebula-guide-map {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .nebula-guide {
+    width: calc(100% - 24px);
+    margin-top: 48px;
+  }
+
+  .nebula-guide-head p {
+    font-size: 15px;
+  }
+
+  .nebula-guide-intro,
+  .nebula-guide-faq {
+    grid-template-columns: 1fr;
+  }
+
+  .nebula-guide-map {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nebula-guide-map a:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .nebula-guide-steps li,
+  .nebula-guide-intro article {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .nebula-guide-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+html.nebula-tv .nebula-sectionbar {
+  top: 0;
+}
+
+/* Install buttons respond on the first tap without double-tap zoom delay. */
+.share-btn,
+.copy-btn,
+.nebula-pager a,
+.nebula-sectionbar a {
+  touch-action: manipulation;
+}
+
+/* Hero chips: keep all three on one row in both languages on narrow hero
+   cards (English labels are longer than the Arabic ones). */
+@media (max-width: 1100px) {
+  .hero-meta {
+    flex-wrap: nowrap;
+    gap: 6px;
+  }
+
+  .hero-meta span {
+    flex: 0 1 auto;
+    min-width: 0;
+    white-space: nowrap;
+  }
+
+  html[lang="en"] .hero-meta span {
+    gap: 6px;
+    padding-inline: 6px;
+    font-size: clamp(9.5px, 2.75vw, 12px);
+  }
+}
+
+/* Header mark: a square emblem instead of the squeezed banner artwork. */
+.topbar > .brand > img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  border-radius: 11px;
+}
+
+/* Static (reduced motion) ticker: no edge fade, so the first words stay legible. */
+@media (prefers-reduced-motion: reduce) {
+  .live-updates__viewport {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+/* Very narrow phones: tighter chips so English still fits on one row. */
+@media (max-width: 380px) {
+  .hero-meta {
+    gap: 4px;
+  }
+
+  html[lang="en"] .hero-meta span,
+  .hero-meta span {
+    gap: 4px;
+    padding-inline: 5px;
+    font-size: 9.5px;
+  }
+}

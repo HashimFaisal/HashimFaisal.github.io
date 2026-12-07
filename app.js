@@ -286,6 +286,7 @@ const translations = {
   'واجهت مشكلة أو عندك اقتراح؟': 'Found an issue or have a suggestion?',
   'ساعدنا على تحسين مركز Nuvio بإرسال ملاحظات واضحة.': 'Help improve Nuvio Control Center by sharing clear feedback.',
   'مركز مستقل يطوّره Hashim Faisal لتسهيل اكتشاف إضافات Nuvio ومتابعة تحديثاتها. واجهت مشكلة أو عندك اقتراح؟ نرحّب بملاحظاتك.': 'An independent hub maintained by Hashim Faisal to make Nuvio add-ons and updates easier to discover. Have an issue or suggestion? Your feedback is welcome.',
+  'مركز مستقل يطوّره هاشم فيصل (Hashim Faisal) لتسهيل اكتشاف إضافات Nuvio ومتابعة تحديثاتها. واجهت مشكلة أو عندك اقتراح؟ نرحّب بملاحظاتك.': 'An independent hub maintained by Hashim Faisal to make Nuvio add-ons and updates easier to discover. Have an issue or suggestion? Your feedback is welcome.',
   'تابع آخر تحديثات الإضافات والنظام ↗': 'Follow the latest add-on and system updates ↗',
   'الإبلاغ عن مشكلة': 'Report a Problem',
   'أرسل وصف المشكلة وخطوات تكرارها عبر GitHub ↗': 'Describe the issue and how to reproduce it on GitHub ↗',
@@ -433,6 +434,44 @@ const translations = {
   'كتالوجات وبيانات اكتشاف إضافية من TMDB. أنشئ إعدادك الخاص من صفحة المزود ثم ثبّته في Nuvio.': 'Additional TMDB catalogs and discovery metadata. Create your own configuration on the provider page, then install it in Nuvio.',
   'إعداد API ↗': 'Configure API ↗',
   'يتطلب إعداد API': 'API setup required',
+  "ما هو هذا الموقع؟": "What is this site?",
+  "مركز Nuvio دليل مستقل ومجاني يجمع كل ما تحتاجه لتطبيق Nuvio في مكان واحد: إضافات جاهزة للتثبيت، روابط تنزيل التطبيق لكل جهاز، وفحص تلقائي يخبرك أي الخدمات تعمل الآن.": "Nuvio Control Center is a free, independent guide that gathers everything you need for the Nuvio app in one place: ready-to-install add-ons, app downloads for every device, and automatic checks that show which services are working right now.",
+  "ما هو Nuvio؟": "What is Nuvio?",
+  "Nuvio تطبيق مجاني ومفتوح المصدر لتنظيم مكتبة الأفلام والمسلسلات وتشغيلها على الموبايل والتلفاز والكمبيوتر. يعتمد على إضافات (Add-ons) متوافقة مع Stremio تضيف الكتالوجات والبيانات والترجمات.": "Nuvio is a free, open-source app for organizing and playing your movie and TV library on phones, TVs, and computers. It relies on Stremio-compatible add-ons that provide catalogs, metadata, and subtitles.",
+  "لماذا تستخدم هذا الموقع؟": "Why use this site?",
+  "إضافات مختارة مع رابط Manifest جاهز للنسخ أو التثبيت بضغطة.": "Curated add-ons with a Manifest link ready to copy or install in one tap.",
+  "روابط التنزيل الرسمية والمجتمعية مرتبة حسب نوع الجهاز.": "Official and community downloads sorted by device type.",
+  "حالة كل إضافة وإصدارها، تُحدَّث تلقائياً من تقرير الفحص.": "Each add-on's status and version, refreshed automatically from the health report.",
+  "سجل يوضح كل إضافة جديدة وكل تحديث وتغيّر في الحالة.": "A changelog that records every new add-on, update, and status change.",
+  "ابدأ في أربع خطوات": "Get started in four steps",
+  "نزّل التطبيق": "Download the app",
+  "افتح مركز التنزيلات واختر جهازك: موبايل أو تلفاز أو كمبيوتر، ثم نزّل النسخة المناسبة.": "Open the download center, pick your device (phone, TV, or computer), and download the matching build.",
+  "اختر إضافة": "Choose an add-on",
+  "تصفّح مكتبة الإضافات واستخدم التصنيفات أو البحث للوصول إلى الكتالوجات والترجمات والتقييمات.": "Browse the add-on library and use the filters or search to find catalogs, subtitles, and ratings.",
+  "ثبّتها في Nuvio": "Install it in Nuvio",
+  "اضغط زر التثبيت لفتحها مباشرة في Nuvio، أو انسخ رابط Manifest والصقه في الإعدادات ثم الإضافات.": "Tap install to open it directly in Nuvio, or copy the Manifest link and paste it under Settings, then Add-ons.",
+  "تابع التحديثات": "Stay up to date",
+  "راجع حالة النظام وسجل التغييرات لتعرف أي إضافة تعمل الآن وما الذي تغيّر مؤخراً.": "Check the system status and changelog to see which add-ons work right now and what changed recently.",
+  "دليل الأقسام": "Section guide",
+  "كل الإضافات مع وصفها وحالتها ورابط التثبيت.": "Every add-on with its description, status, and install link.",
+  "نسخ Nuvio الرسمية والمجتمعية لكل جهاز.": "Official and community Nuvio builds for every device.",
+  "نتائج الفحص التلقائي وعدد الإضافات المتاحة.": "Automatic check results and the number of available add-ons.",
+  "كل إضافة جديدة وتحديث إصدار وتغيّر حالة بالتاريخ.": "Every new add-on, version update, and status change by date.",
+  "الإبلاغ عن مشكلة أو اقتراح إضافة جديدة.": "Report a problem or suggest a new add-on.",
+  "أسئلة شائعة": "Frequently asked questions",
+  "ما هو رابط Manifest؟": "What is a Manifest link?",
+  "رابط ينتهي غالباً بـ manifest.json يعرّف Nuvio بما تقدمه الإضافة من كتالوجات أو بيانات أو ترجمات. يكفي لصقه في قسم الإضافات داخل التطبيق.": "A link that usually ends in manifest.json and tells Nuvio what the add-on provides: catalogs, metadata, or subtitles. Just paste it into the Add-ons section of the app.",
+  "لماذا تحتاج بعض الإضافات إلى إعداد؟": "Why do some add-ons need setup?",
+  "بعض الإضافات تتيح اختيار اللغات أو المصادر أو إضافة مفتاح API. اضغط زر الإعداد، أنشئ إعدادك في صفحة المزود، ثم ثبّت الرابط الناتج.": "Some add-ons let you pick languages or sources, or add an API key. Tap the setup button, create your configuration on the provider page, then install the generated link.",
+  "أي نسخة أنزّل لجهازي؟": "Which build should I download?",
+  "معظم الهواتف الحديثة تستخدم ARM64. إذا لم تعرف معمارية جهازك اختر ARM64 أولاً، وARMv7 للأجهزة القديمة، وx86 للمحاكيات وبعض أجهزة الكمبيوتر.": "Most modern phones use ARM64. If you are unsure, try ARM64 first; use ARMv7 for older devices and x86 for emulators and some computers.",
+  "ما الفرق بين رسمي ومجتمعي؟": "What is the difference between official and community?",
+  "النسخ الرسمية تصدر من فريق Nuvio، أما المجتمعية فيطوّرها مطورون مستقلون بميزات إضافية وقد تكون تجريبية.": "Official builds come from the Nuvio team. Community builds are made by independent developers with extra features and may be experimental.",
+  "ماذا تعني حالة الإضافة؟": "What does an add-on status mean?",
+  "يفحص النظام كل إضافة تلقائياً. متاح يعني أن الرابط يستجيب الآن، ويظهر بجانبه رقم الإصدار ووقت آخر فحص.": "The system checks every add-on automatically. Available means the link responds right now, shown with its version and the time of the last check.",
+  "هل الموقع يستضيف الملفات أو المحتوى؟": "Does the site host files or content?",
+  "لا. الموقع دليل فقط، وكل الروابط تفتح المصادر الأصلية لدى المطورين. استخدم الإضافات بما يتوافق مع القوانين في بلدك.": "No. The site is only a guide, and every link opens the developers' original sources. Use add-ons in line with the laws of your country.",
+  "اقرأ دليل الموقع": "Read the site guide",
 };
 
 const reverseTranslations = Object.fromEntries(
@@ -523,7 +562,17 @@ function applyLanguage() {
 
   translateStaticText();
   updateShareButtonLabels();
-  if (latestReport) renderDeviceCardStatuses(latestReport);
+  if (latestReport) {
+    renderDeviceCardStatuses(latestReport);
+    const healthDetail = $('#health-detail');
+    if (healthDetail && Number.isFinite(latestReport.passed) && Number.isFinite(latestReport.total)) {
+      healthDetail.textContent = `${latestReport.passed}/${latestReport.total} ${t('فحوصات ناجحة')}`;
+    }
+    const healthState = $('#health-state');
+    if (healthState && typeof latestReport.ok === 'boolean') {
+      healthState.textContent = t(latestReport.ok ? 'سليم' : 'يحتاج مراجعة');
+    }
+  }
   loadLiveUpdates();
 
   const changelogList = $('#changelog-list');
@@ -677,30 +726,45 @@ function installShareButtons() {
     button.textContent = buttonLabel;
     button.setAttribute('aria-label', `${buttonLabel} ${name}`);
 
-    button.addEventListener('click', async () => {
-      let copied = false;
+    button.addEventListener('click', () => {
+      // Open Nuvio first, synchronously inside the tap. Waiting for the
+      // clipboard promise used to delay the hand-off to the app on phones
+      // (and could lose the user gesture), so the copy now runs alongside.
+      let clipboardWrite = null;
       try {
-        if (navigator.clipboard?.writeText) {
-          await navigator.clipboard.writeText(manifestUrl);
-          copied = true;
-        }
+        clipboardWrite = navigator.clipboard?.writeText
+          ? navigator.clipboard.writeText(manifestUrl)
+          : null;
       } catch (error) {
         console.warn('Clipboard API failed:', error);
       }
 
-      if (!copied) {
+      window.location.href = deepLink;
+
+      const copyFallback = () => {
         const field = document.createElement('textarea');
         field.value = manifestUrl;
+        field.setAttribute('readonly', '');
         field.style.position = 'fixed';
         field.style.opacity = '0';
         document.body.appendChild(field);
         field.select();
-        copied = document.execCommand('copy');
+        let copied = false;
+        try { copied = document.execCommand('copy'); } catch { copied = false; }
         field.remove();
-      }
+        return copied;
+      };
 
-      toast(copied ? t('تم نسخ رابط Manifest بنجاح') : t('تعذر النسخ من هذا المتصفح'));
-      window.location.href = deepLink;
+      if (clipboardWrite) {
+        clipboardWrite
+          .then(() => toast(t('تم نسخ رابط Manifest بنجاح')))
+          .catch(error => {
+            console.warn('Clipboard API failed:', error);
+            toast(copyFallback() ? t('تم نسخ رابط Manifest بنجاح') : t('تعذر النسخ من هذا المتصفح'));
+          });
+      } else {
+        toast(copyFallback() ? t('تم نسخ رابط Manifest بنجاح') : t('تعذر النسخ من هذا المتصفح'));
+      }
     });
 
     actions.appendChild(button);
@@ -918,6 +982,9 @@ function renderManifestStatuses(report) {
     const manifestNode = card?.querySelector('.manifest-url');
     const manifestUrl = manifestNode?.textContent.trim();
     if (!manifestUrl || !/^https:\/\//i.test(manifestUrl)) return;
+    // These hosts do not send CORS headers, so a browser fetch always fails
+    // with a console error. The server-side health report already has the version.
+    if (CORS_BLOCKED_MANIFEST_HOSTS.has(new URL(manifestUrl).hostname)) return;
 
     fetch(manifestUrl, { cache: 'no-store' })
       .then(response => {
@@ -1146,6 +1213,8 @@ async function loadStatus() {
     console.error('Status loading failed:', error);
   }
 }
+const CORS_BLOCKED_MANIFEST_HOSTS = new Set(['subtitlevideo.com', 'www.subtitlevideo.com']);
+
 function versionNodes(text) {
   const parts = String(text).split(/(\d+(?:\.\d+)+(?:-[A-Za-z0-9.]+)*)/);
   return parts.filter(Boolean).map((part, index) => {
