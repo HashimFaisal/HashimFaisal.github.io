@@ -1091,6 +1091,110 @@
   }, { passive: true });
 
   /* ------------------------------------------------------------------------
+     6c. Globe video: stop decoding the 1080p loop whenever it is off screen,
+         the tab is hidden, or a section view is open; resume where it was.
+     ------------------------------------------------------------------------ */
+  const globeVideo = $('.globe-video');
+  if (globeVideo) {
+    let globeOnScreen = true;
+    let pausedByNebula = false;
+    const syncGlobe = () => {
+      const wanted = globeOnScreen && !document.hidden && (body.dataset.nuvioView || 'home') === 'home';
+      if (!wanted && !globeVideo.paused) {
+        globeVideo.pause();
+        pausedByNebula = true;
+      } else if (wanted && pausedByNebula) {
+        pausedByNebula = false;
+        const playing = globeVideo.play();
+        if (playing && playing.catch) playing.catch(() => {});
+      }
+    };
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(entries => {
+        globeOnScreen = entries[entries.length - 1].isIntersecting;
+        syncGlobe();
+      }).observe(globeVideo);
+    }
+    document.addEventListener('visibilitychange', syncGlobe);
+    new MutationObserver(syncGlobe).observe(body, { attributes: true, attributeFilter: ['data-nuvio-view'] });
+  }
+
+  /* ------------------------------------------------------------------------
+     6d. Offline cache for instant repeat visits (production host only, so
+         local tests and previews keep talking to the network directly).
+     ------------------------------------------------------------------------ */
+  if ('serviceWorker' in navigator && /(^|\.)github\.io$/.test(location.hostname)) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js', { scope: './' }).catch(() => {});
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     6e. Freshness badges: add-ons added or updated in the last 7 days get a
+         small "New" / "Updated" pill, taken from data/changelog.json.
+     ------------------------------------------------------------------------ */
+  const freshCopy = {
+    ar: { added: 'جديد', version: 'محدّث', addedTitle: 'أضيفت خلال آخر 7 أيام', versionTitle: 'تحدّثت خلال آخر 7 أيام' },
+    en: { added: 'New', version: 'Updated', addedTitle: 'Added in the last 7 days', versionTitle: 'Updated in the last 7 days' }
+  };
+  const freshByName = new Map();
+  const normalizeName = value => String(value || '').replace(/\s+/g, ' ').trim().toLocaleLowerCase();
+
+  function renderFreshBadges() {
+    const words = freshCopy[lang()];
+    $$('#plugins .plugin-card').forEach(card => {
+      const info = freshByName.get(normalizeName(card.querySelector('h3')?.textContent));
+      let badge = card.querySelector('.nebula-fresh');
+      if (!info) {
+        badge?.remove();
+        return;
+      }
+      if (!badge) {
+        badge = document.createElement('span');
+        const top = card.querySelector('.plugin-top');
+        const tag = top?.querySelector('.type-tag');
+        if (tag) tag.before(badge);
+        else if (top) top.append(badge);
+        else return;
+      }
+      badge.className = `nebula-fresh nebula-fresh--${info.type}`;
+      badge.textContent = words[info.type];
+      badge.title = words[`${info.type}Title`];
+    });
+  }
+
+  if ($('#plugins .plugin-card')) {
+    const loadFresh = () => fetch('data/changelog.json', { cache: 'no-cache' })
+      .then(response => (response.ok ? response.json() : []))
+      .then(entries => {
+        if (!Array.isArray(entries)) return;
+        const cutoff = Date.now() - 7 * 24 * 60 * 60 * 1000;
+        entries.forEach(entry => {
+          const time = Date.parse(entry?.date);
+          if (!Number.isFinite(time) || time < cutoff || time > Date.now() + 3600000) return;
+          if (!['added', 'version'].includes(entry?.type)) return;
+          const title = typeof entry.title === 'string' ? entry.title : '';
+          const name = (typeof entry.source === 'string' && entry.source.trim())
+            || title.match(/^إضافة مصدر جديد:\s*(.+)$/)?.[1]
+            || title.match(/^تحديث إصدار\s+(.+)$/)?.[1]
+            || '';
+          if (!name) return;
+          const key = normalizeName(name);
+          const previous = freshByName.get(key);
+          // "New" wins over "Updated" so a fresh add-on keeps its badge.
+          if (!previous || (entry.type === 'added' && previous.type !== 'added') || (previous.type === entry.type && time > previous.time)) {
+            freshByName.set(key, { type: entry.type, time });
+          }
+        });
+        renderFreshBadges();
+      })
+      .catch(() => {});
+    if ('requestIdleCallback' in window) requestIdleCallback(loadFresh, { timeout: 2500 });
+    else window.setTimeout(loadFresh, 900);
+    new MutationObserver(renderFreshBadges).observe(root, { attributes: true, attributeFilter: ['lang'] });
+  }
+
+  /* ------------------------------------------------------------------------
      7. Opening sequence: once per browser session, purely visual and never
         intercepts input. Skipped entirely with reduced motion.
      ------------------------------------------------------------------------ */
