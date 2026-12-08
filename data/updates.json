@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:StremList:version:2.24.1",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.24.1",
+      "en": "StremList updated to version 2.24.1"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.24.0 إلى 2.24.1.",
+      "en": "Updated from version 2.24.0 to 2.24.1."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-08T11:48:41.462225Z",
+    "expiresAt": "2026-12-09T11:48:41.462225Z"
+  },
+  {
     "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.6",
     "type": "app",
     "title": {
@@ -448,20 +463,5 @@
     "url": "https://discussio.elfhosted.com/manifest.json",
     "publishedAt": "2026-12-07T13:03:09.403339Z",
     "expiresAt": "2026-12-08T13:03:09.403339Z"
-  },
-  {
-    "id": "addon:Rodrigo's Catalog:version:1.20261207.0900",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث Rodrigo's Catalog إلى الإصدار 1.20261207.0900",
-      "en": "Rodrigo's Catalog updated to version 1.20261207.0900"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.20261130.0901 إلى 1.20261207.0900.",
-      "en": "Updated from version 1.20261130.0901 to 1.20261207.0900."
-    },
-    "url": "https://digok.github.io/nuvio-catalog/manifest.json",
-    "publishedAt": "2026-12-07T11:10:16.630672Z",
-    "expiresAt": "2026-12-08T11:10:16.630672Z"
   }
 ]

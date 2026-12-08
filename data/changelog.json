@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-19T05:00:51.910Z",
-    "type": "updated",
-    "title": "تنظيف بطاقة SubtitleVideo وتوحيد زر التثبيت",
-    "detail": "إزالة النص التوضيحي أسفل زر التثبيت، وتوحيد حدود الزر وحوافه ومسافاته مع أزرار بطاقات الإضافات."
-  },
-  {
     "date": "2026-11-19T04:57:57.370Z",
     "type": "updated",
     "title": "تفعيل رابط Manifest مباشر لـ SubtitleVideo",
@@ -917,5 +911,15 @@
     "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.6",
     "old_version": "1.1.0-beta.5",
     "new_version": "1.1.0-beta.6"
+  },
+  {
+    "date": "2026-12-08T11:48:41.462225+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.24.0 إلى 2.24.1.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.24.0",
+    "new_version": "2.24.1"
   }
 ]
