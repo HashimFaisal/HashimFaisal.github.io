@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T11:48:41.461269+00:00",
+  "checked_at": "2026-12-08T23:25:38.716285+00:00",
   "ok": true,
   "passed": 96,
   "total": 96,
@@ -2020,24 +2020,11 @@
     }
   ],
   "change_summary": {
-    "count": 1,
-    "by_type": {
-      "version": 1
-    },
-    "events": [
-      {
-        "date": "2026-12-08T11:48:41.462225+00:00",
-        "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.24.0 إلى 2.24.1.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.24.0",
-        "new_version": "2.24.1"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 1,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "healthy",
     "alert_count": 0,
