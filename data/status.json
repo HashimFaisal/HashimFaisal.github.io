@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T13:33:25.509680+00:00",
+  "checked_at": "2026-12-08T00:51:36.459121+00:00",
   "ok": true,
   "passed": 96,
   "total": 96,
@@ -108,52 +108,52 @@
     ]
   },
   "release": {
-    "tag": "1.1.0-beta.5",
-    "app_version": "1.1.0-beta.5",
+    "tag": "1.1.0-beta.6",
+    "app_version": "1.1.0-beta.6",
     "channel": "beta",
     "repository": "NuvioMedia/NuvioMobile",
-    "name": "Beta 1.1.0 (5)",
-    "published_at": "2026-12-04T18:03:13Z",
-    "html_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.5",
+    "name": "Beta 1.1.0 (6)",
+    "published_at": "2026-12-07T21:37:59Z",
+    "html_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.6",
     "assets": [
       {
         "label": "ARM64",
         "name": "androidApp-full-arm64-v8a-release.apk",
-        "size_bytes": 68756800,
-        "uploaded_at": "2026-12-04T17:53:11Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/androidApp-full-arm64-v8a-release.apk",
+        "size_bytes": 68921188,
+        "uploaded_at": "2026-12-07T20:46:51Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/androidApp-full-arm64-v8a-release.apk",
         "ok": true
       },
       {
         "label": "ARMv7",
         "name": "androidApp-full-armeabi-v7a-release.apk",
-        "size_bytes": 65881882,
-        "uploaded_at": "2026-12-04T17:53:10Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/androidApp-full-armeabi-v7a-release.apk",
+        "size_bytes": 66046422,
+        "uploaded_at": "2026-12-07T20:46:51Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/androidApp-full-armeabi-v7a-release.apk",
         "ok": true
       },
       {
         "label": "x86",
         "name": "androidApp-full-x86-release.apk",
-        "size_bytes": 71842022,
-        "uploaded_at": "2026-12-04T17:53:10Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/androidApp-full-x86-release.apk",
+        "size_bytes": 72006758,
+        "uploaded_at": "2026-12-07T20:46:51Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/androidApp-full-x86-release.apk",
         "ok": true
       },
       {
         "label": "x86_64",
         "name": "androidApp-full-x86_64-release.apk",
-        "size_bytes": 71862999,
-        "uploaded_at": "2026-12-04T17:53:10Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/androidApp-full-x86_64-release.apk",
+        "size_bytes": 72027571,
+        "uploaded_at": "2026-12-07T20:46:51Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/androidApp-full-x86_64-release.apk",
         "ok": true
       },
       {
         "label": "iOS IPA",
-        "name": "nuvio-1.1.0-beta.5-full-release.ipa",
-        "size_bytes": 85799562,
-        "uploaded_at": "2026-12-04T17:53:11Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/nuvio-1.1.0-beta.5-full-release.ipa",
+        "name": "nuvio-1.1.0-beta.6-full-release.ipa",
+        "size_bytes": 86012361,
+        "uploaded_at": "2026-12-07T20:46:51Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-full-release.ipa",
         "ok": true
       }
     ]
@@ -1010,7 +1010,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "0.28.4",
+      "version": "0.28.7",
       "manifest_id": "community.popcorn-notes",
       "url": "https://popcorn-notes.lsoares.workers.dev/manifest.json",
       "failure_code": "healthy",
@@ -1023,7 +1023,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.23.2",
+      "version": "2.24.0",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -1951,7 +1951,7 @@
       "type": "release",
       "channel": "beta",
       "ok": true,
-      "tag": "1.1.0-beta.5",
+      "tag": "1.1.0-beta.6",
       "error": null,
       "failure_code": "healthy",
       "failure_category": "healthy",
@@ -1963,8 +1963,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 68756800,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/androidApp-full-arm64-v8a-release.apk",
+      "size_bytes": 68921188,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/androidApp-full-arm64-v8a-release.apk",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1975,8 +1975,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 65881882,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/androidApp-full-armeabi-v7a-release.apk",
+      "size_bytes": 66046422,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/androidApp-full-armeabi-v7a-release.apk",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1987,8 +1987,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 71842022,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/androidApp-full-x86-release.apk",
+      "size_bytes": 72006758,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/androidApp-full-x86-release.apk",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1999,8 +1999,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 71862999,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/androidApp-full-x86_64-release.apk",
+      "size_bytes": 72027571,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/androidApp-full-x86_64-release.apk",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2011,8 +2011,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 85799562,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/nuvio-1.1.0-beta.5-full-release.ipa",
+      "size_bytes": 86012361,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-full-release.ipa",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2020,11 +2020,46 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 3,
+    "by_type": {
+      "release": 1,
+      "version": 2
+    },
+    "events": [
+      {
+        "date": "2026-12-08T00:51:36.459894+00:00",
+        "type": "version",
+        "title": "تحديث إصدار Subtitles: Extended",
+        "detail": "من 0.28.4 إلى 0.28.7.",
+        "source": "Subtitles: Extended",
+        "source_url": "https://popcorn-notes.lsoares.workers.dev/manifest.json",
+        "old_version": "0.28.4",
+        "new_version": "0.28.7"
+      },
+      {
+        "date": "2026-12-08T00:51:36.459894+00:00",
+        "type": "version",
+        "title": "تحديث إصدار StremList",
+        "detail": "من 2.23.2 إلى 2.24.0.",
+        "source": "StremList",
+        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+        "old_version": "2.23.2",
+        "new_version": "2.24.0"
+      },
+      {
+        "date": "2026-12-08T00:51:36.459894+00:00",
+        "type": "release",
+        "channel": "beta",
+        "title": "صدور تحديث Nuvio: 1.1.0-beta.6",
+        "detail": "الإصدار السابق كان 1.1.0-beta.5.",
+        "source": "Nuvio App",
+        "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.6",
+        "old_version": "1.1.0-beta.5",
+        "new_version": "1.1.0-beta.6"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 3,
   "proactive_monitoring": {
     "status": "healthy",
     "alert_count": 0,
@@ -2038,7 +2073,7 @@
       "evaluated_failure_count": 0,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
-      "history_window_size": 98,
+      "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "low",

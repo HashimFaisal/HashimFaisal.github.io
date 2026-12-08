@@ -1,5 +1,50 @@
 [
   {
+    "id": "addon:Subtitles: Extended:version:0.28.7",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Subtitles: Extended إلى الإصدار 0.28.7",
+      "en": "Subtitles: Extended updated to version 0.28.7"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 0.28.4 إلى 0.28.7.",
+      "en": "Updated from version 0.28.4 to 0.28.7."
+    },
+    "url": "https://popcorn-notes.lsoares.workers.dev/manifest.json",
+    "publishedAt": "2026-12-08T00:51:36.459894Z",
+    "expiresAt": "2026-12-09T00:51:36.459894Z"
+  },
+  {
+    "id": "addon:StremList:version:2.24.0",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.24.0",
+      "en": "StremList updated to version 2.24.0"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.23.2 إلى 2.24.0.",
+      "en": "Updated from version 2.23.2 to 2.24.0."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-08T00:51:36.459894Z",
+    "expiresAt": "2026-12-09T00:51:36.459894Z"
+  },
+  {
+    "id": "app:release:beta:1.1.0-beta.6",
+    "type": "app",
+    "title": {
+      "ar": "نسخة تجريبية جديدة من Nuvio: 1.1.0-beta.6",
+      "en": "New Nuvio beta release: 1.1.0-beta.6"
+    },
+    "description": {
+      "ar": "أصبحت النسخة التجريبية من Nuvio 1.1.0-beta.6 متاحة للتجربة.",
+      "en": "Nuvio beta version 1.1.0-beta.6 is now available for testing."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.6",
+    "publishedAt": "2026-12-08T00:51:36.459894Z",
+    "expiresAt": "2026-12-09T00:51:36.459894Z"
+  },
+  {
     "id": "addon:Radios:added:1.0.0",
     "type": "addon",
     "title": {
@@ -358,20 +403,5 @@
     "url": "https://digok.github.io/nuvio-catalog/manifest.json",
     "publishedAt": "2026-12-07T11:10:16.630672Z",
     "expiresAt": "2026-12-08T11:10:16.630672Z"
-  },
-  {
-    "id": "addon:Pictorium:version:1.29.3",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث Pictorium إلى الإصدار 1.29.3",
-      "en": "Pictorium updated to version 1.29.3"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.29.1 إلى 1.29.3.",
-      "en": "Updated from version 1.29.1 to 1.29.3."
-    },
-    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
-    "publishedAt": "2026-12-06T20:24:44.618284Z",
-    "expiresAt": "2026-12-07T20:24:44.618284Z"
   }
 ]
