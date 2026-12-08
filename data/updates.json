@@ -1,5 +1,65 @@
 [
   {
+    "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.6",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Mobile: 1.1.0-beta.6",
+      "en": "New Nuvio Mobile app release: 1.1.0-beta.6"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Mobile برقم 1.1.0-beta.6. اضغط للتفاصيل.",
+      "en": "A new Nuvio Mobile release (1.1.0-beta.6) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.6",
+    "publishedAt": "2026-12-08T02:04:15.194724Z",
+    "expiresAt": "2026-12-09T02:04:15.194724Z"
+  },
+  {
+    "id": "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.6",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Mobile for iOS: 1.1.0-beta.6",
+      "en": "New Nuvio Mobile for iOS app release: 1.1.0-beta.6"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Mobile for iOS برقم 1.1.0-beta.6. اضغط للتفاصيل.",
+      "en": "A new Nuvio Mobile for iOS release (1.1.0-beta.6) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.6",
+    "publishedAt": "2026-12-08T02:04:15.194724Z",
+    "expiresAt": "2026-12-09T02:04:15.194724Z"
+  },
+  {
+    "id": "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.1",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق NuvioCodeineXO: v6.2.1",
+      "en": "New NuvioCodeineXO app release: v6.2.1"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من NuvioCodeineXO برقم v6.2.1. اضغط للتفاصيل.",
+      "en": "A new NuvioCodeineXO release (v6.2.1) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/tag/v6.2.1",
+    "publishedAt": "2026-12-08T02:04:15.194724Z",
+    "expiresAt": "2026-12-09T02:04:15.194724Z"
+  },
+  {
+    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.6",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.6",
+      "en": "New Nuvio Arc app release: 1.2.0-arc.6"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.6. اضغط للتفاصيل.",
+      "en": "A new Nuvio Arc release (1.2.0-arc.6) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.6",
+    "publishedAt": "2026-12-08T02:04:15.194724Z",
+    "expiresAt": "2026-12-09T02:04:15.194724Z"
+  },
+  {
     "id": "addon:Subtitles: Extended:version:0.28.7",
     "type": "addon",
     "title": {
