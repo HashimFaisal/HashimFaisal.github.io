@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-19T04:57:57.370Z",
-    "type": "updated",
-    "title": "تفعيل رابط Manifest مباشر لـ SubtitleVideo",
-    "detail": "إضافة Manifest الخاص باللغتين العربية والإنجليزية إلى بطاقة SubtitleVideo، وربطه بزر التثبيت في Nuvio وفحص الحالة التلقائي."
-  },
-  {
     "date": "2026-11-19T07:50:00+03:00",
     "type": "updated",
     "title": "توحيد بطاقة SubtitleVideo مع بطاقات الترجمات",
@@ -921,5 +915,15 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.24.0",
     "new_version": "2.24.1"
+  },
+  {
+    "date": "2026-12-09T07:55:25.024147+00:00",
+    "type": "version",
+    "title": "تحديث إصدار CinemaBox",
+    "detail": "من 2.6.5 إلى 2.8.0.",
+    "source": "CinemaBox",
+    "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+    "old_version": "2.6.5",
+    "new_version": "2.8.0"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T06:29:55.146351+00:00",
+  "checked_at": "2026-12-09T07:55:25.023511+00:00",
   "ok": true,
   "passed": 96,
   "total": 96,
@@ -711,7 +711,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.6.5",
+      "version": "2.8.0",
       "manifest_id": "cinemabox",
       "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
       "failure_code": "healthy",
@@ -2020,11 +2020,24 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 1,
+    "by_type": {
+      "version": 1
+    },
+    "events": [
+      {
+        "date": "2026-12-09T07:55:25.024147+00:00",
+        "type": "version",
+        "title": "تحديث إصدار CinemaBox",
+        "detail": "من 2.6.5 إلى 2.8.0.",
+        "source": "CinemaBox",
+        "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+        "old_version": "2.6.5",
+        "new_version": "2.8.0"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 1,
   "proactive_monitoring": {
     "status": "healthy",
     "alert_count": 0,

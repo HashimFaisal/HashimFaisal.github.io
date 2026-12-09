@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:CinemaBox:version:2.8.0",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث CinemaBox إلى الإصدار 2.8.0",
+      "en": "CinemaBox updated to version 2.8.0"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.6.5 إلى 2.8.0.",
+      "en": "Updated from version 2.6.5 to 2.8.0."
+    },
+    "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+    "publishedAt": "2026-12-09T07:55:25.024147Z",
+    "expiresAt": "2026-12-10T07:55:25.024147Z"
+  },
+  {
     "id": "addon:StremList:version:2.24.1",
     "type": "addon",
     "title": {
