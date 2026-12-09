@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.6",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.6",
+      "en": "New Nuvio Enhanced app release: 1.1.0-beta.6"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.6. اضغط للتفاصيل.",
+      "en": "A new Nuvio Enhanced release (1.1.0-beta.6) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.6",
+    "publishedAt": "2026-12-09T12:49:47.001209Z",
+    "expiresAt": "2026-12-10T12:49:47.001209Z"
+  },
+  {
     "id": "addon:CinemaBox:version:2.8.0",
     "type": "addon",
     "title": {
@@ -13,20 +28,5 @@
     "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
     "publishedAt": "2026-12-09T07:55:25.024147Z",
     "expiresAt": "2026-12-10T07:55:25.024147Z"
-  },
-  {
-    "id": "addon:StremList:version:2.24.1",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.24.1",
-      "en": "StremList updated to version 2.24.1"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.24.0 إلى 2.24.1.",
-      "en": "Updated from version 2.24.0 to 2.24.1."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-08T11:48:41.462225Z",
-    "expiresAt": "2026-12-09T11:48:41.462225Z"
   }
 ]
