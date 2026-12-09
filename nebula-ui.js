@@ -1091,7 +1091,7 @@
   }, { passive: true });
 
   /* ------------------------------------------------------------------------
-     6c. Globe video: stop decoding the 1080p loop whenever it is off screen,
+     6c. Globe video: stop decoding the globe loop whenever it is off screen,
          the tab is hidden, or a section view is open; resume where it was.
      ------------------------------------------------------------------------ */
   const globeVideo = $('.globe-video');
