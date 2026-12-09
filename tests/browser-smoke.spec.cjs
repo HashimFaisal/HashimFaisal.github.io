@@ -839,8 +839,11 @@ test('all active UI source colors stay within the unified Nuvio palette', async 
   for (const token of ['--cyan-light:', '--on-accent:', '--success: #42c879;', '--danger: #ff8292;']) {
     expect(styleCss).toContain(token);
   }
-  const video = page.locator('.globe-video source');
-  await expect(video).toHaveAttribute('src', 'assets/black-marble-2016-night-1080p.mp4');
+  const videoSources = page.locator('.globe-video source');
+  await expect(videoSources).toHaveCount(2);
+  await expect(videoSources.nth(0)).toHaveAttribute('src', 'assets/black-marble-2016-night-960.webm');
+  await expect(videoSources.nth(1)).toHaveAttribute('src', 'assets/black-marble-2016-night-960.mp4');
+  await expect(page.locator('.globe-video')).toHaveAttribute('poster', 'assets/black-marble-poster.webp');
   await expect(page.locator('.globe-video')).toHaveCSS('filter', 'none');
 });
 
