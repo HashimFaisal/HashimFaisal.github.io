@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-19T07:50:00+03:00",
-    "type": "updated",
-    "title": "توحيد بطاقة SubtitleVideo مع بطاقات الترجمات",
-    "detail": "تحديث بطاقة SubtitleVideo لتستخدم نفس تنسيق بطاقات قسم الترجمات، وإزالة وسم تجريبي بعد تأكيد توافقها مع Nuvio."
-  },
-  {
-    "date": "2026-11-19T12:00:00+03:00",
-    "type": "added",
-    "title": "إضافة SubtitleVideo للاختبار",
-    "detail": "إضافة صفحة إعداد SubtitleVideo إلى قسم الترجمات بشكل تجريبي؛ اختر English وArabic لتوليد Manifest خاص، مع التنبيه إلى احتمال تداخل النتائج مع OpenSubtitles وSubDL."
-  },
-  {
     "date": "2026-11-19T06:00:00+03:00",
     "type": "updated",
     "title": "حصر قسم الترجمات بالعربية والإنجليزية",
@@ -925,5 +913,25 @@
     "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
     "old_version": "2.6.5",
     "new_version": "2.8.0"
+  },
+  {
+    "date": "2026-12-09T23:18:38.191181+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Pictorium",
+    "detail": "من 1.29.3 إلى 1.29.4.",
+    "source": "Pictorium",
+    "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "old_version": "1.29.3",
+    "new_version": "1.29.4"
+  },
+  {
+    "date": "2026-12-09T23:18:38.191181+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.24.1 إلى 2.24.2.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.24.1",
+    "new_version": "2.24.2"
   }
 ]
