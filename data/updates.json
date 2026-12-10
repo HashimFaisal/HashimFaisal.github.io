@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.6",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio TV: 1.2.0-beta.6",
+      "en": "New Nuvio TV app release: 1.2.0-beta.6"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio TV برقم 1.2.0-beta.6. اضغط للتفاصيل.",
+      "en": "A new Nuvio TV release (1.2.0-beta.6) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.6",
+    "publishedAt": "2026-12-10T04:11:59.011852Z",
+    "expiresAt": "2026-12-11T04:11:59.011852Z"
+  },
+  {
     "id": "addon:Pictorium:version:1.29.4",
     "type": "addon",
     "title": {
