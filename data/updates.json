@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:Pictorium:version:1.29.5",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Pictorium إلى الإصدار 1.29.5",
+      "en": "Pictorium updated to version 1.29.5"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.29.4 إلى 1.29.5.",
+      "en": "Updated from version 1.29.4 to 1.29.5."
+    },
+    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "publishedAt": "2026-12-10T11:32:58.594772Z",
+    "expiresAt": "2026-12-11T11:32:58.594772Z"
+  },
+  {
     "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.6",
     "type": "app",
     "title": {
@@ -58,20 +73,5 @@
     "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.6",
     "publishedAt": "2026-12-09T12:49:47.001209Z",
     "expiresAt": "2026-12-10T12:49:47.001209Z"
-  },
-  {
-    "id": "addon:CinemaBox:version:2.8.0",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث CinemaBox إلى الإصدار 2.8.0",
-      "en": "CinemaBox updated to version 2.8.0"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.6.5 إلى 2.8.0.",
-      "en": "Updated from version 2.6.5 to 2.8.0."
-    },
-    "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
-    "publishedAt": "2026-12-09T07:55:25.024147Z",
-    "expiresAt": "2026-12-10T07:55:25.024147Z"
   }
 ]
