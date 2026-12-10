@@ -1,5 +1,50 @@
 [
   {
+    "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.7",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Mobile: 1.1.0-beta.7",
+      "en": "New Nuvio Mobile app release: 1.1.0-beta.7"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Mobile برقم 1.1.0-beta.7. اضغط للتفاصيل.",
+      "en": "A new Nuvio Mobile release (1.1.0-beta.7) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.7",
+    "publishedAt": "2026-12-10T19:44:39.720217Z",
+    "expiresAt": "2026-12-11T19:44:39.720217Z"
+  },
+  {
+    "id": "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.7",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Mobile for iOS: 1.1.0-beta.7",
+      "en": "New Nuvio Mobile for iOS app release: 1.1.0-beta.7"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Mobile for iOS برقم 1.1.0-beta.7. اضغط للتفاصيل.",
+      "en": "A new Nuvio Mobile for iOS release (1.1.0-beta.7) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.7",
+    "publishedAt": "2026-12-10T19:44:39.720217Z",
+    "expiresAt": "2026-12-11T19:44:39.720217Z"
+  },
+  {
+    "id": "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.2",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق NuvioCodeineXO: v6.2.2",
+      "en": "New NuvioCodeineXO app release: v6.2.2"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من NuvioCodeineXO برقم v6.2.2. اضغط للتفاصيل.",
+      "en": "A new NuvioCodeineXO release (v6.2.2) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/tag/v6.2.2",
+    "publishedAt": "2026-12-10T19:44:39.720217Z",
+    "expiresAt": "2026-12-11T19:44:39.720217Z"
+  },
+  {
     "id": "addon:Pictorium:version:1.29.5",
     "type": "addon",
     "title": {
@@ -58,20 +103,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-09T23:18:38.191181Z",
     "expiresAt": "2026-12-10T23:18:38.191181Z"
-  },
-  {
-    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.6",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.6",
-      "en": "New Nuvio Enhanced app release: 1.1.0-beta.6"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.6. اضغط للتفاصيل.",
-      "en": "A new Nuvio Enhanced release (1.1.0-beta.6) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.6",
-    "publishedAt": "2026-12-09T12:49:47.001209Z",
-    "expiresAt": "2026-12-10T12:49:47.001209Z"
   }
 ]
