@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.7",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.7",
+      "en": "New Nuvio Enhanced app release: 1.1.0-beta.7"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.7. اضغط للتفاصيل.",
+      "en": "A new Nuvio Enhanced release (1.1.0-beta.7) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.7",
+    "publishedAt": "2026-12-11T10:17:35.570597Z",
+    "expiresAt": "2026-12-12T10:17:35.570597Z"
+  },
+  {
     "id": "addon:Pictorium:version:1.29.7",
     "type": "addon",
     "title": {
