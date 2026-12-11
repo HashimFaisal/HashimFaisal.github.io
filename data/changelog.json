@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-11-19T09:00:00+03:00",
-    "type": "updated",
-    "title": "اعتماد إضافات الترجمات ذات Manifest مباشر فقط",
-    "detail": "استبدال بطاقات الإعداد والحسابات الشخصية بإضافات Manifest عامة مباشرة: TheSubtitleDB وPersian Subtitles، مع الإبقاء على OpenSubtitles v3."
-  },
-  {
-    "date": "2026-11-19T08:30:00+03:00",
-    "type": "updated",
-    "title": "توضيح متطلبات API وروابط Manifest للترجمات",
-    "detail": "تمييز الإضافات التي تحتاج API فعلياً عن الإضافات التي تعمل بدونه، وإضافة روابط مفاتيح SubDL وSubSource الاختيارية في SubSense ورابط مزود AI الاختياري في SubMaker، وتوضيح أن روابط Manifest لبعض الخدمات شخصية وتُولّد من صفحات الإعداد."
-  },
-  {
     "date": "2026-11-19T04:20:00+00:00",
     "type": "added",
     "title": "إضافة موارد جديدة لقسم الترجمات",
@@ -937,5 +925,26 @@
     "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
     "old_version": "1.29.4",
     "new_version": "1.29.5"
+  },
+  {
+    "date": "2026-12-11T04:45:21.210955+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Pictorium",
+    "detail": "من 1.29.5 إلى 1.29.7.",
+    "source": "Pictorium",
+    "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "old_version": "1.29.5",
+    "new_version": "1.29.7"
+  },
+  {
+    "date": "2026-12-11T04:45:21.210955+00:00",
+    "type": "release",
+    "channel": "beta",
+    "title": "صدور تحديث Nuvio: 1.1.0-beta.7",
+    "detail": "الإصدار السابق كان 1.1.0-beta.6.",
+    "source": "Nuvio App",
+    "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.7",
+    "old_version": "1.1.0-beta.6",
+    "new_version": "1.1.0-beta.7"
   }
 ]
