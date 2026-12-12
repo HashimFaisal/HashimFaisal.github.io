@@ -1,85 +1,5 @@
 [
   {
-    "date": "2026-11-19T04:20:00+00:00",
-    "type": "added",
-    "title": "إضافة موارد جديدة لقسم الترجمات",
-    "detail": "إضافة OpenSubtitles PRO وCommunity Subtitles وSubSource وSubSense وSubMaker وAIO Subtitles، مع ربط إعداد SubDL وتوثيق متطلبات كل خدمة."
-  },
-  {
-    "date": "2026-11-14T05:37:06.126801+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: Cinemeta",
-    "detail": "تم إدراج Manifest ضمن قائمة المصادر التي يفحصها النظام."
-  },
-  {
-    "date": "2026-11-14T05:37:06.126801+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: YouTube Channels",
-    "detail": "تم إدراج Manifest ضمن قائمة المصادر التي يفحصها النظام."
-  },
-  {
-    "date": "2026-11-14T05:56:15.974848+00:00",
-    "type": "system",
-    "title": "بدء سجل التغييرات",
-    "detail": "تم تفعيل سجل التغييرات الآلي في لوحة التحكم."
-  },
-  {
-    "date": "2026-11-16T00:42:31.589774+00:00",
-    "type": "release",
-    "title": "صدور تحديث Nuvio: 0.6.13-beta",
-    "detail": "الإصدار السابق كان 1.0.0.",
-    "new_version": "0.6.13-beta",
-    "channel": "beta"
-  },
-  {
-    "date": "2026-11-16T09:51:32.429303+00:00",
-    "type": "version",
-    "title": "تحديث إصدار Rodrigo's Catalog",
-    "detail": "من 1.20261109.0901 إلى 1.20261116.0901.",
-    "source": "Rodrigo's Catalog",
-    "source_url": "https://digok.github.io/nuvio-catalog/manifest.json",
-    "old_version": "1.20261109.0901",
-    "new_version": "1.20261116.0901"
-  },
-  {
-    "date": "2026-11-17T02:29:09.326475+00:00",
-    "type": "release",
-    "channel": "stable",
-    "title": "صدور إصدار مستقر من Nuvio: 1.0.0",
-    "detail": "الإصدار السابق كان 1.1.0-beta.1.",
-    "source": "Nuvio App",
-    "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.0.0",
-    "new_version": "1.0.0"
-  },
-  {
-    "date": "2026-11-17T02:29:09.326475+00:00",
-    "type": "release",
-    "channel": "beta",
-    "title": "صدور تحديث Nuvio: 1.1.0-beta.1",
-    "detail": "الإصدار السابق كان 0.6.13-beta.",
-    "source": "Nuvio App",
-    "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.1",
-    "new_version": "1.1.0-beta.1"
-  },
-  {
-    "date": "2026-11-17T09:38:33.643609+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: Nuvio Catalog",
-    "detail": "تم إدراج Manifest ضمن قائمة المصادر التي يفحصها النظام.",
-    "source": "Nuvio Catalog",
-    "source_url": "https://catalog.nuvio.tv/manifest.json",
-    "new_version": "1.2.0"
-  },
-  {
-    "date": "2026-11-17T09:38:33.643609+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: İzlemeli Catalog",
-    "detail": "تم إدراج Manifest ضمن قائمة المصادر التي يفحصها النظام.",
-    "source": "İzlemeli Catalog",
-    "source_url": "https://izlemeli.github.io/nuvio/en/manifest.json",
-    "new_version": "1.0.115"
-  },
-  {
     "date": "2026-11-17T09:38:33.643609+00:00",
     "type": "added",
     "title": "إضافة مصدر جديد: IMDb Popular",
@@ -946,5 +866,105 @@
     "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.7",
     "old_version": "1.1.0-beta.6",
     "new_version": "1.1.0-beta.7"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة Radios",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "Radios",
+    "source_url": "https://1fe84bc728af-stremio-radios.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة Streaming Catalogs",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "Streaming Catalogs",
+    "source_url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة Rotten Tomatoes",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "Rotten Tomatoes",
+    "source_url": "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة IMDB Catalogs",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "IMDB Catalogs",
+    "source_url": "https://1fe84bc728af-imdb-catalogs.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة TMDB Collections",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "TMDB Collections",
+    "source_url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة MCU Timeline – Official Chronology",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "MCU Timeline – Official Chronology",
+    "source_url": "https://0f9587522331-mcu-timeline-stremio-addon.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة OTTCatalog",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "OTTCatalog",
+    "source_url": "https://5c338d22c948-ott-catalog.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة Trakt Tv",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "Trakt Tv",
+    "source_url": "https://2ecbbd610840-trakt.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة Watch Next",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "Watch Next",
+    "source_url": "https://099757617587-watch-next.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-12T11:31:53.993667+00:00",
+    "type": "status",
+    "title": "تغيرت حالة DoesTheDogDie (Jump Scares)",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "DoesTheDogDie (Jump Scares)",
+    "source_url": "https://a00f518e60ff-doesthedogdie.baby-beamup.club/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
   }
 ]
