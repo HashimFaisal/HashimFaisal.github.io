@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:format-check-clips-1",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Arc: format-check-clips-1",
+      "en": "New Nuvio Arc app release: format-check-clips-1"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Arc برقم format-check-clips-1. اضغط للتفاصيل.",
+      "en": "A new Nuvio Arc release (format-check-clips-1) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/format-check-clips-1",
+    "publishedAt": "2026-12-12T04:14:17.160049Z",
+    "expiresAt": "2026-12-13T04:14:17.160049Z"
+  },
+  {
     "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.7",
     "type": "app",
     "title": {
