@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-12T11:31:53.992977+00:00",
+  "checked_at": "2026-12-13T03:17:01.246661+00:00",
   "ok": false,
-  "passed": 86,
+  "passed": 95,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
-    "healthy": 40,
-    "failed": 10
+    "healthy": 49,
+    "failed": 1
   },
   "source_retrieval": {
     "tested": 3,
@@ -689,60 +689,11 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "10 failure(s): categories 1 network, 9 upstream.",
+  "diagnostic_summary": "1 failure(s): categories 1 network.",
   "failure_categories": [
-    "network",
-    "upstream"
+    "network"
   ],
   "diagnostics": [
-    {
-      "name": "Radios",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
-      "url": "https://1fe84bc728af-stremio-radios.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
-    },
-    {
-      "name": "Streaming Catalogs",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
-      "url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
-    },
-    {
-      "name": "Rotten Tomatoes",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
-      "url": "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
-    },
-    {
-      "name": "IMDB Catalogs",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
-      "url": "https://1fe84bc728af-imdb-catalogs.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
-    },
     {
       "name": "TMDB Collections",
       "type": "manifest",
@@ -754,66 +705,6 @@
       "failure_category": "network",
       "severity": "warning",
       "recommended_action": "Retry after a short delay; check network reachability if persistent."
-    },
-    {
-      "name": "MCU Timeline – Official Chronology",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
-      "url": "https://0f9587522331-mcu-timeline-stremio-addon.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
-    },
-    {
-      "name": "OTTCatalog",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
-      "url": "https://5c338d22c948-ott-catalog.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
-    },
-    {
-      "name": "Trakt Tv",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
-      "url": "https://2ecbbd610840-trakt.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
-    },
-    {
-      "name": "Watch Next",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
-      "url": "https://099757617587-watch-next.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
-    },
-    {
-      "name": "DoesTheDogDie (Jump Scares)",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
-      "url": "https://a00f518e60ff-doesthedogdie.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
     }
   ],
   "checks": [
@@ -965,7 +856,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "1.0.115",
+      "version": "1.0.122",
       "manifest_id": "com.izlemeli.nuvio.catalogs.en",
       "url": "https://izlemeli.github.io/nuvio/en/manifest.json",
       "failure_code": "healthy",
@@ -1082,7 +973,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "1.29.7",
+      "version": "1.29.8",
       "manifest_id": "org.pictorium.3JC6nzYt",
       "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
       "failure_code": "healthy",
@@ -1147,7 +1038,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.24.2",
+      "version": "2.25.2",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -1171,14 +1062,15 @@
     {
       "name": "Radios",
       "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.0.0",
+      "manifest_id": "org.radios",
       "url": "https://1fe84bc728af-stremio-radios.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Peario",
@@ -1196,38 +1088,41 @@
     {
       "name": "Streaming Catalogs",
       "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.1.1",
+      "manifest_id": "pw.ers.netflix-catalog",
       "url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Rotten Tomatoes",
       "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.0.9",
+      "manifest_id": "pw.ers.rottentomatoes",
       "url": "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "IMDB Catalogs",
       "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.0.5",
+      "manifest_id": "org.imdbcatalogs",
       "url": "https://1fe84bc728af-imdb-catalogs.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Best of IMDb",
@@ -1270,14 +1165,15 @@
     {
       "name": "MCU Timeline – Official Chronology",
       "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
+      "ok": true,
+      "http_status": 200,
+      "version": "3.3.0",
+      "manifest_id": "com.freakforest.mcutimeline",
       "url": "https://0f9587522331-mcu-timeline-stremio-addon.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "DC Timeline",
@@ -1334,14 +1230,15 @@
     {
       "name": "OTTCatalog",
       "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.0.1",
+      "manifest_id": "community.OTTCatalog",
       "url": "https://5c338d22c948-ott-catalog.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Digital Release Radar",
@@ -1385,14 +1282,15 @@
     {
       "name": "Trakt Tv",
       "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.2.7",
+      "manifest_id": "community.trakt-tv",
       "url": "https://2ecbbd610840-trakt.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Better Metadata",
@@ -1423,26 +1321,28 @@
     {
       "name": "Watch Next",
       "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.0.1",
+      "manifest_id": "community.watch.next",
       "url": "https://099757617587-watch-next.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "DoesTheDogDie (Jump Scares)",
       "type": "manifest",
-      "ok": false,
-      "http_status": 520,
-      "error": "HTTP 520: <none>",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.0.1",
+      "manifest_id": "org.stremio.doesTheDogDie",
       "url": "https://a00f518e60ff-doesthedogdie.baby-beamup.club/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Discussio",
@@ -2134,448 +2034,210 @@
     }
   ],
   "change_summary": {
-    "count": 10,
+    "count": 12,
     "by_type": {
-      "status": 10
+      "status": 9,
+      "version": 3
     },
     "events": [
       {
-        "date": "2026-12-12T11:31:53.993667+00:00",
+        "date": "2026-12-13T03:17:01.247592+00:00",
+        "type": "version",
+        "title": "تحديث إصدار İzlemeli Catalog",
+        "detail": "من 1.0.115 إلى 1.0.122.",
+        "source": "İzlemeli Catalog",
+        "source_url": "https://izlemeli.github.io/nuvio/en/manifest.json",
+        "old_version": "1.0.115",
+        "new_version": "1.0.122"
+      },
+      {
+        "date": "2026-12-13T03:17:01.247592+00:00",
+        "type": "version",
+        "title": "تحديث إصدار Pictorium",
+        "detail": "من 1.29.7 إلى 1.29.8.",
+        "source": "Pictorium",
+        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+        "old_version": "1.29.7",
+        "new_version": "1.29.8"
+      },
+      {
+        "date": "2026-12-13T03:17:01.247592+00:00",
+        "type": "version",
+        "title": "تحديث إصدار StremList",
+        "detail": "من 2.24.2 إلى 2.25.2.",
+        "source": "StremList",
+        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+        "old_version": "2.24.2",
+        "new_version": "2.25.2"
+      },
+      {
+        "date": "2026-12-13T03:17:01.247592+00:00",
         "type": "status",
         "title": "تغيرت حالة Radios",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "Radios",
         "source_url": "https://1fe84bc728af-stremio-radios.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       },
       {
-        "date": "2026-12-12T11:31:53.993667+00:00",
+        "date": "2026-12-13T03:17:01.247592+00:00",
         "type": "status",
         "title": "تغيرت حالة Streaming Catalogs",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "Streaming Catalogs",
         "source_url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       },
       {
-        "date": "2026-12-12T11:31:53.993667+00:00",
+        "date": "2026-12-13T03:17:01.247592+00:00",
         "type": "status",
         "title": "تغيرت حالة Rotten Tomatoes",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "Rotten Tomatoes",
         "source_url": "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       },
       {
-        "date": "2026-12-12T11:31:53.993667+00:00",
+        "date": "2026-12-13T03:17:01.247592+00:00",
         "type": "status",
         "title": "تغيرت حالة IMDB Catalogs",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "IMDB Catalogs",
         "source_url": "https://1fe84bc728af-imdb-catalogs.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       },
       {
-        "date": "2026-12-12T11:31:53.993667+00:00",
-        "type": "status",
-        "title": "تغيرت حالة TMDB Collections",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
-        "source": "TMDB Collections",
-        "source_url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
-      },
-      {
-        "date": "2026-12-12T11:31:53.993667+00:00",
+        "date": "2026-12-13T03:17:01.247592+00:00",
         "type": "status",
         "title": "تغيرت حالة MCU Timeline – Official Chronology",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "MCU Timeline – Official Chronology",
         "source_url": "https://0f9587522331-mcu-timeline-stremio-addon.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       },
       {
-        "date": "2026-12-12T11:31:53.993667+00:00",
+        "date": "2026-12-13T03:17:01.247592+00:00",
         "type": "status",
         "title": "تغيرت حالة OTTCatalog",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "OTTCatalog",
         "source_url": "https://5c338d22c948-ott-catalog.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       },
       {
-        "date": "2026-12-12T11:31:53.993667+00:00",
+        "date": "2026-12-13T03:17:01.247592+00:00",
         "type": "status",
         "title": "تغيرت حالة Trakt Tv",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "Trakt Tv",
         "source_url": "https://2ecbbd610840-trakt.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       },
       {
-        "date": "2026-12-12T11:31:53.993667+00:00",
+        "date": "2026-12-13T03:17:01.247592+00:00",
         "type": "status",
         "title": "تغيرت حالة Watch Next",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "Watch Next",
         "source_url": "https://099757617587-watch-next.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       },
       {
-        "date": "2026-12-12T11:31:53.993667+00:00",
+        "date": "2026-12-13T03:17:01.247592+00:00",
         "type": "status",
         "title": "تغيرت حالة DoesTheDogDie (Jump Scares)",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "DoesTheDogDie (Jump Scares)",
         "source_url": "https://a00f518e60ff-doesthedogdie.baby-beamup.club/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       }
     ]
   },
-  "change_count": 10,
+  "change_count": 12,
   "proactive_monitoring": {
     "status": "attention",
-    "alert_count": 10,
+    "alert_count": 1,
     "alerts": [
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "Radios",
-        "message": "HTTP 520: <none>",
-        "recommended_action": "Retry later and check the upstream service status."
-      },
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "Streaming Catalogs",
-        "message": "HTTP 520: <none>",
-        "recommended_action": "Retry later and check the upstream service status."
-      },
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "Rotten Tomatoes",
-        "message": "HTTP 520: <none>",
-        "recommended_action": "Retry later and check the upstream service status."
-      },
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "IMDB Catalogs",
-        "message": "HTTP 520: <none>",
-        "recommended_action": "Retry later and check the upstream service status."
-      },
       {
         "severity": "medium",
         "code": "timeout",
         "resource": "TMDB Collections",
         "message": "HTTP 504: Gateway Timeout",
         "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "MCU Timeline – Official Chronology",
-        "message": "HTTP 520: <none>",
-        "recommended_action": "Retry later and check the upstream service status."
-      },
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "OTTCatalog",
-        "message": "HTTP 520: <none>",
-        "recommended_action": "Retry later and check the upstream service status."
-      },
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "Trakt Tv",
-        "message": "HTTP 520: <none>",
-        "recommended_action": "Retry later and check the upstream service status."
-      },
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "Watch Next",
-        "message": "HTTP 520: <none>",
-        "recommended_action": "Retry later and check the upstream service status."
-      },
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "DoesTheDogDie (Jump Scares)",
-        "message": "HTTP 520: <none>",
-        "recommended_action": "Retry later and check the upstream service status."
       }
     ],
-    "summary": "10 warning(s) detected; 0 high-priority."
+    "summary": "1 warning(s) detected; 0 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 10,
+      "evaluated_failure_count": 1,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
-    "overall_level": "medium",
-    "risk_count": 10,
-    "high_risk_count": 0,
-    "medium_risk_count": 10,
+    "overall_level": "high",
+    "risk_count": 1,
+    "high_risk_count": 1,
+    "medium_risk_count": 0,
     "risks": [
       {
-        "resource": "Radios",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Streaming Catalogs",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Rotten Tomatoes",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "IMDB Catalogs",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
         "resource": "TMDB Collections",
-        "score": 50,
-        "level": "medium",
+        "score": 75,
+        "level": "high",
         "score_breakdown": {
           "current_failure": 45,
-          "consecutive_failure": 0,
+          "consecutive_failure": 25,
           "outage_history": 5
         },
         "signals": [
           "current_check_failed",
+          "consecutive_failure",
           "recurring_outage_history"
         ],
-        "confidence": "medium",
+        "confidence": "high",
         "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
+        "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
         "evidence_count": 1,
         "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "MCU Timeline – Official Chronology",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "OTTCatalog",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Trakt Tv",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Watch Next",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "DoesTheDogDie (Jump Scares)",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
+        "previous_score": 50,
+        "score_delta": 25,
+        "trend": "worsening",
+        "trend_basis": "Score compared with the immediately previous saved risk forecast."
       }
     ],
     "trend_summary": {
-      "status": "baseline",
-      "previous_total_score": null,
-      "current_total_score": null,
-      "total_score_delta": null,
-      "new_count": 10,
-      "worsening_count": 0,
+      "status": "worsening",
+      "previous_total_score": 50,
+      "current_total_score": 75,
+      "total_score_delta": 25,
+      "new_count": 0,
+      "worsening_count": 1,
       "improving_count": 0,
       "stable_count": 0,
       "baseline_count": 0,
-      "resolved_resources": [],
+      "resolved_resources": [
+        "DoesTheDogDie (Jump Scares)",
+        "IMDB Catalogs",
+        "MCU Timeline – Official Chronology",
+        "OTTCatalog",
+        "Radios",
+        "Rotten Tomatoes",
+        "Streaming Catalogs",
+        "Trakt Tv",
+        "Watch Next"
+      ],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
