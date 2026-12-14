@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-13T18:04:05.584064+00:00",
+  "checked_at": "2026-12-14T08:02:47.147352+00:00",
   "ok": false,
-  "passed": 95,
+  "passed": 94,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
-    "healthy": 49,
-    "failed": 1
+    "healthy": 48,
+    "failed": 2
   },
   "source_retrieval": {
     "tested": 3,
@@ -169,10 +169,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/androidApp-full-arm64-v8a-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/androidApp-full-arm64-v8a-release.apk",
         "card": "Nuvio Mobile",
         "label": "تنزيل APK · ARM64",
-        "tag": "1.1.0-beta.7",
+        "tag": "1.1.0-beta.8",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -184,10 +184,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/androidApp-full-armeabi-v7a-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/androidApp-full-armeabi-v7a-release.apk",
         "card": "Nuvio Mobile",
         "label": "تنزيل APK · ARMv7",
-        "tag": "1.1.0-beta.7",
+        "tag": "1.1.0-beta.8",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -199,10 +199,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/androidApp-full-x86-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/androidApp-full-x86-release.apk",
         "card": "Nuvio Mobile",
         "label": "تنزيل APK · x86",
-        "tag": "1.1.0-beta.7",
+        "tag": "1.1.0-beta.8",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -214,10 +214,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/androidApp-full-x86_64-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/androidApp-full-x86_64-release.apk",
         "card": "Nuvio Mobile",
         "label": "تنزيل APK · x86_64",
-        "tag": "1.1.0-beta.7",
+        "tag": "1.1.0-beta.8",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -229,10 +229,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
+        "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/nuvio-1.1.0-beta.8-full-release.ipa",
         "card": "Nuvio Mobile for iOS",
         "label": "تنزيل ملف IPA",
-        "tag": "1.1.0-beta.7",
+        "tag": "1.1.0-beta.8",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -689,7 +689,7 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "1 failure(s): categories 1 network.",
+  "diagnostic_summary": "2 failure(s): categories 2 network.",
   "failure_categories": [
     "network"
   ],
@@ -705,6 +705,17 @@
       "failure_category": "network",
       "severity": "warning",
       "recommended_action": "Retry after a short delay; check network reachability if persistent."
+    },
+    {
+      "name": "Watch Atlas",
+      "type": "manifest",
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
+      "url": "https://watch-atlas.pages.dev/manifest.json",
+      "failure_code": "dns_failure",
+      "failure_category": "network",
+      "severity": "warning",
+      "recommended_action": "Check DNS resolution and network connectivity."
     }
   ],
   "checks": [
@@ -1038,7 +1049,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.26.0",
+      "version": "2.26.2",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -1217,15 +1228,13 @@
     {
       "name": "Watch Atlas",
       "type": "manifest",
-      "ok": true,
-      "http_status": 200,
-      "version": "1.0.0",
-      "manifest_id": "community.watchatlas",
+      "ok": false,
+      "error": "<urlopen error [Errno -2] Name or service not known>",
       "url": "https://watch-atlas.pages.dev/manifest.json",
-      "failure_code": "healthy",
-      "failure_category": "healthy",
-      "severity": "info",
-      "recommended_action": "No action required."
+      "failure_code": "dns_failure",
+      "failure_category": "network",
+      "severity": "warning",
+      "recommended_action": "Check DNS resolution and network connectivity."
     },
     {
       "name": "OTTCatalog",
@@ -1444,10 +1453,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/androidApp-full-arm64-v8a-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/androidApp-full-arm64-v8a-release.apk",
       "card": "Nuvio Mobile",
       "label": "تنزيل APK · ARM64",
-      "tag": "1.1.0-beta.7",
+      "tag": "1.1.0-beta.8",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1459,10 +1468,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/androidApp-full-armeabi-v7a-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/androidApp-full-armeabi-v7a-release.apk",
       "card": "Nuvio Mobile",
       "label": "تنزيل APK · ARMv7",
-      "tag": "1.1.0-beta.7",
+      "tag": "1.1.0-beta.8",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1474,10 +1483,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/androidApp-full-x86-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/androidApp-full-x86-release.apk",
       "card": "Nuvio Mobile",
       "label": "تنزيل APK · x86",
-      "tag": "1.1.0-beta.7",
+      "tag": "1.1.0-beta.8",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1489,10 +1498,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/androidApp-full-x86_64-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/androidApp-full-x86_64-release.apk",
       "card": "Nuvio Mobile",
       "label": "تنزيل APK · x86_64",
-      "tag": "1.1.0-beta.7",
+      "tag": "1.1.0-beta.8",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1504,10 +1513,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-full-release.ipa",
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.8/nuvio-1.1.0-beta.8-full-release.ipa",
       "card": "Nuvio Mobile for iOS",
       "label": "تنزيل ملف IPA",
-      "tag": "1.1.0-beta.7",
+      "tag": "1.1.0-beta.8",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2036,37 +2045,36 @@
   "change_summary": {
     "count": 2,
     "by_type": {
-      "release": 1,
+      "status": 1,
       "version": 1
     },
     "events": [
       {
-        "date": "2026-12-13T18:04:05.584796+00:00",
+        "date": "2026-12-14T08:02:47.148130+00:00",
         "type": "version",
         "title": "تحديث إصدار StremList",
-        "detail": "من 2.25.2 إلى 2.26.0.",
+        "detail": "من 2.26.0 إلى 2.26.2.",
         "source": "StremList",
         "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.25.2",
-        "new_version": "2.26.0"
+        "old_version": "2.26.0",
+        "new_version": "2.26.2"
       },
       {
-        "date": "2026-12-13T18:04:05.584796+00:00",
-        "type": "release",
-        "channel": "beta",
-        "title": "صدور تحديث Nuvio: 1.1.0-beta.8",
-        "detail": "الإصدار السابق كان 1.1.0-beta.7.",
-        "source": "Nuvio App",
-        "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.8",
-        "old_version": "1.1.0-beta.7",
-        "new_version": "1.1.0-beta.8"
+        "date": "2026-12-14T08:02:47.148130+00:00",
+        "type": "status",
+        "title": "تغيرت حالة Watch Atlas",
+        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "source": "Watch Atlas",
+        "source_url": "https://watch-atlas.pages.dev/manifest.json",
+        "old_status": "available",
+        "new_status": "unavailable"
       }
     ]
   },
   "change_count": 2,
   "proactive_monitoring": {
     "status": "attention",
-    "alert_count": 1,
+    "alert_count": 2,
     "alerts": [
       {
         "severity": "medium",
@@ -2074,24 +2082,31 @@
         "resource": "TMDB Collections",
         "message": "HTTP 504: Gateway Timeout",
         "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      },
+      {
+        "severity": "medium",
+        "code": "dns_failure",
+        "resource": "Watch Atlas",
+        "message": "<urlopen error [Errno -2] Name or service not known>",
+        "recommended_action": "Check DNS resolution and network connectivity."
       }
     ],
-    "summary": "1 warning(s) detected; 0 high-priority."
+    "summary": "2 warning(s) detected; 0 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 1,
+      "evaluated_failure_count": 2,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 1,
+    "risk_count": 2,
     "high_risk_count": 1,
-    "medium_risk_count": 0,
+    "medium_risk_count": 1,
     "risks": [
       {
         "resource": "TMDB Collections",
@@ -2116,6 +2131,29 @@
         "score_delta": 0,
         "trend": "stable",
         "trend_basis": "Score compared with the immediately previous saved risk forecast."
+      },
+      {
+        "resource": "Watch Atlas",
+        "score": 50,
+        "level": "medium",
+        "score_breakdown": {
+          "current_failure": 45,
+          "consecutive_failure": 0,
+          "outage_history": 5
+        },
+        "signals": [
+          "current_check_failed",
+          "recurring_outage_history"
+        ],
+        "confidence": "medium",
+        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
+        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
+        "evidence_count": 1,
+        "recommended_action": "Check DNS resolution and network connectivity.",
+        "previous_score": null,
+        "score_delta": null,
+        "trend": "new",
+        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
       }
     ],
     "trend_summary": {
@@ -2123,7 +2161,7 @@
       "previous_total_score": 75,
       "current_total_score": 75,
       "total_score_delta": 0,
-      "new_count": 0,
+      "new_count": 1,
       "worsening_count": 0,
       "improving_count": 0,
       "stable_count": 1,

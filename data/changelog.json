@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-11-22T06:00:30.527023+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: AIOMetadata",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "AIOMetadata",
-    "new_version": "4.1.0"
-  },
-  {
-    "date": "2026-11-22T06:00:30.527023+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: TMDB Discover+",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "TMDB Discover+",
-    "new_version": "2.14.7+49f99dd0e277"
-  },
-  {
     "date": "2026-11-22T07:52:40.260834+00:00",
     "type": "status",
     "title": "تغيرت حالة Nuvio Catalog",
@@ -977,5 +961,25 @@
     "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.8",
     "old_version": "1.1.0-beta.7",
     "new_version": "1.1.0-beta.8"
+  },
+  {
+    "date": "2026-12-14T08:02:47.148130+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.26.0 إلى 2.26.2.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.26.0",
+    "new_version": "2.26.2"
+  },
+  {
+    "date": "2026-12-14T08:02:47.148130+00:00",
+    "type": "status",
+    "title": "تغيرت حالة Watch Atlas",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "Watch Atlas",
+    "source_url": "https://watch-atlas.pages.dev/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
   }
 ]

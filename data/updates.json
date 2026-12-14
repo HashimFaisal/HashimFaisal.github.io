@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:StremList:version:2.26.2",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.26.2",
+      "en": "StremList updated to version 2.26.2"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.26.0 إلى 2.26.2.",
+      "en": "Updated from version 2.26.0 to 2.26.2."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-14T08:02:47.148130Z",
+    "expiresAt": "2026-12-15T08:02:47.148130Z"
+  },
+  {
+    "id": "addon:Watch Atlas:status:available-to-unavailable:2026-12-14T08:02:47.148130+00:00",
+    "type": "addon",
+    "title": {
+      "ar": "تعطل المصدر: Watch Atlas",
+      "en": "Source is unavailable: Watch Atlas"
+    },
+    "description": {
+      "ar": "فشل فحص Watch Atlas بعد أن كان متاحاً.",
+      "en": "Watch Atlas failed its health check after being available."
+    },
+    "url": "https://watch-atlas.pages.dev/manifest.json",
+    "publishedAt": "2026-12-14T08:02:47.148130Z",
+    "expiresAt": "2026-12-15T08:02:47.148130Z"
+  },
+  {
     "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.8",
     "type": "app",
     "title": {
@@ -58,185 +88,5 @@
     "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.8",
     "publishedAt": "2026-12-13T18:04:05.584796Z",
     "expiresAt": "2026-12-14T18:04:05.584796Z"
-  },
-  {
-    "id": "addon:İzlemeli Catalog:version:1.0.122",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث İzlemeli Catalog إلى الإصدار 1.0.122",
-      "en": "İzlemeli Catalog updated to version 1.0.122"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.0.115 إلى 1.0.122.",
-      "en": "Updated from version 1.0.115 to 1.0.122."
-    },
-    "url": "https://izlemeli.github.io/nuvio/en/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:Pictorium:version:1.29.8",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث Pictorium إلى الإصدار 1.29.8",
-      "en": "Pictorium updated to version 1.29.8"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.29.7 إلى 1.29.8.",
-      "en": "Updated from version 1.29.7 to 1.29.8."
-    },
-    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:StremList:version:2.25.2",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.25.2",
-      "en": "StremList updated to version 2.25.2"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.24.2 إلى 2.25.2.",
-      "en": "Updated from version 2.24.2 to 2.25.2."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:Radios:status:unavailable-to-available:2026-12-13T03:17:01.247592+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: Radios",
-      "en": "Source is back online: Radios"
-    },
-    "description": {
-      "ar": "عاد Radios للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "Radios is responding successfully again after an outage."
-    },
-    "url": "https://1fe84bc728af-stremio-radios.baby-beamup.club/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:Streaming Catalogs:status:unavailable-to-available:2026-12-13T03:17:01.247592+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: Streaming Catalogs",
-      "en": "Source is back online: Streaming Catalogs"
-    },
-    "description": {
-      "ar": "عاد Streaming Catalogs للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "Streaming Catalogs is responding successfully again after an outage."
-    },
-    "url": "https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:Rotten Tomatoes:status:unavailable-to-available:2026-12-13T03:17:01.247592+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: Rotten Tomatoes",
-      "en": "Source is back online: Rotten Tomatoes"
-    },
-    "description": {
-      "ar": "عاد Rotten Tomatoes للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "Rotten Tomatoes is responding successfully again after an outage."
-    },
-    "url": "https://7a82163c306e-rottentomatoes.baby-beamup.club/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:IMDB Catalogs:status:unavailable-to-available:2026-12-13T03:17:01.247592+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: IMDB Catalogs",
-      "en": "Source is back online: IMDB Catalogs"
-    },
-    "description": {
-      "ar": "عاد IMDB Catalogs للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "IMDB Catalogs is responding successfully again after an outage."
-    },
-    "url": "https://1fe84bc728af-imdb-catalogs.baby-beamup.club/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:MCU Timeline – Official Chronology:status:unavailable-to-available:2026-12-13T03:17:01.247592+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: MCU Timeline – Official Chronology",
-      "en": "Source is back online: MCU Timeline – Official Chronology"
-    },
-    "description": {
-      "ar": "عاد MCU Timeline – Official Chronology للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "MCU Timeline – Official Chronology is responding successfully again after an outage."
-    },
-    "url": "https://0f9587522331-mcu-timeline-stremio-addon.baby-beamup.club/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:OTTCatalog:status:unavailable-to-available:2026-12-13T03:17:01.247592+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: OTTCatalog",
-      "en": "Source is back online: OTTCatalog"
-    },
-    "description": {
-      "ar": "عاد OTTCatalog للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "OTTCatalog is responding successfully again after an outage."
-    },
-    "url": "https://5c338d22c948-ott-catalog.baby-beamup.club/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:Trakt Tv:status:unavailable-to-available:2026-12-13T03:17:01.247592+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: Trakt Tv",
-      "en": "Source is back online: Trakt Tv"
-    },
-    "description": {
-      "ar": "عاد Trakt Tv للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "Trakt Tv is responding successfully again after an outage."
-    },
-    "url": "https://2ecbbd610840-trakt.baby-beamup.club/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:Watch Next:status:unavailable-to-available:2026-12-13T03:17:01.247592+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: Watch Next",
-      "en": "Source is back online: Watch Next"
-    },
-    "description": {
-      "ar": "عاد Watch Next للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "Watch Next is responding successfully again after an outage."
-    },
-    "url": "https://099757617587-watch-next.baby-beamup.club/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
-  },
-  {
-    "id": "addon:DoesTheDogDie (Jump Scares):status:unavailable-to-available:2026-12-13T03:17:01.247592+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: DoesTheDogDie (Jump Scares)",
-      "en": "Source is back online: DoesTheDogDie (Jump Scares)"
-    },
-    "description": {
-      "ar": "عاد DoesTheDogDie (Jump Scares) للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "DoesTheDogDie (Jump Scares) is responding successfully again after an outage."
-    },
-    "url": "https://a00f518e60ff-doesthedogdie.baby-beamup.club/manifest.json",
-    "publishedAt": "2026-12-13T03:17:01.247592Z",
-    "expiresAt": "2026-12-14T03:17:01.247592Z"
   }
 ]
