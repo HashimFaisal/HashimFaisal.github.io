@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:CinemaBox:version:2.9.0",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث CinemaBox إلى الإصدار 2.9.0",
+      "en": "CinemaBox updated to version 2.9.0"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.8.0 إلى 2.9.0.",
+      "en": "Updated from version 2.8.0 to 2.9.0."
+    },
+    "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+    "publishedAt": "2026-12-15T05:01:03.891995Z",
+    "expiresAt": "2026-12-16T05:01:03.891995Z"
+  },
+  {
+    "id": "addon:Rodrigo's Catalog:version:1.20261214.0901",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Rodrigo's Catalog إلى الإصدار 1.20261214.0901",
+      "en": "Rodrigo's Catalog updated to version 1.20261214.0901"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.20261207.0900 إلى 1.20261214.0901.",
+      "en": "Updated from version 1.20261207.0900 to 1.20261214.0901."
+    },
+    "url": "https://digok.github.io/nuvio-catalog/manifest.json",
+    "publishedAt": "2026-12-15T05:01:03.891995Z",
+    "expiresAt": "2026-12-16T05:01:03.891995Z"
+  },
+  {
     "id": "addon:StremList:version:2.26.2",
     "type": "addon",
     "title": {
@@ -28,65 +58,5 @@
     "url": "https://watch-atlas.pages.dev/manifest.json",
     "publishedAt": "2026-12-14T08:02:47.148130Z",
     "expiresAt": "2026-12-15T08:02:47.148130Z"
-  },
-  {
-    "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.8",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Mobile: 1.1.0-beta.8",
-      "en": "New Nuvio Mobile app release: 1.1.0-beta.8"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Mobile برقم 1.1.0-beta.8. اضغط للتفاصيل.",
-      "en": "A new Nuvio Mobile release (1.1.0-beta.8) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.8",
-    "publishedAt": "2026-12-14T00:58:24.747956Z",
-    "expiresAt": "2026-12-15T00:58:24.747956Z"
-  },
-  {
-    "id": "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.8",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Mobile for iOS: 1.1.0-beta.8",
-      "en": "New Nuvio Mobile for iOS app release: 1.1.0-beta.8"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Mobile for iOS برقم 1.1.0-beta.8. اضغط للتفاصيل.",
-      "en": "A new Nuvio Mobile for iOS release (1.1.0-beta.8) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.8",
-    "publishedAt": "2026-12-14T00:58:24.747956Z",
-    "expiresAt": "2026-12-15T00:58:24.747956Z"
-  },
-  {
-    "id": "addon:StremList:version:2.26.0",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.26.0",
-      "en": "StremList updated to version 2.26.0"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.25.2 إلى 2.26.0.",
-      "en": "Updated from version 2.25.2 to 2.26.0."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-13T18:04:05.584796Z",
-    "expiresAt": "2026-12-14T18:04:05.584796Z"
-  },
-  {
-    "id": "app:release:beta:1.1.0-beta.8",
-    "type": "app",
-    "title": {
-      "ar": "نسخة تجريبية جديدة من Nuvio: 1.1.0-beta.8",
-      "en": "New Nuvio beta release: 1.1.0-beta.8"
-    },
-    "description": {
-      "ar": "أصبحت النسخة التجريبية من Nuvio 1.1.0-beta.8 متاحة للتجربة.",
-      "en": "Nuvio beta version 1.1.0-beta.8 is now available for testing."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.8",
-    "publishedAt": "2026-12-13T18:04:05.584796Z",
-    "expiresAt": "2026-12-14T18:04:05.584796Z"
   }
 ]

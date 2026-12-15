@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T08:02:47.147352+00:00",
+  "checked_at": "2026-12-15T05:01:03.890981+00:00",
   "ok": false,
   "passed": 94,
   "total": 96,
@@ -737,7 +737,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.8.0",
+      "version": "2.9.0",
       "manifest_id": "cinemabox",
       "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
       "failure_code": "healthy",
@@ -815,7 +815,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "1.20261207.0900",
+      "version": "1.20261214.0901",
       "manifest_id": "com.digok.nuvio.catalog",
       "url": "https://digok.github.io/nuvio-catalog/manifest.json",
       "failure_code": "healthy",
@@ -2045,29 +2045,28 @@
   "change_summary": {
     "count": 2,
     "by_type": {
-      "status": 1,
-      "version": 1
+      "version": 2
     },
     "events": [
       {
-        "date": "2026-12-14T08:02:47.148130+00:00",
+        "date": "2026-12-15T05:01:03.891995+00:00",
         "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.26.0 إلى 2.26.2.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.26.0",
-        "new_version": "2.26.2"
+        "title": "تحديث إصدار CinemaBox",
+        "detail": "من 2.8.0 إلى 2.9.0.",
+        "source": "CinemaBox",
+        "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+        "old_version": "2.8.0",
+        "new_version": "2.9.0"
       },
       {
-        "date": "2026-12-14T08:02:47.148130+00:00",
-        "type": "status",
-        "title": "تغيرت حالة Watch Atlas",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
-        "source": "Watch Atlas",
-        "source_url": "https://watch-atlas.pages.dev/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "date": "2026-12-15T05:01:03.891995+00:00",
+        "type": "version",
+        "title": "تحديث إصدار Rodrigo's Catalog",
+        "detail": "من 1.20261207.0900 إلى 1.20261214.0901.",
+        "source": "Rodrigo's Catalog",
+        "source_url": "https://digok.github.io/nuvio-catalog/manifest.json",
+        "old_version": "1.20261207.0900",
+        "new_version": "1.20261214.0901"
       }
     ]
   },
@@ -2105,8 +2104,8 @@
     },
     "overall_level": "high",
     "risk_count": 2,
-    "high_risk_count": 1,
-    "medium_risk_count": 1,
+    "high_risk_count": 2,
+    "medium_risk_count": 0,
     "risks": [
       {
         "resource": "TMDB Collections",
@@ -2134,35 +2133,36 @@
       },
       {
         "resource": "Watch Atlas",
-        "score": 50,
-        "level": "medium",
+        "score": 75,
+        "level": "high",
         "score_breakdown": {
           "current_failure": 45,
-          "consecutive_failure": 0,
+          "consecutive_failure": 25,
           "outage_history": 5
         },
         "signals": [
           "current_check_failed",
+          "consecutive_failure",
           "recurring_outage_history"
         ],
-        "confidence": "medium",
+        "confidence": "high",
         "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
+        "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
         "evidence_count": 1,
         "recommended_action": "Check DNS resolution and network connectivity.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
+        "previous_score": 50,
+        "score_delta": 25,
+        "trend": "worsening",
+        "trend_basis": "Score compared with the immediately previous saved risk forecast."
       }
     ],
     "trend_summary": {
-      "status": "stable",
-      "previous_total_score": 75,
-      "current_total_score": 75,
-      "total_score_delta": 0,
-      "new_count": 1,
-      "worsening_count": 0,
+      "status": "worsening",
+      "previous_total_score": 125,
+      "current_total_score": 150,
+      "total_score_delta": 25,
+      "new_count": 0,
+      "worsening_count": 1,
       "improving_count": 0,
       "stable_count": 1,
       "baseline_count": 0,
