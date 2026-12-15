@@ -1,5 +1,50 @@
 [
   {
+    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.8",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.8",
+      "en": "New Nuvio Enhanced app release: 1.1.0-beta.8"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.8. اضغط للتفاصيل.",
+      "en": "A new Nuvio Enhanced release (1.1.0-beta.8) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.8",
+    "publishedAt": "2026-12-15T12:42:06.592073Z",
+    "expiresAt": "2026-12-16T12:42:06.592073Z"
+  },
+  {
+    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.6.1",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.6.1",
+      "en": "New Nuvio Arc app release: 1.2.0-arc.6.1"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.6.1. اضغط للتفاصيل.",
+      "en": "A new Nuvio Arc release (1.2.0-arc.6.1) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.6.1",
+    "publishedAt": "2026-12-15T12:42:06.592073Z",
+    "expiresAt": "2026-12-16T12:42:06.592073Z"
+  },
+  {
+    "id": "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.1-lite",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق NuvioTV-Lite: v2.5.1-lite",
+      "en": "New NuvioTV-Lite app release: v2.5.1-lite"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من NuvioTV-Lite برقم v2.5.1-lite. اضغط للتفاصيل.",
+      "en": "A new NuvioTV-Lite release (v2.5.1-lite) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/hackerslash/NuvioTV-Lite/releases/tag/v2.5.1-lite",
+    "publishedAt": "2026-12-15T12:42:06.592073Z",
+    "expiresAt": "2026-12-16T12:42:06.592073Z"
+  },
+  {
     "id": "addon:CinemaBox:version:2.9.0",
     "type": "addon",
     "title": {
@@ -28,35 +73,5 @@
     "url": "https://digok.github.io/nuvio-catalog/manifest.json",
     "publishedAt": "2026-12-15T05:01:03.891995Z",
     "expiresAt": "2026-12-16T05:01:03.891995Z"
-  },
-  {
-    "id": "addon:StremList:version:2.26.2",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.26.2",
-      "en": "StremList updated to version 2.26.2"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.26.0 إلى 2.26.2.",
-      "en": "Updated from version 2.26.0 to 2.26.2."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-14T08:02:47.148130Z",
-    "expiresAt": "2026-12-15T08:02:47.148130Z"
-  },
-  {
-    "id": "addon:Watch Atlas:status:available-to-unavailable:2026-12-14T08:02:47.148130+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "تعطل المصدر: Watch Atlas",
-      "en": "Source is unavailable: Watch Atlas"
-    },
-    "description": {
-      "ar": "فشل فحص Watch Atlas بعد أن كان متاحاً.",
-      "en": "Watch Atlas failed its health check after being available."
-    },
-    "url": "https://watch-atlas.pages.dev/manifest.json",
-    "publishedAt": "2026-12-14T08:02:47.148130Z",
-    "expiresAt": "2026-12-15T08:02:47.148130Z"
   }
 ]

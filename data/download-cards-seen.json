@@ -18,12 +18,14 @@
     "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.4",
     "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.5",
     "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.6",
+    "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.6.1",
     "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:format-check-clips-1",
     "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.3",
     "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.4",
     "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.5",
     "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.6",
     "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.7",
+    "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.8",
     "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.3",
     "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.4",
     "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.5",
@@ -53,6 +55,7 @@
     "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.1",
     "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.2",
     "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.4.7-lite",
-    "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.0-lite"
+    "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.0-lite",
+    "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.1-lite"
   ]
 }
