@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.7",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio TV: 1.2.0-beta.7",
+      "en": "New Nuvio TV app release: 1.2.0-beta.7"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio TV برقم 1.2.0-beta.7. اضغط للتفاصيل.",
+      "en": "A new Nuvio TV release (1.2.0-beta.7) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.7",
+    "publishedAt": "2026-12-16T17:58:53.525216Z",
+    "expiresAt": "2026-12-17T17:58:53.525216Z"
+  },
+  {
     "id": "app:release:beta:1.1.0-beta.9",
     "type": "app",
     "title": {
@@ -58,50 +73,5 @@
     "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
     "publishedAt": "2026-12-16T01:04:36.016826Z",
     "expiresAt": "2026-12-17T01:04:36.016826Z"
-  },
-  {
-    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.8",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.8",
-      "en": "New Nuvio Enhanced app release: 1.1.0-beta.8"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.8. اضغط للتفاصيل.",
-      "en": "A new Nuvio Enhanced release (1.1.0-beta.8) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.8",
-    "publishedAt": "2026-12-15T12:42:06.592073Z",
-    "expiresAt": "2026-12-16T12:42:06.592073Z"
-  },
-  {
-    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.6.1",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.6.1",
-      "en": "New Nuvio Arc app release: 1.2.0-arc.6.1"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.6.1. اضغط للتفاصيل.",
-      "en": "A new Nuvio Arc release (1.2.0-arc.6.1) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.6.1",
-    "publishedAt": "2026-12-15T12:42:06.592073Z",
-    "expiresAt": "2026-12-16T12:42:06.592073Z"
-  },
-  {
-    "id": "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.1-lite",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق NuvioTV-Lite: v2.5.1-lite",
-      "en": "New NuvioTV-Lite app release: v2.5.1-lite"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من NuvioTV-Lite برقم v2.5.1-lite. اضغط للتفاصيل.",
-      "en": "A new NuvioTV-Lite release (v2.5.1-lite) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/hackerslash/NuvioTV-Lite/releases/tag/v2.5.1-lite",
-    "publishedAt": "2026-12-15T12:42:06.592073Z",
-    "expiresAt": "2026-12-16T12:42:06.592073Z"
   }
 ]
