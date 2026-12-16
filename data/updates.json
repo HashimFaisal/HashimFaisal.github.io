@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:StremList:version:2.28.0",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.28.0",
+      "en": "StremList updated to version 2.28.0"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.26.2 إلى 2.28.0.",
+      "en": "Updated from version 2.26.2 to 2.28.0."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-16T21:25:12.332967Z",
+    "expiresAt": "2026-12-17T21:25:12.332967Z"
+  },
+  {
+    "id": "addon:Best of IMDb:status:available-to-unavailable:2026-12-16T21:25:12.332967+00:00",
+    "type": "addon",
+    "title": {
+      "ar": "تعطل المصدر: Best of IMDb",
+      "en": "Source is unavailable: Best of IMDb"
+    },
+    "description": {
+      "ar": "فشل فحص Best of IMDb بعد أن كان متاحاً.",
+      "en": "Best of IMDb failed its health check after being available."
+    },
+    "url": "https://bestofimdb.netlify.app/manifest.json",
+    "publishedAt": "2026-12-16T21:25:12.332967Z",
+    "expiresAt": "2026-12-17T21:25:12.332967Z"
+  },
+  {
     "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.7",
     "type": "app",
     "title": {

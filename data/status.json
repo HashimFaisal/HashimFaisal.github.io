@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-16T12:31:55.555671+00:00",
+  "checked_at": "2026-12-16T21:25:12.332289+00:00",
   "ok": false,
-  "passed": 94,
+  "passed": 93,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
-    "healthy": 48,
-    "failed": 2
+    "healthy": 47,
+    "failed": 3
   },
   "source_retrieval": {
     "tested": 3,
@@ -394,10 +394,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.6/app-full-arm64-v8a-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.7/app-full-arm64-v8a-release.apk",
         "card": "Nuvio TV",
         "label": "تنزيل APK · ARM64",
-        "tag": "1.2.0-beta.6",
+        "tag": "1.2.0-beta.7",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -409,10 +409,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.6/app-full-armeabi-v7a-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.7/app-full-armeabi-v7a-release.apk",
         "card": "Nuvio TV",
         "label": "تنزيل APK · ARMv7",
-        "tag": "1.2.0-beta.6",
+        "tag": "1.2.0-beta.7",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -424,10 +424,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.6/app-full-universal-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.7/app-full-universal-release.apk",
         "card": "Nuvio TV",
         "label": "تنزيل APK · Universal",
-        "tag": "1.2.0-beta.6",
+        "tag": "1.2.0-beta.7",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -689,11 +689,24 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "2 failure(s): categories 2 network.",
+  "diagnostic_summary": "3 failure(s): categories 2 network, 1 upstream.",
   "failure_categories": [
-    "network"
+    "network",
+    "upstream"
   ],
   "diagnostics": [
+    {
+      "name": "Best of IMDb",
+      "type": "manifest",
+      "ok": false,
+      "http_status": 503,
+      "error": "HTTP 503: Service Unavailable",
+      "url": "https://bestofimdb.netlify.app/manifest.json",
+      "failure_code": "upstream_server_error",
+      "failure_category": "upstream",
+      "severity": "warning",
+      "recommended_action": "Retry later and check the upstream service status."
+    },
     {
       "name": "TMDB Collections",
       "type": "manifest",
@@ -1049,7 +1062,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.26.2",
+      "version": "2.28.0",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -1138,15 +1151,14 @@
     {
       "name": "Best of IMDb",
       "type": "manifest",
-      "ok": true,
-      "http_status": 200,
-      "version": "1.1.0",
-      "manifest_id": "community.coisan.best-of-imdb",
+      "ok": false,
+      "http_status": 503,
+      "error": "HTTP 503: Service Unavailable",
       "url": "https://bestofimdb.netlify.app/manifest.json",
-      "failure_code": "healthy",
-      "failure_category": "healthy",
-      "severity": "info",
-      "recommended_action": "No action required."
+      "failure_code": "upstream_server_error",
+      "failure_category": "upstream",
+      "severity": "warning",
+      "recommended_action": "Retry later and check the upstream service status."
     },
     {
       "name": "TMDB Collections",
@@ -1678,10 +1690,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.6/app-full-arm64-v8a-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.7/app-full-arm64-v8a-release.apk",
       "card": "Nuvio TV",
       "label": "تنزيل APK · ARM64",
-      "tag": "1.2.0-beta.6",
+      "tag": "1.2.0-beta.7",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1693,10 +1705,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.6/app-full-armeabi-v7a-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.7/app-full-armeabi-v7a-release.apk",
       "card": "Nuvio TV",
       "label": "تنزيل APK · ARMv7",
-      "tag": "1.2.0-beta.6",
+      "tag": "1.2.0-beta.7",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1708,10 +1720,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.6/app-full-universal-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.7/app-full-universal-release.apk",
       "card": "Nuvio TV",
       "label": "تنزيل APK · Universal",
-      "tag": "1.2.0-beta.6",
+      "tag": "1.2.0-beta.7",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2043,29 +2055,46 @@
     }
   ],
   "change_summary": {
-    "count": 1,
+    "count": 2,
     "by_type": {
-      "release": 1
+      "status": 1,
+      "version": 1
     },
     "events": [
       {
-        "date": "2026-12-16T12:31:55.556381+00:00",
-        "type": "release",
-        "channel": "beta",
-        "title": "صدور تحديث Nuvio: 1.1.0-beta.9",
-        "detail": "الإصدار السابق كان 1.1.0-beta.8.",
-        "source": "Nuvio App",
-        "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.9",
-        "old_version": "1.1.0-beta.8",
-        "new_version": "1.1.0-beta.9"
+        "date": "2026-12-16T21:25:12.332967+00:00",
+        "type": "version",
+        "title": "تحديث إصدار StremList",
+        "detail": "من 2.26.2 إلى 2.28.0.",
+        "source": "StremList",
+        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+        "old_version": "2.26.2",
+        "new_version": "2.28.0"
+      },
+      {
+        "date": "2026-12-16T21:25:12.332967+00:00",
+        "type": "status",
+        "title": "تغيرت حالة Best of IMDb",
+        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "source": "Best of IMDb",
+        "source_url": "https://bestofimdb.netlify.app/manifest.json",
+        "old_status": "available",
+        "new_status": "unavailable"
       }
     ]
   },
-  "change_count": 1,
+  "change_count": 2,
   "proactive_monitoring": {
     "status": "attention",
-    "alert_count": 2,
+    "alert_count": 3,
     "alerts": [
+      {
+        "severity": "medium",
+        "code": "upstream_server_error",
+        "resource": "Best of IMDb",
+        "message": "HTTP 503: Service Unavailable",
+        "recommended_action": "Retry later and check the upstream service status."
+      },
       {
         "severity": "medium",
         "code": "timeout",
@@ -2081,23 +2110,46 @@
         "recommended_action": "Check DNS resolution and network connectivity."
       }
     ],
-    "summary": "2 warning(s) detected; 0 high-priority."
+    "summary": "3 warning(s) detected; 0 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 2,
+      "evaluated_failure_count": 3,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 2,
+    "risk_count": 3,
     "high_risk_count": 2,
-    "medium_risk_count": 0,
+    "medium_risk_count": 1,
     "risks": [
+      {
+        "resource": "Best of IMDb",
+        "score": 50,
+        "level": "medium",
+        "score_breakdown": {
+          "current_failure": 45,
+          "consecutive_failure": 0,
+          "outage_history": 5
+        },
+        "signals": [
+          "current_check_failed",
+          "recurring_outage_history"
+        ],
+        "confidence": "medium",
+        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
+        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
+        "evidence_count": 1,
+        "recommended_action": "Retry later and check the upstream service status.",
+        "previous_score": null,
+        "score_delta": null,
+        "trend": "new",
+        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
+      },
       {
         "resource": "TMDB Collections",
         "score": 75,
@@ -2152,7 +2204,7 @@
       "previous_total_score": 150,
       "current_total_score": 150,
       "total_score_delta": 0,
-      "new_count": 0,
+      "new_count": 1,
       "worsening_count": 0,
       "improving_count": 0,
       "stable_count": 2,
