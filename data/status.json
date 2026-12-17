@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T15:16:16.525446+00:00",
+  "checked_at": "2026-12-17T19:50:40.084716+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -1021,7 +1021,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.0.1",
+      "version": "2.0.2",
       "manifest_id": "org.pictorium.3JC6nzYt",
       "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
       "failure_code": "healthy",
@@ -2083,14 +2083,14 @@
     },
     "events": [
       {
-        "date": "2026-12-17T15:16:16.526288+00:00",
+        "date": "2026-12-17T19:50:40.086030+00:00",
         "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.28.0 إلى 2.29.0.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.28.0",
-        "new_version": "2.29.0"
+        "title": "تحديث إصدار Pictorium",
+        "detail": "من 2.0.1 إلى 2.0.2.",
+        "source": "Pictorium",
+        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+        "old_version": "2.0.1",
+        "new_version": "2.0.2"
       }
     ]
   },
@@ -2171,9 +2171,9 @@
         "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
         "evidence_count": 1,
         "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": 50,
-        "score_delta": 25,
-        "trend": "worsening",
+        "previous_score": 75,
+        "score_delta": 0,
+        "trend": "stable",
         "trend_basis": "Score compared with the immediately previous saved risk forecast."
       },
       {
@@ -2274,14 +2274,14 @@
       }
     ],
     "trend_summary": {
-      "status": "worsening",
-      "previous_total_score": 350,
+      "status": "stable",
+      "previous_total_score": 375,
       "current_total_score": 375,
-      "total_score_delta": 25,
+      "total_score_delta": 0,
       "new_count": 0,
-      "worsening_count": 1,
+      "worsening_count": 0,
       "improving_count": 0,
-      "stable_count": 4,
+      "stable_count": 5,
       "baseline_count": 0,
       "resolved_resources": [],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
