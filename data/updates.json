@@ -118,20 +118,5 @@
     "url": "https://bestofimdb.netlify.app/manifest.json",
     "publishedAt": "2026-12-16T21:25:12.332967Z",
     "expiresAt": "2026-12-17T21:25:12.332967Z"
-  },
-  {
-    "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.7",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio TV: 1.2.0-beta.7",
-      "en": "New Nuvio TV app release: 1.2.0-beta.7"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio TV برقم 1.2.0-beta.7. اضغط للتفاصيل.",
-      "en": "A new Nuvio TV release (1.2.0-beta.7) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.7",
-    "publishedAt": "2026-12-16T17:58:53.525216Z",
-    "expiresAt": "2026-12-17T17:58:53.525216Z"
   }
 ]
