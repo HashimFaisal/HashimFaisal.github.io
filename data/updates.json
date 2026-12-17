@@ -1,5 +1,35 @@
 [
   {
+    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.9",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.9",
+      "en": "New Nuvio Enhanced app release: 1.1.0-beta.9"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.9. اضغط للتفاصيل.",
+      "en": "A new Nuvio Enhanced release (1.1.0-beta.9) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.9",
+    "publishedAt": "2026-12-17T05:56:02.442408Z",
+    "expiresAt": "2026-12-18T05:56:02.442408Z"
+  },
+  {
+    "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.8",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio TV: 1.2.0-beta.8",
+      "en": "New Nuvio TV app release: 1.2.0-beta.8"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio TV برقم 1.2.0-beta.8. اضغط للتفاصيل.",
+      "en": "A new Nuvio TV release (1.2.0-beta.8) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.8",
+    "publishedAt": "2026-12-17T05:56:02.442408Z",
+    "expiresAt": "2026-12-18T05:56:02.442408Z"
+  },
+  {
     "id": "addon:DC Timeline:status:available-to-unavailable:2026-12-17T01:57:08.314672+00:00",
     "type": "addon",
     "title": {
