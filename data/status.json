@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T08:18:27.537730+00:00",
+  "checked_at": "2026-12-17T15:16:16.525446+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -1086,7 +1086,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.28.0",
+      "version": "2.29.0",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -2083,14 +2083,14 @@
     },
     "events": [
       {
-        "date": "2026-12-17T08:18:27.538484+00:00",
+        "date": "2026-12-17T15:16:16.526288+00:00",
         "type": "version",
-        "title": "تحديث إصدار Pictorium",
-        "detail": "من 1.30.0 إلى 2.0.1.",
-        "source": "Pictorium",
-        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
-        "old_version": "1.30.0",
-        "new_version": "2.0.1"
+        "title": "تحديث إصدار StremList",
+        "detail": "من 2.28.0 إلى 2.29.0.",
+        "source": "StremList",
+        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+        "old_version": "2.28.0",
+        "new_version": "2.29.0"
       }
     ]
   },
@@ -2149,31 +2149,32 @@
     },
     "overall_level": "high",
     "risk_count": 5,
-    "high_risk_count": 4,
-    "medium_risk_count": 1,
+    "high_risk_count": 5,
+    "medium_risk_count": 0,
     "risks": [
       {
         "resource": "IMDB Catalogs",
-        "score": 50,
-        "level": "medium",
+        "score": 75,
+        "level": "high",
         "score_breakdown": {
           "current_failure": 45,
-          "consecutive_failure": 0,
+          "consecutive_failure": 25,
           "outage_history": 5
         },
         "signals": [
           "current_check_failed",
+          "consecutive_failure",
           "recurring_outage_history"
         ],
-        "confidence": "medium",
+        "confidence": "high",
         "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
+        "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
         "evidence_count": 1,
         "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
+        "previous_score": 50,
+        "score_delta": 25,
+        "trend": "worsening",
+        "trend_basis": "Score compared with the immediately previous saved risk forecast."
       },
       {
         "resource": "Best of IMDb",
@@ -2242,9 +2243,9 @@
         "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
         "evidence_count": 1,
         "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": 50,
-        "score_delta": 25,
-        "trend": "worsening",
+        "previous_score": 75,
+        "score_delta": 0,
+        "trend": "stable",
         "trend_basis": "Score compared with the immediately previous saved risk forecast."
       },
       {
@@ -2274,13 +2275,13 @@
     ],
     "trend_summary": {
       "status": "worsening",
-      "previous_total_score": 275,
-      "current_total_score": 300,
+      "previous_total_score": 350,
+      "current_total_score": 375,
       "total_score_delta": 25,
-      "new_count": 1,
+      "new_count": 0,
       "worsening_count": 1,
       "improving_count": 0,
-      "stable_count": 3,
+      "stable_count": 4,
       "baseline_count": 0,
       "resolved_resources": [],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
