@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-16T21:25:12.332289+00:00",
+  "checked_at": "2026-12-17T01:57:08.313457+00:00",
   "ok": false,
-  "passed": 93,
+  "passed": 92,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
-    "healthy": 47,
-    "failed": 3
+    "healthy": 46,
+    "failed": 4
   },
   "source_retrieval": {
     "tested": 3,
@@ -689,7 +689,7 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "3 failure(s): categories 2 network, 1 upstream.",
+  "diagnostic_summary": "4 failure(s): categories 2 network, 2 upstream.",
   "failure_categories": [
     "network",
     "upstream"
@@ -718,6 +718,18 @@
       "failure_category": "network",
       "severity": "warning",
       "recommended_action": "Retry after a short delay; check network reachability if persistent."
+    },
+    {
+      "name": "DC Timeline",
+      "type": "manifest",
+      "ok": false,
+      "http_status": 503,
+      "error": "HTTP 503: Service Unavailable",
+      "url": "https://dc-timeline-stremio.onrender.com/manifest.json",
+      "failure_code": "upstream_server_error",
+      "failure_category": "upstream",
+      "severity": "warning",
+      "recommended_action": "Retry later and check the upstream service status."
     },
     {
       "name": "Watch Atlas",
@@ -1201,15 +1213,14 @@
     {
       "name": "DC Timeline",
       "type": "manifest",
-      "ok": true,
-      "http_status": 200,
-      "version": "3.2.0",
-      "manifest_id": "community.dc.timeline.catalog",
+      "ok": false,
+      "http_status": 503,
+      "error": "HTTP 503: Service Unavailable",
       "url": "https://dc-timeline-stremio.onrender.com/manifest.json",
-      "failure_code": "healthy",
-      "failure_category": "healthy",
-      "severity": "info",
-      "recommended_action": "No action required."
+      "failure_code": "upstream_server_error",
+      "failure_category": "upstream",
+      "severity": "warning",
+      "recommended_action": "Retry later and check the upstream service status."
     },
     {
       "name": "Christmas Movies",
@@ -2055,38 +2066,27 @@
     }
   ],
   "change_summary": {
-    "count": 2,
+    "count": 1,
     "by_type": {
-      "status": 1,
-      "version": 1
+      "status": 1
     },
     "events": [
       {
-        "date": "2026-12-16T21:25:12.332967+00:00",
-        "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.26.2 إلى 2.28.0.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.26.2",
-        "new_version": "2.28.0"
-      },
-      {
-        "date": "2026-12-16T21:25:12.332967+00:00",
+        "date": "2026-12-17T01:57:08.314672+00:00",
         "type": "status",
-        "title": "تغيرت حالة Best of IMDb",
+        "title": "تغيرت حالة DC Timeline",
         "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
-        "source": "Best of IMDb",
-        "source_url": "https://bestofimdb.netlify.app/manifest.json",
+        "source": "DC Timeline",
+        "source_url": "https://dc-timeline-stremio.onrender.com/manifest.json",
         "old_status": "available",
         "new_status": "unavailable"
       }
     ]
   },
-  "change_count": 2,
+  "change_count": 1,
   "proactive_monitoring": {
     "status": "attention",
-    "alert_count": 3,
+    "alert_count": 4,
     "alerts": [
       {
         "severity": "medium",
@@ -2104,51 +2104,59 @@
       },
       {
         "severity": "medium",
+        "code": "upstream_server_error",
+        "resource": "DC Timeline",
+        "message": "HTTP 503: Service Unavailable",
+        "recommended_action": "Retry later and check the upstream service status."
+      },
+      {
+        "severity": "medium",
         "code": "dns_failure",
         "resource": "Watch Atlas",
         "message": "<urlopen error [Errno -2] Name or service not known>",
         "recommended_action": "Check DNS resolution and network connectivity."
       }
     ],
-    "summary": "3 warning(s) detected; 0 high-priority."
+    "summary": "4 warning(s) detected; 0 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 3,
+      "evaluated_failure_count": 4,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 3,
-    "high_risk_count": 2,
+    "risk_count": 4,
+    "high_risk_count": 3,
     "medium_risk_count": 1,
     "risks": [
       {
         "resource": "Best of IMDb",
-        "score": 50,
-        "level": "medium",
+        "score": 75,
+        "level": "high",
         "score_breakdown": {
           "current_failure": 45,
-          "consecutive_failure": 0,
+          "consecutive_failure": 25,
           "outage_history": 5
         },
         "signals": [
           "current_check_failed",
+          "consecutive_failure",
           "recurring_outage_history"
         ],
-        "confidence": "medium",
+        "confidence": "high",
         "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
+        "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
         "evidence_count": 1,
         "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
+        "previous_score": 50,
+        "score_delta": 25,
+        "trend": "worsening",
+        "trend_basis": "Score compared with the immediately previous saved risk forecast."
       },
       {
         "resource": "TMDB Collections",
@@ -2173,6 +2181,29 @@
         "score_delta": 0,
         "trend": "stable",
         "trend_basis": "Score compared with the immediately previous saved risk forecast."
+      },
+      {
+        "resource": "DC Timeline",
+        "score": 50,
+        "level": "medium",
+        "score_breakdown": {
+          "current_failure": 45,
+          "consecutive_failure": 0,
+          "outage_history": 5
+        },
+        "signals": [
+          "current_check_failed",
+          "recurring_outage_history"
+        ],
+        "confidence": "medium",
+        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
+        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
+        "evidence_count": 1,
+        "recommended_action": "Retry later and check the upstream service status.",
+        "previous_score": null,
+        "score_delta": null,
+        "trend": "new",
+        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
       },
       {
         "resource": "Watch Atlas",
@@ -2200,12 +2231,12 @@
       }
     ],
     "trend_summary": {
-      "status": "stable",
-      "previous_total_score": 150,
-      "current_total_score": 150,
-      "total_score_delta": 0,
+      "status": "worsening",
+      "previous_total_score": 200,
+      "current_total_score": 225,
+      "total_score_delta": 25,
       "new_count": 1,
-      "worsening_count": 0,
+      "worsening_count": 1,
       "improving_count": 0,
       "stable_count": 2,
       "baseline_count": 0,

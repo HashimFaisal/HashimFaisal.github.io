@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:DC Timeline:status:available-to-unavailable:2026-12-17T01:57:08.314672+00:00",
+    "type": "addon",
+    "title": {
+      "ar": "تعطل المصدر: DC Timeline",
+      "en": "Source is unavailable: DC Timeline"
+    },
+    "description": {
+      "ar": "فشل فحص DC Timeline بعد أن كان متاحاً.",
+      "en": "DC Timeline failed its health check after being available."
+    },
+    "url": "https://dc-timeline-stremio.onrender.com/manifest.json",
+    "publishedAt": "2026-12-17T01:57:08.314672Z",
+    "expiresAt": "2026-12-18T01:57:08.314672Z"
+  },
+  {
     "id": "addon:StremList:version:2.28.0",
     "type": "addon",
     "title": {
@@ -88,20 +103,5 @@
     "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.9",
     "publishedAt": "2026-12-16T06:35:19.314760Z",
     "expiresAt": "2026-12-17T06:35:19.314760Z"
-  },
-  {
-    "id": "addon:Pictorium:version:1.30.0",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث Pictorium إلى الإصدار 1.30.0",
-      "en": "Pictorium updated to version 1.30.0"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.29.8 إلى 1.30.0.",
-      "en": "Updated from version 1.29.8 to 1.30.0."
-    },
-    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
-    "publishedAt": "2026-12-16T01:04:36.016826Z",
-    "expiresAt": "2026-12-17T01:04:36.016826Z"
   }
 ]

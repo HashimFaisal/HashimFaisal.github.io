@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-11-25T01:34:31.409365+00:00",
-    "type": "version",
-    "title": "تحديث إصدار StremList",
-    "detail": "من 2.17.2 إلى 2.19.0.",
-    "source": "StremList",
-    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "old_version": "2.17.2",
-    "new_version": "2.19.0"
-  },
-  {
     "date": "2026-11-25T07:31:36.221947+00:00",
     "type": "release",
     "channel": "stable",
@@ -980,6 +970,16 @@
     "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
     "source": "Best of IMDb",
     "source_url": "https://bestofimdb.netlify.app/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-17T01:57:08.314672+00:00",
+    "type": "status",
+    "title": "تغيرت حالة DC Timeline",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "DC Timeline",
+    "source_url": "https://dc-timeline-stremio.onrender.com/manifest.json",
     "old_status": "available",
     "new_status": "unavailable"
   }
