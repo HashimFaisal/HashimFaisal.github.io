@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-11-25T07:31:36.221947+00:00",
-    "type": "release",
-    "channel": "stable",
-    "title": "صدور إصدار مستقر من Nuvio: 1.0.1",
-    "detail": "الإصدار المستقر السابق كان 1.0.0.",
-    "source": "Nuvio App",
-    "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.0.1",
-    "old_version": "1.0.0",
-    "new_version": "1.0.1"
-  },
-  {
     "date": "2026-11-25T10:34:11.008391+00:00",
     "type": "version",
     "title": "تحديث إصدار Subtitles: Extended",
@@ -982,5 +971,15 @@
     "source_url": "https://dc-timeline-stremio.onrender.com/manifest.json",
     "old_status": "available",
     "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-17T08:18:27.538484+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Pictorium",
+    "detail": "من 1.30.0 إلى 2.0.1.",
+    "source": "Pictorium",
+    "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "old_version": "1.30.0",
+    "new_version": "2.0.1"
   }
 ]

@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:Pictorium:version:2.0.1",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Pictorium إلى الإصدار 2.0.1",
+      "en": "Pictorium updated to version 2.0.1"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.30.0 إلى 2.0.1.",
+      "en": "Updated from version 1.30.0 to 2.0.1."
+    },
+    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "publishedAt": "2026-12-17T08:18:27.538484Z",
+    "expiresAt": "2026-12-18T08:18:27.538484Z"
+  },
+  {
+    "id": "addon:IMDB Catalogs:status:available-to-unavailable:2026-12-17T08:18:27.538484+00:00",
+    "type": "addon",
+    "title": {
+      "ar": "تعطل المصدر: IMDB Catalogs",
+      "en": "Source is unavailable: IMDB Catalogs"
+    },
+    "description": {
+      "ar": "فشل فحص IMDB Catalogs بعد أن كان متاحاً.",
+      "en": "IMDB Catalogs failed its health check after being available."
+    },
+    "url": "https://1fe84bc728af-imdb-catalogs.baby-beamup.club/manifest.json",
+    "publishedAt": "2026-12-17T08:18:27.538484Z",
+    "expiresAt": "2026-12-18T08:18:27.538484Z"
+  },
+  {
     "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.9",
     "type": "app",
     "title": {
@@ -103,35 +133,5 @@
     "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.9",
     "publishedAt": "2026-12-16T12:31:55.556381Z",
     "expiresAt": "2026-12-17T12:31:55.556381Z"
-  },
-  {
-    "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.9",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Mobile: 1.1.0-beta.9",
-      "en": "New Nuvio Mobile app release: 1.1.0-beta.9"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Mobile برقم 1.1.0-beta.9. اضغط للتفاصيل.",
-      "en": "A new Nuvio Mobile release (1.1.0-beta.9) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.9",
-    "publishedAt": "2026-12-16T06:35:19.314760Z",
-    "expiresAt": "2026-12-17T06:35:19.314760Z"
-  },
-  {
-    "id": "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.9",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Mobile for iOS: 1.1.0-beta.9",
-      "en": "New Nuvio Mobile for iOS app release: 1.1.0-beta.9"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Mobile for iOS برقم 1.1.0-beta.9. اضغط للتفاصيل.",
-      "en": "A new Nuvio Mobile for iOS release (1.1.0-beta.9) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.9",
-    "publishedAt": "2026-12-16T06:35:19.314760Z",
-    "expiresAt": "2026-12-17T06:35:19.314760Z"
   }
 ]
