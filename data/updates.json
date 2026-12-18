@@ -103,20 +103,5 @@
     "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.8",
     "publishedAt": "2026-12-17T05:56:02.442408Z",
     "expiresAt": "2026-12-18T05:56:02.442408Z"
-  },
-  {
-    "id": "addon:DC Timeline:status:available-to-unavailable:2026-12-17T01:57:08.314672+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "تعطل المصدر: DC Timeline",
-      "en": "Source is unavailable: DC Timeline"
-    },
-    "description": {
-      "ar": "فشل فحص DC Timeline بعد أن كان متاحاً.",
-      "en": "DC Timeline failed its health check after being available."
-    },
-    "url": "https://dc-timeline-stremio.onrender.com/manifest.json",
-    "publishedAt": "2026-12-17T01:57:08.314672Z",
-    "expiresAt": "2026-12-18T01:57:08.314672Z"
   }
 ]
