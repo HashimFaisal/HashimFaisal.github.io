@@ -1,5 +1,50 @@
 [
   {
+    "id": "addon:BetterPosters for Nuvio:status:unavailable-to-available:2026-12-18T23:47:55.302952+00:00",
+    "type": "addon",
+    "title": {
+      "ar": "عاد المصدر للعمل: BetterPosters for Nuvio",
+      "en": "Source is back online: BetterPosters for Nuvio"
+    },
+    "description": {
+      "ar": "عاد BetterPosters for Nuvio للاستجابة بنجاح بعد أن كان متعطلاً.",
+      "en": "BetterPosters for Nuvio is responding successfully again after an outage."
+    },
+    "url": "https://nuvio-better-posters.nuvio-better-posters-addon.workers.dev/eyJ2ZXJzaW9uIjoxLCJ1cHN0cmVhbXMiOlsiaHR0cHM6Ly92My1jaW5lbWV0YS5zdHJlbS5pby9tYW5pZmVzdC5qc29uIl19/manifest.json",
+    "publishedAt": "2026-12-18T23:47:55.302952Z",
+    "expiresAt": "2026-12-19T23:47:55.302952Z"
+  },
+  {
+    "id": "addon:Pictorium:version:2.0.3",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Pictorium إلى الإصدار 2.0.3",
+      "en": "Pictorium updated to version 2.0.3"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.0.2 إلى 2.0.3.",
+      "en": "Updated from version 2.0.2 to 2.0.3."
+    },
+    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "publishedAt": "2026-12-18T23:47:55.302952Z",
+    "expiresAt": "2026-12-19T23:47:55.302952Z"
+  },
+  {
+    "id": "addon:StremList:version:2.31.2",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.31.2",
+      "en": "StremList updated to version 2.31.2"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.31.1 إلى 2.31.2.",
+      "en": "Updated from version 2.31.1 to 2.31.2."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-18T23:47:55.302952Z",
+    "expiresAt": "2026-12-19T23:47:55.302952Z"
+  },
+  {
     "id": "addon:BetterPosters for Nuvio:status:available-to-unavailable:2026-12-18T15:44:12.020631+00:00",
     "type": "addon",
     "title": {
@@ -28,20 +73,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-18T15:44:12.020631Z",
     "expiresAt": "2026-12-19T15:44:12.020631Z"
-  },
-  {
-    "id": "addon:StremList:version:2.29.1",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.29.1",
-      "en": "StremList updated to version 2.29.1"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.29.0 إلى 2.29.1.",
-      "en": "Updated from version 2.29.0 to 2.29.1."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-17T23:31:37.877120Z",
-    "expiresAt": "2026-12-18T23:31:37.877120Z"
   }
 ]
