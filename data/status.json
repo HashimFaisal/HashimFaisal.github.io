@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-18T08:55:15.070646+00:00",
+  "checked_at": "2026-12-18T15:44:12.019790+00:00",
   "ok": false,
-  "passed": 91,
+  "passed": 90,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
-    "healthy": 45,
-    "failed": 5
+    "healthy": 44,
+    "failed": 6
   },
   "source_retrieval": {
     "tested": 3,
@@ -689,12 +689,24 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "5 failure(s): categories 3 network, 2 upstream.",
+  "diagnostic_summary": "6 failure(s): categories 3 network, 3 upstream.",
   "failure_categories": [
     "network",
     "upstream"
   ],
   "diagnostics": [
+    {
+      "name": "BetterPosters for Nuvio",
+      "type": "manifest",
+      "ok": false,
+      "http_status": 502,
+      "error": "HTTP 502: Bad Gateway",
+      "url": "https://nuvio-better-posters.nuvio-better-posters-addon.workers.dev/eyJ2ZXJzaW9uIjoxLCJ1cHN0cmVhbXMiOlsiaHR0cHM6Ly92My1jaW5lbWV0YS5zdHJlbS5pby9tYW5pZmVzdC5qc29uIl19/manifest.json",
+      "failure_code": "upstream_server_error",
+      "failure_category": "upstream",
+      "severity": "warning",
+      "recommended_action": "Retry later and check the upstream service status."
+    },
     {
       "name": "IMDB Catalogs",
       "type": "manifest",
@@ -980,15 +992,14 @@
     {
       "name": "BetterPosters for Nuvio",
       "type": "manifest",
-      "ok": true,
-      "http_status": 200,
-      "version": "1.0.0",
-      "manifest_id": "cc.btttr.nuvio.proxy.e8483000212d",
+      "ok": false,
+      "http_status": 502,
+      "error": "HTTP 502: Bad Gateway",
       "url": "https://nuvio-better-posters.nuvio-better-posters-addon.workers.dev/eyJ2ZXJzaW9uIjoxLCJ1cHN0cmVhbXMiOlsiaHR0cHM6Ly92My1jaW5lbWV0YS5zdHJlbS5pby9tYW5pZmVzdC5qc29uIl19/manifest.json",
-      "failure_code": "healthy",
-      "failure_category": "healthy",
-      "severity": "info",
-      "recommended_action": "No action required."
+      "failure_code": "upstream_server_error",
+      "failure_category": "upstream",
+      "severity": "warning",
+      "recommended_action": "Retry later and check the upstream service status."
     },
     {
       "name": "BetterPosters (btttr)",
@@ -1086,7 +1097,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.29.1",
+      "version": "2.31.1",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -2077,15 +2088,46 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 2,
+    "by_type": {
+      "status": 1,
+      "version": 1
+    },
+    "events": [
+      {
+        "date": "2026-12-18T15:44:12.020631+00:00",
+        "type": "status",
+        "title": "تغيرت حالة BetterPosters for Nuvio",
+        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "source": "BetterPosters for Nuvio",
+        "source_url": "https://nuvio-better-posters.nuvio-better-posters-addon.workers.dev/eyJ2ZXJzaW9uIjoxLCJ1cHN0cmVhbXMiOlsiaHR0cHM6Ly92My1jaW5lbWV0YS5zdHJlbS5pby9tYW5pZmVzdC5qc29uIl19/manifest.json",
+        "old_status": "available",
+        "new_status": "unavailable"
+      },
+      {
+        "date": "2026-12-18T15:44:12.020631+00:00",
+        "type": "version",
+        "title": "تحديث إصدار StremList",
+        "detail": "من 2.29.1 إلى 2.31.1.",
+        "source": "StremList",
+        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+        "old_version": "2.29.1",
+        "new_version": "2.31.1"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 2,
   "proactive_monitoring": {
     "status": "attention",
-    "alert_count": 5,
+    "alert_count": 6,
     "alerts": [
+      {
+        "severity": "medium",
+        "code": "upstream_server_error",
+        "resource": "BetterPosters for Nuvio",
+        "message": "HTTP 502: Bad Gateway",
+        "recommended_action": "Retry later and check the upstream service status."
+      },
       {
         "severity": "medium",
         "code": "timeout",
@@ -2122,23 +2164,46 @@
         "recommended_action": "Check DNS resolution and network connectivity."
       }
     ],
-    "summary": "5 warning(s) detected; 0 high-priority."
+    "summary": "6 warning(s) detected; 0 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 5,
+      "evaluated_failure_count": 6,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 5,
+    "risk_count": 6,
     "high_risk_count": 5,
-    "medium_risk_count": 0,
+    "medium_risk_count": 1,
     "risks": [
+      {
+        "resource": "BetterPosters for Nuvio",
+        "score": 50,
+        "level": "medium",
+        "score_breakdown": {
+          "current_failure": 45,
+          "consecutive_failure": 0,
+          "outage_history": 5
+        },
+        "signals": [
+          "current_check_failed",
+          "recurring_outage_history"
+        ],
+        "confidence": "medium",
+        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
+        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
+        "evidence_count": 1,
+        "recommended_action": "Retry later and check the upstream service status.",
+        "previous_score": null,
+        "score_delta": null,
+        "trend": "new",
+        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
+      },
       {
         "resource": "IMDB Catalogs",
         "score": 75,
@@ -2265,7 +2330,7 @@
       "previous_total_score": 375,
       "current_total_score": 375,
       "total_score_delta": 0,
-      "new_count": 0,
+      "new_count": 1,
       "worsening_count": 0,
       "improving_count": 0,
       "stable_count": 5,

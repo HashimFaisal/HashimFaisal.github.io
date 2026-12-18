@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-11-25T22:34:02.500106+00:00",
-    "type": "version",
-    "title": "تحديث إصدار StremList",
-    "detail": "من 2.19.1 إلى 2.19.3.",
-    "source": "StremList",
-    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "old_version": "2.19.1",
-    "new_version": "2.19.3"
-  },
-  {
-    "date": "2026-11-26T02:57:45.545102+00:00",
-    "type": "version",
-    "title": "تحديث إصدار CinemaBox",
-    "detail": "من 1.1.2 إلى 1.1.3.",
-    "source": "CinemaBox",
-    "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
-    "old_version": "1.1.2",
-    "new_version": "1.1.3"
-  },
-  {
     "date": "2026-11-26T12:09:17.904554+00:00",
     "type": "version",
     "title": "تحديث إصدار CinemaBox",
@@ -981,5 +961,25 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.29.0",
     "new_version": "2.29.1"
+  },
+  {
+    "date": "2026-12-18T15:44:12.020631+00:00",
+    "type": "status",
+    "title": "تغيرت حالة BetterPosters for Nuvio",
+    "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+    "source": "BetterPosters for Nuvio",
+    "source_url": "https://nuvio-better-posters.nuvio-better-posters-addon.workers.dev/eyJ2ZXJzaW9uIjoxLCJ1cHN0cmVhbXMiOlsiaHR0cHM6Ly92My1jaW5lbWV0YS5zdHJlbS5pby9tYW5pZmVzdC5qc29uIl19/manifest.json",
+    "old_status": "available",
+    "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-18T15:44:12.020631+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.29.1 إلى 2.31.1.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.29.1",
+    "new_version": "2.31.1"
   }
 ]
