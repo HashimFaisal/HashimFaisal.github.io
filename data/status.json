@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T23:47:55.301857+00:00",
+  "checked_at": "2026-12-19T02:47:49.128727+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -2077,45 +2077,11 @@
     }
   ],
   "change_summary": {
-    "count": 3,
-    "by_type": {
-      "status": 1,
-      "version": 2
-    },
-    "events": [
-      {
-        "date": "2026-12-18T23:47:55.302952+00:00",
-        "type": "status",
-        "title": "تغيرت حالة BetterPosters for Nuvio",
-        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
-        "source": "BetterPosters for Nuvio",
-        "source_url": "https://nuvio-better-posters.nuvio-better-posters-addon.workers.dev/eyJ2ZXJzaW9uIjoxLCJ1cHN0cmVhbXMiOlsiaHR0cHM6Ly92My1jaW5lbWV0YS5zdHJlbS5pby9tYW5pZmVzdC5qc29uIl19/manifest.json",
-        "old_status": "unavailable",
-        "new_status": "available"
-      },
-      {
-        "date": "2026-12-18T23:47:55.302952+00:00",
-        "type": "version",
-        "title": "تحديث إصدار Pictorium",
-        "detail": "من 2.0.2 إلى 2.0.3.",
-        "source": "Pictorium",
-        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
-        "old_version": "2.0.2",
-        "new_version": "2.0.3"
-      },
-      {
-        "date": "2026-12-18T23:47:55.302952+00:00",
-        "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.31.1 إلى 2.31.2.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.31.1",
-        "new_version": "2.31.2"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 3,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "attention",
     "alert_count": 5,
@@ -2304,9 +2270,7 @@
       "improving_count": 0,
       "stable_count": 5,
       "baseline_count": 0,
-      "resolved_resources": [
-        "BetterPosters for Nuvio"
-      ],
+      "resolved_resources": [],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
