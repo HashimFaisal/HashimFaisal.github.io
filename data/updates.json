@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:RosettaSubs:version:1.1.7",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث RosettaSubs إلى الإصدار 1.1.7",
+      "en": "RosettaSubs updated to version 1.1.7"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.1.6 إلى 1.1.7.",
+      "en": "Updated from version 1.1.6 to 1.1.7."
+    },
+    "url": "https://rosettasubs.onrender.com/manifest.json",
+    "publishedAt": "2026-12-19T08:45:36.601926Z",
+    "expiresAt": "2026-12-20T08:45:36.601926Z"
+  },
+  {
     "id": "addon:BetterPosters for Nuvio:status:unavailable-to-available:2026-12-18T23:47:55.302952+00:00",
     "type": "addon",
     "title": {

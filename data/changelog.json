@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-11-27T03:52:11.334661+00:00",
-    "type": "version",
-    "title": "تحديث إصدار StremList",
-    "detail": "من 2.19.5 إلى 2.20.0.",
-    "source": "StremList",
-    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "old_version": "2.19.5",
-    "new_version": "2.20.0"
-  },
-  {
     "date": "2026-11-27T13:26:41.232727+00:00",
     "type": "version",
     "title": "تحديث إصدار Pictorium",
@@ -981,5 +971,15 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.31.1",
     "new_version": "2.31.2"
+  },
+  {
+    "date": "2026-12-19T08:45:36.601926+00:00",
+    "type": "version",
+    "title": "تحديث إصدار RosettaSubs",
+    "detail": "من 1.1.6 إلى 1.1.7.",
+    "source": "RosettaSubs",
+    "source_url": "https://rosettasubs.onrender.com/manifest.json",
+    "old_version": "1.1.6",
+    "new_version": "1.1.7"
   }
 ]
