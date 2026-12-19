@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.3",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق NuvioCodeineXO: v6.2.3",
+      "en": "New NuvioCodeineXO app release: v6.2.3"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من NuvioCodeineXO برقم v6.2.3. اضغط للتفاصيل.",
+      "en": "A new NuvioCodeineXO release (v6.2.3) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/tag/v6.2.3",
+    "publishedAt": "2026-12-19T17:39:23.605271Z",
+    "expiresAt": "2026-12-20T17:39:23.605271Z"
+  },
+  {
     "id": "addon:RosettaSubs:version:1.1.7",
     "type": "addon",
     "title": {
@@ -58,35 +73,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-18T23:47:55.302952Z",
     "expiresAt": "2026-12-19T23:47:55.302952Z"
-  },
-  {
-    "id": "addon:BetterPosters for Nuvio:status:available-to-unavailable:2026-12-18T15:44:12.020631+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "تعطل المصدر: BetterPosters for Nuvio",
-      "en": "Source is unavailable: BetterPosters for Nuvio"
-    },
-    "description": {
-      "ar": "فشل فحص BetterPosters for Nuvio بعد أن كان متاحاً.",
-      "en": "BetterPosters for Nuvio failed its health check after being available."
-    },
-    "url": "https://nuvio-better-posters.nuvio-better-posters-addon.workers.dev/eyJ2ZXJzaW9uIjoxLCJ1cHN0cmVhbXMiOlsiaHR0cHM6Ly92My1jaW5lbWV0YS5zdHJlbS5pby9tYW5pZmVzdC5qc29uIl19/manifest.json",
-    "publishedAt": "2026-12-18T15:44:12.020631Z",
-    "expiresAt": "2026-12-19T15:44:12.020631Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.1",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.1",
-      "en": "StremList updated to version 2.31.1"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.29.1 إلى 2.31.1.",
-      "en": "Updated from version 2.29.1 to 2.31.1."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-18T15:44:12.020631Z",
-    "expiresAt": "2026-12-19T15:44:12.020631Z"
   }
 ]
