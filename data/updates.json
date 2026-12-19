@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:RosettaSubs:version:1.1.8",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث RosettaSubs إلى الإصدار 1.1.8",
+      "en": "RosettaSubs updated to version 1.1.8"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.1.7 إلى 1.1.8.",
+      "en": "Updated from version 1.1.7 to 1.1.8."
+    },
+    "url": "https://rosettasubs.onrender.com/manifest.json",
+    "publishedAt": "2026-12-19T18:58:42.187108Z",
+    "expiresAt": "2026-12-20T18:58:42.187108Z"
+  },
+  {
     "id": "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.3",
     "type": "app",
     "title": {

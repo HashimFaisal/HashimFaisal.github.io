@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-11-27T13:26:41.232727+00:00",
-    "type": "version",
-    "title": "تحديث إصدار Pictorium",
-    "detail": "من 1.28.4 إلى 1.28.5.",
-    "source": "Pictorium",
-    "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
-    "old_version": "1.28.4",
-    "new_version": "1.28.5"
-  },
-  {
     "date": "2026-11-28T13:06:48.717198+00:00",
     "type": "version",
     "title": "تحديث إصدار CinemaBox",
@@ -981,5 +971,15 @@
     "source_url": "https://rosettasubs.onrender.com/manifest.json",
     "old_version": "1.1.6",
     "new_version": "1.1.7"
+  },
+  {
+    "date": "2026-12-19T18:58:42.187108+00:00",
+    "type": "version",
+    "title": "تحديث إصدار RosettaSubs",
+    "detail": "من 1.1.7 إلى 1.1.8.",
+    "source": "RosettaSubs",
+    "source_url": "https://rosettasubs.onrender.com/manifest.json",
+    "old_version": "1.1.7",
+    "new_version": "1.1.8"
   }
 ]

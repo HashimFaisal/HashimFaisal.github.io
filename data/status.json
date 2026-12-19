@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T14:47:25.293872+00:00",
+  "checked_at": "2026-12-19T18:58:42.186448+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -379,10 +379,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/download/v6.2.2/NuvioCodeineXO-v6.2.2.exe",
+        "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/download/v6.2.3/NuvioCodeineXO-v6.2.3.exe",
         "card": "NuvioCodeineXO",
         "label": "تنزيل Windows · EXE",
-        "tag": "v6.2.2",
+        "tag": "v6.2.3",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -1060,7 +1060,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "1.1.7",
+      "version": "1.1.8",
       "manifest_id": "org.stremio.rosettasubs",
       "url": "https://rosettasubs.onrender.com/manifest.json",
       "failure_code": "healthy",
@@ -1697,10 +1697,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/download/v6.2.2/NuvioCodeineXO-v6.2.2.exe",
+      "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/download/v6.2.3/NuvioCodeineXO-v6.2.3.exe",
       "card": "NuvioCodeineXO",
       "label": "تنزيل Windows · EXE",
-      "tag": "v6.2.2",
+      "tag": "v6.2.3",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2077,11 +2077,24 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 1,
+    "by_type": {
+      "version": 1
+    },
+    "events": [
+      {
+        "date": "2026-12-19T18:58:42.187108+00:00",
+        "type": "version",
+        "title": "تحديث إصدار RosettaSubs",
+        "detail": "من 1.1.7 إلى 1.1.8.",
+        "source": "RosettaSubs",
+        "source_url": "https://rosettasubs.onrender.com/manifest.json",
+        "old_version": "1.1.7",
+        "new_version": "1.1.8"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 1,
   "proactive_monitoring": {
     "status": "attention",
     "alert_count": 5,
