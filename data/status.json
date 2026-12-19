@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T08:45:36.601083+00:00",
+  "checked_at": "2026-12-19T14:47:25.293872+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -2077,24 +2077,11 @@
     }
   ],
   "change_summary": {
-    "count": 1,
-    "by_type": {
-      "version": 1
-    },
-    "events": [
-      {
-        "date": "2026-12-19T08:45:36.601926+00:00",
-        "type": "version",
-        "title": "تحديث إصدار RosettaSubs",
-        "detail": "من 1.1.6 إلى 1.1.7.",
-        "source": "RosettaSubs",
-        "source_url": "https://rosettasubs.onrender.com/manifest.json",
-        "old_version": "1.1.6",
-        "new_version": "1.1.7"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 1,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "attention",
     "alert_count": 5,
