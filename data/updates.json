@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.8",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.8",
+      "en": "New Nuvio Arc app release: 1.2.0-arc.8"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.8. اضغط للتفاصيل.",
+      "en": "A new Nuvio Arc release (1.2.0-arc.8) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.8",
+    "publishedAt": "2026-12-20T06:24:35.988638Z",
+    "expiresAt": "2026-12-21T06:24:35.988638Z"
+  },
+  {
     "id": "addon:RosettaSubs:version:1.1.8",
     "type": "addon",
     "title": {
