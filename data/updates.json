@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:StremList:version:2.31.4",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.31.4",
+      "en": "StremList updated to version 2.31.4"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.31.2 إلى 2.31.4.",
+      "en": "Updated from version 2.31.2 to 2.31.4."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-20T16:17:14.882247Z",
+    "expiresAt": "2026-12-21T16:17:14.882247Z"
+  },
+  {
     "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.8",
     "type": "app",
     "title": {
