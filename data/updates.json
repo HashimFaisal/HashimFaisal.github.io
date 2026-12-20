@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.9",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio TV: 1.2.0-beta.9",
+      "en": "New Nuvio TV app release: 1.2.0-beta.9"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio TV برقم 1.2.0-beta.9. اضغط للتفاصيل.",
+      "en": "A new Nuvio TV release (1.2.0-beta.9) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.9",
+    "publishedAt": "2026-12-20T18:26:28.107580Z",
+    "expiresAt": "2026-12-21T18:26:28.107580Z"
+  },
+  {
     "id": "addon:StremList:version:2.31.4",
     "type": "addon",
     "title": {
@@ -43,20 +58,5 @@
     "url": "https://rosettasubs.onrender.com/manifest.json",
     "publishedAt": "2026-12-19T18:58:42.187108Z",
     "expiresAt": "2026-12-20T18:58:42.187108Z"
-  },
-  {
-    "id": "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.3",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق NuvioCodeineXO: v6.2.3",
-      "en": "New NuvioCodeineXO app release: v6.2.3"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من NuvioCodeineXO برقم v6.2.3. اضغط للتفاصيل.",
-      "en": "A new NuvioCodeineXO release (v6.2.3) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/codeineXO/NuvioCodeineXO/releases/tag/v6.2.3",
-    "publishedAt": "2026-12-19T17:39:23.605271Z",
-    "expiresAt": "2026-12-20T17:39:23.605271Z"
   }
 ]
