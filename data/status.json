@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-20T20:13:52.139144+00:00",
+  "checked_at": "2026-12-20T23:41:06.878157+00:00",
   "ok": false,
-  "passed": 90,
+  "passed": 91,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
-    "healthy": 44,
-    "failed": 6
+    "healthy": 45,
+    "failed": 5
   },
   "source_retrieval": {
     "tested": 3,
@@ -689,7 +689,7 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "6 failure(s): categories 3 network, 3 upstream.",
+  "diagnostic_summary": "5 failure(s): categories 3 network, 2 upstream.",
   "failure_categories": [
     "network",
     "upstream"
@@ -753,18 +753,6 @@
       "failure_category": "network",
       "severity": "warning",
       "recommended_action": "Check DNS resolution and network connectivity."
-    },
-    {
-      "name": "TMDB Dice",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 500,
-      "error": "HTTP 500: Internal Server Error",
-      "url": "https://tmdb-dice.stremio.homes/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
     }
   ],
   "checks": [
@@ -1033,7 +1021,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.0.3",
+      "version": "2.0.4",
       "manifest_id": "org.pictorium.3JC6nzYt",
       "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
       "failure_code": "healthy",
@@ -1311,14 +1299,15 @@
     {
       "name": "TMDB Dice",
       "type": "manifest",
-      "ok": false,
-      "http_status": 500,
-      "error": "HTTP 500: Internal Server Error",
+      "ok": true,
+      "http_status": 200,
+      "version": "0.0.3",
+      "manifest_id": "community.tmdbdice",
       "url": "https://tmdb-dice.stremio.homes/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "SubSync",
@@ -2088,27 +2077,38 @@
     }
   ],
   "change_summary": {
-    "count": 1,
+    "count": 2,
     "by_type": {
-      "status": 1
+      "status": 1,
+      "version": 1
     },
     "events": [
       {
-        "date": "2026-12-20T20:13:52.140030+00:00",
+        "date": "2026-12-20T23:41:06.879378+00:00",
+        "type": "version",
+        "title": "تحديث إصدار Pictorium",
+        "detail": "من 2.0.3 إلى 2.0.4.",
+        "source": "Pictorium",
+        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+        "old_version": "2.0.3",
+        "new_version": "2.0.4"
+      },
+      {
+        "date": "2026-12-20T23:41:06.879378+00:00",
         "type": "status",
         "title": "تغيرت حالة TMDB Dice",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "TMDB Dice",
         "source_url": "https://tmdb-dice.stremio.homes/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
+        "old_status": "unavailable",
+        "new_status": "available"
       }
     ]
   },
-  "change_count": 1,
+  "change_count": 2,
   "proactive_monitoring": {
     "status": "attention",
-    "alert_count": 6,
+    "alert_count": 5,
     "alerts": [
       {
         "severity": "medium",
@@ -2144,31 +2144,24 @@
         "resource": "Watch Atlas",
         "message": "<urlopen error [Errno -2] Name or service not known>",
         "recommended_action": "Check DNS resolution and network connectivity."
-      },
-      {
-        "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "TMDB Dice",
-        "message": "HTTP 500: Internal Server Error",
-        "recommended_action": "Retry later and check the upstream service status."
       }
     ],
-    "summary": "6 warning(s) detected; 0 high-priority."
+    "summary": "5 warning(s) detected; 0 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 6,
+      "evaluated_failure_count": 5,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 6,
+    "risk_count": 5,
     "high_risk_count": 5,
-    "medium_risk_count": 1,
+    "medium_risk_count": 0,
     "risks": [
       {
         "resource": "IMDB Catalogs",
@@ -2289,29 +2282,6 @@
         "score_delta": 0,
         "trend": "stable",
         "trend_basis": "Score compared with the immediately previous saved risk forecast."
-      },
-      {
-        "resource": "TMDB Dice",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
       }
     ],
     "trend_summary": {
@@ -2319,12 +2289,14 @@
       "previous_total_score": 375,
       "current_total_score": 375,
       "total_score_delta": 0,
-      "new_count": 1,
+      "new_count": 0,
       "worsening_count": 0,
       "improving_count": 0,
       "stable_count": 5,
       "baseline_count": 0,
-      "resolved_resources": [],
+      "resolved_resources": [
+        "TMDB Dice"
+      ],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."

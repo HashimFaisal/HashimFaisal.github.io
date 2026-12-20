@@ -1,26 +1,5 @@
 [
   {
-    "date": "2026-11-28T21:00:10.269456+00:00",
-    "type": "version",
-    "title": "تحديث إصدار RosettaSubs",
-    "detail": "من 1.0.0 إلى 1.1.4.",
-    "source": "RosettaSubs",
-    "source_url": "https://rosettasubs.onrender.com/manifest.json",
-    "old_version": "1.0.0",
-    "new_version": "1.1.4"
-  },
-  {
-    "date": "2026-11-29T02:00:31.342234+00:00",
-    "type": "release",
-    "channel": "beta",
-    "title": "صدور تحديث Nuvio: 1.1.0-beta.4",
-    "detail": "الإصدار السابق كان 1.1.0-beta.3.",
-    "source": "Nuvio App",
-    "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.4",
-    "old_version": "1.1.0-beta.3",
-    "new_version": "1.1.0-beta.4"
-  },
-  {
     "date": "2026-11-29T18:46:30.021207+00:00",
     "type": "version",
     "title": "تحديث إصدار Pictorium",
@@ -981,5 +960,25 @@
     "source_url": "https://tmdb-dice.stremio.homes/manifest.json",
     "old_status": "available",
     "new_status": "unavailable"
+  },
+  {
+    "date": "2026-12-20T23:41:06.879378+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Pictorium",
+    "detail": "من 2.0.3 إلى 2.0.4.",
+    "source": "Pictorium",
+    "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "old_version": "2.0.3",
+    "new_version": "2.0.4"
+  },
+  {
+    "date": "2026-12-20T23:41:06.879378+00:00",
+    "type": "status",
+    "title": "تغيرت حالة TMDB Dice",
+    "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
+    "source": "TMDB Dice",
+    "source_url": "https://tmdb-dice.stremio.homes/manifest.json",
+    "old_status": "unavailable",
+    "new_status": "available"
   }
 ]
