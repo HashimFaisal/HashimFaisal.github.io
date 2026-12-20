@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:TMDB Dice:status:available-to-unavailable:2026-12-20T20:13:52.140030+00:00",
+    "type": "addon",
+    "title": {
+      "ar": "تعطل المصدر: TMDB Dice",
+      "en": "Source is unavailable: TMDB Dice"
+    },
+    "description": {
+      "ar": "فشل فحص TMDB Dice بعد أن كان متاحاً.",
+      "en": "TMDB Dice failed its health check after being available."
+    },
+    "url": "https://tmdb-dice.stremio.homes/manifest.json",
+    "publishedAt": "2026-12-20T20:13:52.140030Z",
+    "expiresAt": "2026-12-21T20:13:52.140030Z"
+  },
+  {
     "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.9",
     "type": "app",
     "title": {
@@ -43,20 +58,5 @@
     "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.8",
     "publishedAt": "2026-12-20T06:24:35.988638Z",
     "expiresAt": "2026-12-21T06:24:35.988638Z"
-  },
-  {
-    "id": "addon:RosettaSubs:version:1.1.8",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث RosettaSubs إلى الإصدار 1.1.8",
-      "en": "RosettaSubs updated to version 1.1.8"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.1.7 إلى 1.1.8.",
-      "en": "Updated from version 1.1.7 to 1.1.8."
-    },
-    "url": "https://rosettasubs.onrender.com/manifest.json",
-    "publishedAt": "2026-12-19T18:58:42.187108Z",
-    "expiresAt": "2026-12-20T18:58:42.187108Z"
   }
 ]
