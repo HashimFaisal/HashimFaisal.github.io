@@ -1,5 +1,50 @@
 [
   {
+    "id": "app:download-release:nuvio-native-legacy-android:iqui27/nuvio-native-legacy:v2.1.0",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Native Legacy · Android: v2.1.0",
+      "en": "New Nuvio Native Legacy · Android app release: v2.1.0"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Native Legacy · Android برقم v2.1.0. اضغط للتفاصيل.",
+      "en": "A new Nuvio Native Legacy · Android release (v2.1.0) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/iqui27/nuvio-native-legacy/releases/tag/v2.1.0",
+    "publishedAt": "2026-12-21T08:58:38.563890Z",
+    "expiresAt": "2026-12-22T08:58:38.563890Z"
+  },
+  {
+    "id": "app:download-release:nuvio-native-legacy-tizen:iqui27/nuvio-native-legacy:v2.1.0",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Native Legacy · Tizen: v2.1.0",
+      "en": "New Nuvio Native Legacy · Tizen app release: v2.1.0"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Native Legacy · Tizen برقم v2.1.0. اضغط للتفاصيل.",
+      "en": "A new Nuvio Native Legacy · Tizen release (v2.1.0) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/iqui27/nuvio-native-legacy/releases/tag/v2.1.0",
+    "publishedAt": "2026-12-21T08:58:38.563890Z",
+    "expiresAt": "2026-12-22T08:58:38.563890Z"
+  },
+  {
+    "id": "app:download-release:nuvio-native-legacy-webos:iqui27/nuvio-native-legacy:v2.1.0",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Native Legacy · webOS: v2.1.0",
+      "en": "New Nuvio Native Legacy · webOS app release: v2.1.0"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Native Legacy · webOS برقم v2.1.0. اضغط للتفاصيل.",
+      "en": "A new Nuvio Native Legacy · webOS release (v2.1.0) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/iqui27/nuvio-native-legacy/releases/tag/v2.1.0",
+    "publishedAt": "2026-12-21T08:58:38.563890Z",
+    "expiresAt": "2026-12-22T08:58:38.563890Z"
+  },
+  {
     "id": "addon:Pictorium:version:2.0.4",
     "type": "addon",
     "title": {
@@ -73,20 +118,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-20T16:17:14.882247Z",
     "expiresAt": "2026-12-21T16:17:14.882247Z"
-  },
-  {
-    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.8",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.8",
-      "en": "New Nuvio Arc app release: 1.2.0-arc.8"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.8. اضغط للتفاصيل.",
-      "en": "A new Nuvio Arc release (1.2.0-arc.8) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.8",
-    "publishedAt": "2026-12-20T06:24:35.988638Z",
-    "expiresAt": "2026-12-21T06:24:35.988638Z"
   }
 ]
