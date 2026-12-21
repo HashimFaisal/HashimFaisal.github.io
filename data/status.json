@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-21T02:49:23.334220+00:00",
+  "checked_at": "2026-12-21T09:50:17.964448+00:00",
   "ok": false,
-  "passed": 82,
+  "passed": 91,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
@@ -11,8 +11,8 @@
   "source_retrieval": {
     "tested": 3,
     "streams_found": 1,
-    "inconclusive": 1,
-    "failed": 1,
+    "inconclusive": 2,
+    "failed": 0,
     "stream_checks": [
       {
         "name": "Torrentio",
@@ -47,14 +47,16 @@
       {
         "name": "Cinemana",
         "type": "stream",
-        "ok": false,
+        "ok": true,
         "test_title": "The Matrix",
-        "probe_status": "network_unclear",
-        "error": "Cinemana and the independent control endpoint both failed: <urlopen error timed out>; <urlopen error timed out>",
-        "failure_code": "network_connectivity_unclear",
-        "failure_category": "network",
-        "severity": "warning",
-        "recommended_action": "Both the provider and independent control endpoint failed from the monitoring runner; retry before attributing the issue to the provider."
+        "probe_status": "inconclusive",
+        "reason_code": "network_specific_provider",
+        "verification_scope": "Earthlink user network",
+        "error": "Cinemana could not be verified from the GitHub monitoring region. The user reports that Cinemana is tied to Earthlink; verify it from that network before assigning a health status. Runner error: <urlopen error timed out>",
+        "failure_code": "test_title_not_indexed",
+        "failure_category": "content_coverage",
+        "severity": "info",
+        "recommended_action": "The provider endpoint responded, but the test title was not indexed; this result is inconclusive about other titles."
       }
     ],
     "provider_bundle": {
@@ -158,128 +160,128 @@
   },
   "version_downloads": {
     "checked": 34,
-    "healthy": 26,
-    "failed": 8,
+    "healthy": 34,
+    "failed": 0,
     "items": [
       {
         "name": "Nuvio Mobile · تنزيل APK · ARM64",
         "type": "version_download",
-        "ok": false,
+        "ok": true,
+        "http_status": 200,
         "size_bytes": null,
-        "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
         "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-arm64-v8a-release.apk",
         "card": "Nuvio Mobile",
         "label": "تنزيل APK · ARM64",
         "tag": "1.1.0-beta.9",
-        "failure_code": "timeout",
-        "failure_category": "network",
-        "severity": "warning",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
+        "failure_code": "healthy",
+        "failure_category": "healthy",
+        "severity": "info",
+        "recommended_action": "No action required."
       },
       {
         "name": "Nuvio Mobile · تنزيل APK · ARMv7",
         "type": "version_download",
-        "ok": false,
+        "ok": true,
+        "http_status": 200,
         "size_bytes": null,
-        "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
         "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-armeabi-v7a-release.apk",
         "card": "Nuvio Mobile",
         "label": "تنزيل APK · ARMv7",
         "tag": "1.1.0-beta.9",
-        "failure_code": "timeout",
-        "failure_category": "network",
-        "severity": "warning",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
+        "failure_code": "healthy",
+        "failure_category": "healthy",
+        "severity": "info",
+        "recommended_action": "No action required."
       },
       {
         "name": "Nuvio Mobile · تنزيل APK · x86",
         "type": "version_download",
-        "ok": false,
+        "ok": true,
+        "http_status": 200,
         "size_bytes": null,
-        "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
         "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86-release.apk",
         "card": "Nuvio Mobile",
         "label": "تنزيل APK · x86",
         "tag": "1.1.0-beta.9",
-        "failure_code": "timeout",
-        "failure_category": "network",
-        "severity": "warning",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
+        "failure_code": "healthy",
+        "failure_category": "healthy",
+        "severity": "info",
+        "recommended_action": "No action required."
       },
       {
         "name": "Nuvio Mobile · تنزيل APK · x86_64",
         "type": "version_download",
-        "ok": false,
+        "ok": true,
+        "http_status": 200,
         "size_bytes": null,
-        "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
         "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86_64-release.apk",
         "card": "Nuvio Mobile",
         "label": "تنزيل APK · x86_64",
         "tag": "1.1.0-beta.9",
-        "failure_code": "timeout",
-        "failure_category": "network",
-        "severity": "warning",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
+        "failure_code": "healthy",
+        "failure_category": "healthy",
+        "severity": "info",
+        "recommended_action": "No action required."
       },
       {
         "name": "Nuvio Mobile for iOS · تنزيل ملف IPA",
         "type": "version_download",
-        "ok": false,
+        "ok": true,
+        "http_status": 200,
         "size_bytes": null,
-        "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
         "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
         "card": "Nuvio Mobile for iOS",
         "label": "تنزيل ملف IPA",
         "tag": "1.1.0-beta.9",
-        "failure_code": "timeout",
-        "failure_category": "network",
-        "severity": "warning",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
+        "failure_code": "healthy",
+        "failure_category": "healthy",
+        "severity": "info",
+        "recommended_action": "No action required."
       },
       {
         "name": "Nuvio Reshaped Mobile · تنزيل APK · ARM64",
         "type": "version_download",
-        "ok": false,
+        "ok": true,
+        "http_status": 200,
         "size_bytes": null,
-        "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
         "url": "https://github.com/DavidVamaiotu/NuvioMobile-Reshaped/releases/download/1.1.0-beta.3-autosync.2/NuvioRS-1.1.0-beta.3-autosync.2-arm64.apk",
         "card": "Nuvio Reshaped Mobile",
         "label": "تنزيل APK · ARM64",
         "tag": "1.1.0-beta.3-autosync.2",
-        "failure_code": "timeout",
-        "failure_category": "network",
-        "severity": "warning",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
+        "failure_code": "healthy",
+        "failure_category": "healthy",
+        "severity": "info",
+        "recommended_action": "No action required."
       },
       {
         "name": "Nuvio Reshaped Mobile · تنزيل APK · ARM32",
         "type": "version_download",
-        "ok": false,
+        "ok": true,
+        "http_status": 200,
         "size_bytes": null,
-        "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
         "url": "https://github.com/DavidVamaiotu/NuvioMobile-Reshaped/releases/download/1.1.0-beta.3-autosync.2/NuvioRS-1.1.0-beta.3-autosync.2-arm32.apk",
         "card": "Nuvio Reshaped Mobile",
         "label": "تنزيل APK · ARM32",
         "tag": "1.1.0-beta.3-autosync.2",
-        "failure_code": "timeout",
-        "failure_category": "network",
-        "severity": "warning",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
+        "failure_code": "healthy",
+        "failure_category": "healthy",
+        "severity": "info",
+        "recommended_action": "No action required."
       },
       {
         "name": "Nuvio Reshaped Mobile · تنزيل APK · x64",
         "type": "version_download",
-        "ok": false,
+        "ok": true,
+        "http_status": 200,
         "size_bytes": null,
-        "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
         "url": "https://github.com/DavidVamaiotu/NuvioMobile-Reshaped/releases/download/1.1.0-beta.3-autosync.2/NuvioRS-1.1.0-beta.3-autosync.2-x64.apk",
         "card": "Nuvio Reshaped Mobile",
         "label": "تنزيل APK · x64",
         "tag": "1.1.0-beta.3-autosync.2",
-        "failure_code": "timeout",
-        "failure_category": "network",
-        "severity": "warning",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
+        "failure_code": "healthy",
+        "failure_category": "healthy",
+        "severity": "info",
+        "recommended_action": "No action required."
       },
       {
         "name": "Nuvio Reshaped Mobile · تنزيل APK · x86",
@@ -587,10 +589,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.8/Nuvio-2.0.8-NuvioTpk.tpk",
+        "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.1.0/Nuvio-2.1.0-NuvioTpk.tpk",
         "card": "Nuvio Native Legacy · Tizen",
         "label": "تنزيل TPK",
-        "tag": "v2.0.8",
+        "tag": "v2.1.0",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -602,10 +604,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.8/Nuvio-2.0.8-NuvioTpk40.tpk",
+        "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.1.0/Nuvio-2.1.0-NuvioTpk40.tpk",
         "card": "Nuvio Native Legacy · Tizen",
         "label": "Tizen 4.0",
-        "tag": "v2.0.8",
+        "tag": "v2.1.0",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -617,10 +619,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.8/Nuvio-2.0.8-NuvioTpk60.tpk",
+        "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.1.0/Nuvio-2.1.0-NuvioTpk60.tpk",
         "card": "Nuvio Native Legacy · Tizen",
         "label": "Tizen 6.0",
-        "tag": "v2.0.8",
+        "tag": "v2.1.0",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -632,10 +634,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.8/Nuvio-2.0.8-NuvioTpk65.tpk",
+        "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.1.0/Nuvio-2.1.0-NuvioTpk65.tpk",
         "card": "Nuvio Native Legacy · Tizen",
         "label": "Tizen 6.5",
-        "tag": "v2.0.8",
+        "tag": "v2.1.0",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -687,7 +689,7 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "14 failure(s): categories 12 network, 2 upstream.",
+  "diagnostic_summary": "5 failure(s): categories 3 network, 2 upstream.",
   "failure_categories": [
     "network",
     "upstream"
@@ -751,138 +753,6 @@
       "failure_category": "network",
       "severity": "warning",
       "recommended_action": "Check DNS resolution and network connectivity."
-    },
-    {
-      "name": "Cinemana",
-      "type": "stream",
-      "ok": false,
-      "test_title": "The Matrix",
-      "probe_status": "network_unclear",
-      "error": "Cinemana and the independent control endpoint both failed: <urlopen error timed out>; <urlopen error timed out>",
-      "failure_code": "network_connectivity_unclear",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Both the provider and independent control endpoint failed from the monitoring runner; retry before attributing the issue to the provider."
-    },
-    {
-      "name": "Nuvio Mobile · تنزيل APK · ARM64",
-      "type": "version_download",
-      "ok": false,
-      "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-arm64-v8a-release.apk",
-      "card": "Nuvio Mobile",
-      "label": "تنزيل APK · ARM64",
-      "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
-    },
-    {
-      "name": "Nuvio Mobile · تنزيل APK · ARMv7",
-      "type": "version_download",
-      "ok": false,
-      "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-armeabi-v7a-release.apk",
-      "card": "Nuvio Mobile",
-      "label": "تنزيل APK · ARMv7",
-      "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
-    },
-    {
-      "name": "Nuvio Mobile · تنزيل APK · x86",
-      "type": "version_download",
-      "ok": false,
-      "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86-release.apk",
-      "card": "Nuvio Mobile",
-      "label": "تنزيل APK · x86",
-      "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
-    },
-    {
-      "name": "Nuvio Mobile · تنزيل APK · x86_64",
-      "type": "version_download",
-      "ok": false,
-      "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86_64-release.apk",
-      "card": "Nuvio Mobile",
-      "label": "تنزيل APK · x86_64",
-      "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
-    },
-    {
-      "name": "Nuvio Mobile for iOS · تنزيل ملف IPA",
-      "type": "version_download",
-      "ok": false,
-      "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
-      "card": "Nuvio Mobile for iOS",
-      "label": "تنزيل ملف IPA",
-      "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
-    },
-    {
-      "name": "Nuvio Reshaped Mobile · تنزيل APK · ARM64",
-      "type": "version_download",
-      "ok": false,
-      "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-      "url": "https://github.com/DavidVamaiotu/NuvioMobile-Reshaped/releases/download/1.1.0-beta.3-autosync.2/NuvioRS-1.1.0-beta.3-autosync.2-arm64.apk",
-      "card": "Nuvio Reshaped Mobile",
-      "label": "تنزيل APK · ARM64",
-      "tag": "1.1.0-beta.3-autosync.2",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
-    },
-    {
-      "name": "Nuvio Reshaped Mobile · تنزيل APK · ARM32",
-      "type": "version_download",
-      "ok": false,
-      "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-      "url": "https://github.com/DavidVamaiotu/NuvioMobile-Reshaped/releases/download/1.1.0-beta.3-autosync.2/NuvioRS-1.1.0-beta.3-autosync.2-arm32.apk",
-      "card": "Nuvio Reshaped Mobile",
-      "label": "تنزيل APK · ARM32",
-      "tag": "1.1.0-beta.3-autosync.2",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
-    },
-    {
-      "name": "Nuvio Reshaped Mobile · تنزيل APK · x64",
-      "type": "version_download",
-      "ok": false,
-      "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-      "url": "https://github.com/DavidVamaiotu/NuvioMobile-Reshaped/releases/download/1.1.0-beta.3-autosync.2/NuvioRS-1.1.0-beta.3-autosync.2-x64.apk",
-      "card": "Nuvio Reshaped Mobile",
-      "label": "تنزيل APK · x64",
-      "tag": "1.1.0-beta.3-autosync.2",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
     }
   ],
   "checks": [
@@ -982,7 +852,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "1.20261214.0901",
+      "version": "1.20261221.0901",
       "manifest_id": "com.digok.nuvio.catalog",
       "url": "https://digok.github.io/nuvio-catalog/manifest.json",
       "failure_code": "healthy",
@@ -1575,14 +1445,16 @@
     {
       "name": "Cinemana",
       "type": "stream",
-      "ok": false,
+      "ok": true,
       "test_title": "The Matrix",
-      "probe_status": "network_unclear",
-      "error": "Cinemana and the independent control endpoint both failed: <urlopen error timed out>; <urlopen error timed out>",
-      "failure_code": "network_connectivity_unclear",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Both the provider and independent control endpoint failed from the monitoring runner; retry before attributing the issue to the provider."
+      "probe_status": "inconclusive",
+      "reason_code": "network_specific_provider",
+      "verification_scope": "Earthlink user network",
+      "error": "Cinemana could not be verified from the GitHub monitoring region. The user reports that Cinemana is tied to Earthlink; verify it from that network before assigning a health status. Runner error: <urlopen error timed out>",
+      "failure_code": "test_title_not_indexed",
+      "failure_category": "content_coverage",
+      "severity": "info",
+      "recommended_action": "The provider endpoint responded, but the test title was not indexed; this result is inconclusive about other titles."
     },
     {
       "name": "ALL-IN-ONE provider bundle",
@@ -1612,122 +1484,122 @@
     {
       "name": "Nuvio Mobile · تنزيل APK · ARM64",
       "type": "version_download",
-      "ok": false,
+      "ok": true,
+      "http_status": 200,
       "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
       "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-arm64-v8a-release.apk",
       "card": "Nuvio Mobile",
       "label": "تنزيل APK · ARM64",
       "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Nuvio Mobile · تنزيل APK · ARMv7",
       "type": "version_download",
-      "ok": false,
+      "ok": true,
+      "http_status": 200,
       "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
       "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-armeabi-v7a-release.apk",
       "card": "Nuvio Mobile",
       "label": "تنزيل APK · ARMv7",
       "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Nuvio Mobile · تنزيل APK · x86",
       "type": "version_download",
-      "ok": false,
+      "ok": true,
+      "http_status": 200,
       "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
       "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86-release.apk",
       "card": "Nuvio Mobile",
       "label": "تنزيل APK · x86",
       "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Nuvio Mobile · تنزيل APK · x86_64",
       "type": "version_download",
-      "ok": false,
+      "ok": true,
+      "http_status": 200,
       "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
       "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86_64-release.apk",
       "card": "Nuvio Mobile",
       "label": "تنزيل APK · x86_64",
       "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Nuvio Mobile for iOS · تنزيل ملف IPA",
       "type": "version_download",
-      "ok": false,
+      "ok": true,
+      "http_status": 200,
       "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
       "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
       "card": "Nuvio Mobile for iOS",
       "label": "تنزيل ملف IPA",
       "tag": "1.1.0-beta.9",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Nuvio Reshaped Mobile · تنزيل APK · ARM64",
       "type": "version_download",
-      "ok": false,
+      "ok": true,
+      "http_status": 200,
       "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
       "url": "https://github.com/DavidVamaiotu/NuvioMobile-Reshaped/releases/download/1.1.0-beta.3-autosync.2/NuvioRS-1.1.0-beta.3-autosync.2-arm64.apk",
       "card": "Nuvio Reshaped Mobile",
       "label": "تنزيل APK · ARM64",
       "tag": "1.1.0-beta.3-autosync.2",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Nuvio Reshaped Mobile · تنزيل APK · ARM32",
       "type": "version_download",
-      "ok": false,
+      "ok": true,
+      "http_status": 200,
       "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
       "url": "https://github.com/DavidVamaiotu/NuvioMobile-Reshaped/releases/download/1.1.0-beta.3-autosync.2/NuvioRS-1.1.0-beta.3-autosync.2-arm32.apk",
       "card": "Nuvio Reshaped Mobile",
       "label": "تنزيل APK · ARM32",
       "tag": "1.1.0-beta.3-autosync.2",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Nuvio Reshaped Mobile · تنزيل APK · x64",
       "type": "version_download",
-      "ok": false,
+      "ok": true,
+      "http_status": 200,
       "size_bytes": null,
-      "error": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
       "url": "https://github.com/DavidVamaiotu/NuvioMobile-Reshaped/releases/download/1.1.0-beta.3-autosync.2/NuvioRS-1.1.0-beta.3-autosync.2-x64.apk",
       "card": "Nuvio Reshaped Mobile",
       "label": "تنزيل APK · x64",
       "tag": "1.1.0-beta.3-autosync.2",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Nuvio Reshaped Mobile · تنزيل APK · x86",
@@ -2035,10 +1907,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.8/Nuvio-2.0.8-NuvioTpk.tpk",
+      "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.1.0/Nuvio-2.1.0-NuvioTpk.tpk",
       "card": "Nuvio Native Legacy · Tizen",
       "label": "تنزيل TPK",
-      "tag": "v2.0.8",
+      "tag": "v2.1.0",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2050,10 +1922,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.8/Nuvio-2.0.8-NuvioTpk40.tpk",
+      "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.1.0/Nuvio-2.1.0-NuvioTpk40.tpk",
       "card": "Nuvio Native Legacy · Tizen",
       "label": "Tizen 4.0",
-      "tag": "v2.0.8",
+      "tag": "v2.1.0",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2065,10 +1937,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.8/Nuvio-2.0.8-NuvioTpk60.tpk",
+      "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.1.0/Nuvio-2.1.0-NuvioTpk60.tpk",
       "card": "Nuvio Native Legacy · Tizen",
       "label": "Tizen 6.0",
-      "tag": "v2.0.8",
+      "tag": "v2.1.0",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2080,10 +1952,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.0.8/Nuvio-2.0.8-NuvioTpk65.tpk",
+      "url": "https://github.com/iqui27/nuvio-native-legacy/releases/download/v2.1.0/Nuvio-2.1.0-NuvioTpk65.tpk",
       "card": "Nuvio Native Legacy · Tizen",
       "label": "Tizen 6.5",
-      "tag": "v2.0.8",
+      "tag": "v2.1.0",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2205,14 +2077,27 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 1,
+    "by_type": {
+      "version": 1
+    },
+    "events": [
+      {
+        "date": "2026-12-21T09:50:17.965650+00:00",
+        "type": "version",
+        "title": "تحديث إصدار Rodrigo's Catalog",
+        "detail": "من 1.20261214.0901 إلى 1.20261221.0901.",
+        "source": "Rodrigo's Catalog",
+        "source_url": "https://digok.github.io/nuvio-catalog/manifest.json",
+        "old_version": "1.20261214.0901",
+        "new_version": "1.20261221.0901"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 1,
   "proactive_monitoring": {
     "status": "attention",
-    "alert_count": 14,
+    "alert_count": 5,
     "alerts": [
       {
         "severity": "medium",
@@ -2248,87 +2133,24 @@
         "resource": "Watch Atlas",
         "message": "<urlopen error [Errno -2] Name or service not known>",
         "recommended_action": "Check DNS resolution and network connectivity."
-      },
-      {
-        "severity": "medium",
-        "code": "network_connectivity_unclear",
-        "resource": "Cinemana",
-        "message": "Cinemana and the independent control endpoint both failed: <urlopen error timed out>; <urlopen error timed out>",
-        "recommended_action": "Both the provider and independent control endpoint failed from the monitoring runner; retry before attributing the issue to the provider."
-      },
-      {
-        "severity": "medium",
-        "code": "timeout",
-        "resource": "Nuvio Mobile · تنزيل APK · ARM64",
-        "message": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
-      {
-        "severity": "medium",
-        "code": "timeout",
-        "resource": "Nuvio Mobile · تنزيل APK · ARMv7",
-        "message": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
-      {
-        "severity": "medium",
-        "code": "timeout",
-        "resource": "Nuvio Mobile · تنزيل APK · x86",
-        "message": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
-      {
-        "severity": "medium",
-        "code": "timeout",
-        "resource": "Nuvio Mobile · تنزيل APK · x86_64",
-        "message": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
-      {
-        "severity": "medium",
-        "code": "timeout",
-        "resource": "Nuvio Mobile for iOS · تنزيل ملف IPA",
-        "message": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
-      {
-        "severity": "medium",
-        "code": "timeout",
-        "resource": "Nuvio Reshaped Mobile · تنزيل APK · ARM64",
-        "message": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
-      {
-        "severity": "medium",
-        "code": "timeout",
-        "resource": "Nuvio Reshaped Mobile · تنزيل APK · ARM32",
-        "message": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
-      {
-        "severity": "medium",
-        "code": "timeout",
-        "resource": "Nuvio Reshaped Mobile · تنزيل APK · x64",
-        "message": "HEAD: <urlopen error timed out>; GET: <urlopen error timed out>",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
       }
     ],
-    "summary": "14 warning(s) detected; 0 high-priority."
+    "summary": "5 warning(s) detected; 0 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 14,
+      "evaluated_failure_count": 5,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 14,
+    "risk_count": 5,
     "high_risk_count": 5,
-    "medium_risk_count": 9,
+    "medium_risk_count": 0,
     "risks": [
       {
         "resource": "IMDB Catalogs",
@@ -2449,204 +2271,6 @@
         "score_delta": 0,
         "trend": "stable",
         "trend_basis": "Score compared with the immediately previous saved risk forecast."
-      },
-      {
-        "resource": "Cinemana",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Both the provider and independent control endpoint failed from the monitoring runner; retry before attributing the issue to the provider.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Nuvio Mobile · تنزيل APK · ARM64",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Nuvio Mobile · تنزيل APK · ARMv7",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Nuvio Mobile · تنزيل APK · x86",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Nuvio Mobile · تنزيل APK · x86_64",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Nuvio Mobile for iOS · تنزيل ملف IPA",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Nuvio Reshaped Mobile · تنزيل APK · ARM64",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Nuvio Reshaped Mobile · تنزيل APK · ARM32",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
-      {
-        "resource": "Nuvio Reshaped Mobile · تنزيل APK · x64",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
       }
     ],
     "trend_summary": {
@@ -2654,12 +2278,22 @@
       "previous_total_score": 375,
       "current_total_score": 375,
       "total_score_delta": 0,
-      "new_count": 9,
+      "new_count": 0,
       "worsening_count": 0,
       "improving_count": 0,
       "stable_count": 5,
       "baseline_count": 0,
-      "resolved_resources": [],
+      "resolved_resources": [
+        "Cinemana",
+        "Nuvio Mobile for iOS · تنزيل ملف IPA",
+        "Nuvio Mobile · تنزيل APK · ARM64",
+        "Nuvio Mobile · تنزيل APK · ARMv7",
+        "Nuvio Mobile · تنزيل APK · x86",
+        "Nuvio Mobile · تنزيل APK · x86_64",
+        "Nuvio Reshaped Mobile · تنزيل APK · ARM32",
+        "Nuvio Reshaped Mobile · تنزيل APK · ARM64",
+        "Nuvio Reshaped Mobile · تنزيل APK · x64"
+      ],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
