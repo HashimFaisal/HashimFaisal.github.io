@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T09:50:17.964448+00:00",
+  "checked_at": "2026-12-21T19:47:27.025912+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -108,52 +108,52 @@
     ]
   },
   "release": {
-    "tag": "1.1.0-beta.9",
-    "app_version": "1.1.0-beta.9",
+    "tag": "1.1.0-beta.10",
+    "app_version": "1.1.0-beta.10",
     "channel": "beta",
     "repository": "NuvioMedia/NuvioMobile",
-    "name": "Beta 1.1.0 (9)",
-    "published_at": "2026-12-16T04:45:04Z",
-    "html_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.9",
+    "name": "Beta 1.1.0 (10)",
+    "published_at": "2026-12-21T13:17:56Z",
+    "html_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.10",
     "assets": [
       {
         "label": "ARM64",
         "name": "androidApp-full-arm64-v8a-release.apk",
-        "size_bytes": 69702857,
-        "uploaded_at": "2026-12-16T02:46:28Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-arm64-v8a-release.apk",
+        "size_bytes": 69763037,
+        "uploaded_at": "2026-12-21T08:30:53Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/androidApp-full-arm64-v8a-release.apk",
         "ok": true
       },
       {
         "label": "ARMv7",
         "name": "androidApp-full-armeabi-v7a-release.apk",
-        "size_bytes": 66824735,
-        "uploaded_at": "2026-12-16T02:46:28Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-armeabi-v7a-release.apk",
+        "size_bytes": 66884915,
+        "uploaded_at": "2026-12-21T08:30:53Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/androidApp-full-armeabi-v7a-release.apk",
         "ok": true
       },
       {
         "label": "x86",
         "name": "androidApp-full-x86-release.apk",
-        "size_bytes": 72780459,
-        "uploaded_at": "2026-12-16T02:46:28Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86-release.apk",
+        "size_bytes": 72840639,
+        "uploaded_at": "2026-12-21T08:30:53Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/androidApp-full-x86-release.apk",
         "ok": true
       },
       {
         "label": "x86_64",
         "name": "androidApp-full-x86_64-release.apk",
-        "size_bytes": 72803460,
-        "uploaded_at": "2026-12-16T02:46:28Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86_64-release.apk",
+        "size_bytes": 72863636,
+        "uploaded_at": "2026-12-21T08:30:53Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/androidApp-full-x86_64-release.apk",
         "ok": true
       },
       {
         "label": "iOS IPA",
-        "name": "nuvio-1.1.0-beta.9-full-release.ipa",
-        "size_bytes": 92996675,
-        "uploaded_at": "2026-12-16T02:46:28Z",
-        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
+        "name": "nuvio-1.1.0-beta.10-full-release.ipa",
+        "size_bytes": 93103064,
+        "uploaded_at": "2026-12-21T08:30:53Z",
+        "download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
         "ok": true
       }
     ]
@@ -1021,7 +1021,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.0.4",
+      "version": "2.0.5",
       "manifest_id": "org.pictorium.3JC6nzYt",
       "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
       "failure_code": "healthy",
@@ -2008,7 +2008,7 @@
       "type": "release",
       "channel": "beta",
       "ok": true,
-      "tag": "1.1.0-beta.9",
+      "tag": "1.1.0-beta.10",
       "error": null,
       "failure_code": "healthy",
       "failure_category": "healthy",
@@ -2020,8 +2020,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 69702857,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-arm64-v8a-release.apk",
+      "size_bytes": 69763037,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/androidApp-full-arm64-v8a-release.apk",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2032,8 +2032,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 66824735,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-armeabi-v7a-release.apk",
+      "size_bytes": 66884915,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/androidApp-full-armeabi-v7a-release.apk",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2044,8 +2044,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 72780459,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86-release.apk",
+      "size_bytes": 72840639,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/androidApp-full-x86-release.apk",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2056,8 +2056,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 72803460,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/androidApp-full-x86_64-release.apk",
+      "size_bytes": 72863636,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/androidApp-full-x86_64-release.apk",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2068,8 +2068,8 @@
       "type": "download",
       "ok": true,
       "http_status": 200,
-      "size_bytes": 92996675,
-      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-full-release.ipa",
+      "size_bytes": 93103064,
+      "url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-full-release.ipa",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2077,24 +2077,36 @@
     }
   ],
   "change_summary": {
-    "count": 1,
+    "count": 2,
     "by_type": {
+      "release": 1,
       "version": 1
     },
     "events": [
       {
-        "date": "2026-12-21T09:50:17.965650+00:00",
+        "date": "2026-12-21T19:47:27.026792+00:00",
         "type": "version",
-        "title": "تحديث إصدار Rodrigo's Catalog",
-        "detail": "من 1.20261214.0901 إلى 1.20261221.0901.",
-        "source": "Rodrigo's Catalog",
-        "source_url": "https://digok.github.io/nuvio-catalog/manifest.json",
-        "old_version": "1.20261214.0901",
-        "new_version": "1.20261221.0901"
+        "title": "تحديث إصدار Pictorium",
+        "detail": "من 2.0.4 إلى 2.0.5.",
+        "source": "Pictorium",
+        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+        "old_version": "2.0.4",
+        "new_version": "2.0.5"
+      },
+      {
+        "date": "2026-12-21T19:47:27.026792+00:00",
+        "type": "release",
+        "channel": "beta",
+        "title": "صدور تحديث Nuvio: 1.1.0-beta.10",
+        "detail": "الإصدار السابق كان 1.1.0-beta.9.",
+        "source": "Nuvio App",
+        "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.10",
+        "old_version": "1.1.0-beta.9",
+        "new_version": "1.1.0-beta.10"
       }
     ]
   },
-  "change_count": 1,
+  "change_count": 2,
   "proactive_monitoring": {
     "status": "attention",
     "alert_count": 5,
@@ -2283,17 +2295,7 @@
       "improving_count": 0,
       "stable_count": 5,
       "baseline_count": 0,
-      "resolved_resources": [
-        "Cinemana",
-        "Nuvio Mobile for iOS · تنزيل ملف IPA",
-        "Nuvio Mobile · تنزيل APK · ARM64",
-        "Nuvio Mobile · تنزيل APK · ARMv7",
-        "Nuvio Mobile · تنزيل APK · x86",
-        "Nuvio Mobile · تنزيل APK · x86_64",
-        "Nuvio Reshaped Mobile · تنزيل APK · ARM32",
-        "Nuvio Reshaped Mobile · تنزيل APK · ARM64",
-        "Nuvio Reshaped Mobile · تنزيل APK · x64"
-      ],
+      "resolved_resources": [],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
