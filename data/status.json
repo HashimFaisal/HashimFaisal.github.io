@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T01:58:14.303416+00:00",
+  "checked_at": "2026-12-22T08:43:02.320911+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -2077,24 +2077,11 @@
     }
   ],
   "change_summary": {
-    "count": 1,
-    "by_type": {
-      "version": 1
-    },
-    "events": [
-      {
-        "date": "2026-12-22T01:58:14.304444+00:00",
-        "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.31.4 إلى 2.31.5.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.31.4",
-        "new_version": "2.31.5"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 1,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "attention",
     "alert_count": 5,
