@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-11-30T09:41:57.554531+00:00",
-    "type": "version",
-    "title": "تحديث إصدار Rodrigo's Catalog",
-    "detail": "من 1.20261123.0901 إلى 1.20261130.0901.",
-    "source": "Rodrigo's Catalog",
-    "source_url": "https://digok.github.io/nuvio-catalog/manifest.json",
-    "old_version": "1.20261123.0901",
-    "new_version": "1.20261130.0901"
-  },
-  {
     "date": "2026-11-30T22:58:45.384757+00:00",
     "type": "version",
     "title": "تحديث إصدار Pictorium",
@@ -981,5 +971,15 @@
     "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.10",
     "old_version": "1.1.0-beta.9",
     "new_version": "1.1.0-beta.10"
+  },
+  {
+    "date": "2026-12-22T01:58:14.304444+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.31.4 إلى 2.31.5.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.31.4",
+    "new_version": "2.31.5"
   }
 ]
