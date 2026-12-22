@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T08:43:02.320911+00:00",
+  "checked_at": "2026-12-22T16:17:09.519454+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -439,10 +439,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.8/app-full-arm64-v8a-release.apk",
+        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.1/app-full-arm64-v8a-release.apk",
         "card": "Nuvio Arc",
         "label": "تنزيل APK · ARM64",
-        "tag": "1.2.0-arc.8",
+        "tag": "1.2.0-arc.9.1",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -454,10 +454,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.8/app-full-armeabi-v7a-release.apk",
+        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.1/app-full-armeabi-v7a-release.apk",
         "card": "Nuvio Arc",
         "label": "تنزيل APK · ARMv7",
-        "tag": "1.2.0-arc.8",
+        "tag": "1.2.0-arc.9.1",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -1021,7 +1021,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.0.5",
+      "version": "2.0.6",
       "manifest_id": "org.pictorium.3JC6nzYt",
       "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
       "failure_code": "healthy",
@@ -1757,10 +1757,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.8/app-full-arm64-v8a-release.apk",
+      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.1/app-full-arm64-v8a-release.apk",
       "card": "Nuvio Arc",
       "label": "تنزيل APK · ARM64",
-      "tag": "1.2.0-arc.8",
+      "tag": "1.2.0-arc.9.1",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1772,10 +1772,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.8/app-full-armeabi-v7a-release.apk",
+      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.1/app-full-armeabi-v7a-release.apk",
       "card": "Nuvio Arc",
       "label": "تنزيل APK · ARMv7",
-      "tag": "1.2.0-arc.8",
+      "tag": "1.2.0-arc.9.1",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2077,11 +2077,24 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 1,
+    "by_type": {
+      "version": 1
+    },
+    "events": [
+      {
+        "date": "2026-12-22T16:17:09.520422+00:00",
+        "type": "version",
+        "title": "تحديث إصدار Pictorium",
+        "detail": "من 2.0.5 إلى 2.0.6.",
+        "source": "Pictorium",
+        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+        "old_version": "2.0.5",
+        "new_version": "2.0.6"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 1,
   "proactive_monitoring": {
     "status": "attention",
     "alert_count": 5,
