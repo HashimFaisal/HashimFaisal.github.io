@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-12-01T11:42:24.870357+00:00",
-    "type": "version",
-    "title": "تحديث إصدار StremList",
-    "detail": "من 2.21.1 إلى 2.21.2.",
-    "source": "StremList",
-    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "old_version": "2.21.1",
-    "new_version": "2.21.2"
-  },
-  {
     "date": "2026-12-03T12:02:31.636992+00:00",
     "type": "version",
     "title": "تحديث إصدار CinemaBox",
@@ -981,5 +971,15 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.31.9",
     "new_version": "2.31.10"
+  },
+  {
+    "date": "2026-12-23T16:04:26.063839+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.31.10 إلى 2.31.13.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.31.10",
+    "new_version": "2.31.13"
   }
 ]
