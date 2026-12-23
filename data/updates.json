@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:StremList:version:2.31.10",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.31.10",
+      "en": "StremList updated to version 2.31.10"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.31.9 إلى 2.31.10.",
+      "en": "Updated from version 2.31.9 to 2.31.10."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-23T08:37:40.363237Z",
+    "expiresAt": "2026-12-24T08:37:40.363237Z"
+  },
+  {
     "id": "addon:StremList:version:2.31.9",
     "type": "addon",
     "title": {
