@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-11-30T22:58:45.384757+00:00",
-    "type": "version",
-    "title": "تحديث إصدار StremList",
-    "detail": "من 2.20.0 إلى 2.21.1.",
-    "source": "StremList",
-    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "old_version": "2.20.0",
-    "new_version": "2.21.1"
-  },
-  {
     "date": "2026-12-01T11:42:24.870357+00:00",
     "type": "version",
     "title": "تحديث إصدار CinemaBox",
@@ -981,5 +971,15 @@
     "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
     "old_version": "2.0.5",
     "new_version": "2.0.6"
+  },
+  {
+    "date": "2026-12-23T01:51:07.978165+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.31.5 إلى 2.31.9.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.31.5",
+    "new_version": "2.31.9"
   }
 ]
