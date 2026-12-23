@@ -43,20 +43,5 @@
     "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.9.1",
     "publishedAt": "2026-12-22T08:58:05.504757Z",
     "expiresAt": "2026-12-23T08:58:05.504757Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.5",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.5",
-      "en": "StremList updated to version 2.31.5"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.4 إلى 2.31.5.",
-      "en": "Updated from version 2.31.4 to 2.31.5."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-22T01:58:14.304444Z",
-    "expiresAt": "2026-12-23T01:58:14.304444Z"
   }
 ]
