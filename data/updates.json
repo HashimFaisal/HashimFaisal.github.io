@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:TheSubtitleDB:version:0.2.3",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث TheSubtitleDB إلى الإصدار 0.2.3",
+      "en": "TheSubtitleDB updated to version 0.2.3"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 0.2.2 إلى 0.2.3.",
+      "en": "Updated from version 0.2.2 to 0.2.3."
+    },
+    "url": "https://api.thesubtitledb.org/integrations/stremio/manifest.json",
+    "publishedAt": "2026-12-23T21:25:19.520820Z",
+    "expiresAt": "2026-12-24T21:25:19.520820Z"
+  },
+  {
     "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.9.2",
     "type": "app",
     "title": {

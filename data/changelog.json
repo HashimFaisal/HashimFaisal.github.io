@@ -2,16 +2,6 @@
   {
     "date": "2026-12-03T12:02:31.636992+00:00",
     "type": "version",
-    "title": "تحديث إصدار CinemaBox",
-    "detail": "من 2.6.3 إلى 2.6.5.",
-    "source": "CinemaBox",
-    "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
-    "old_version": "2.6.3",
-    "new_version": "2.6.5"
-  },
-  {
-    "date": "2026-12-03T12:02:31.636992+00:00",
-    "type": "version",
     "title": "تحديث إصدار RosettaSubs",
     "detail": "من 1.1.5 إلى 1.1.6.",
     "source": "RosettaSubs",
@@ -981,5 +971,15 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.31.10",
     "new_version": "2.31.13"
+  },
+  {
+    "date": "2026-12-23T21:25:19.520820+00:00",
+    "type": "version",
+    "title": "تحديث إصدار TheSubtitleDB",
+    "detail": "من 0.2.2 إلى 0.2.3.",
+    "source": "TheSubtitleDB",
+    "source_url": "https://api.thesubtitledb.org/integrations/stremio/manifest.json",
+    "old_version": "0.2.2",
+    "new_version": "0.2.3"
   }
 ]
