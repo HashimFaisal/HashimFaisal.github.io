@@ -58,20 +58,5 @@
     "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.10",
     "publishedAt": "2026-12-24T11:31:46.399758Z",
     "expiresAt": "2026-12-25T11:31:46.399758Z"
-  },
-  {
-    "id": "addon:TheSubtitleDB:version:0.2.3",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث TheSubtitleDB إلى الإصدار 0.2.3",
-      "en": "TheSubtitleDB updated to version 0.2.3"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 0.2.2 إلى 0.2.3.",
-      "en": "Updated from version 0.2.2 to 0.2.3."
-    },
-    "url": "https://api.thesubtitledb.org/integrations/stremio/manifest.json",
-    "publishedAt": "2026-12-23T21:25:19.520820Z",
-    "expiresAt": "2026-12-24T21:25:19.520820Z"
   }
 ]
