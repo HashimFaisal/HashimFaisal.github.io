@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T15:40:17.062235+00:00",
+  "checked_at": "2026-12-24T20:57:23.971949+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -1022,7 +1022,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.0.6",
+      "version": "2.0.7",
       "manifest_id": "org.pictorium.3JC6nzYt",
       "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
       "failure_code": "healthy",
@@ -1087,7 +1087,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.31.15",
+      "version": "2.31.16",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -2078,24 +2078,34 @@
     }
   ],
   "change_summary": {
-    "count": 1,
+    "count": 2,
     "by_type": {
-      "version": 1
+      "version": 2
     },
     "events": [
       {
-        "date": "2026-12-24T15:40:17.062879+00:00",
+        "date": "2026-12-24T20:57:23.972607+00:00",
+        "type": "version",
+        "title": "تحديث إصدار Pictorium",
+        "detail": "من 2.0.6 إلى 2.0.7.",
+        "source": "Pictorium",
+        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+        "old_version": "2.0.6",
+        "new_version": "2.0.7"
+      },
+      {
+        "date": "2026-12-24T20:57:23.972607+00:00",
         "type": "version",
         "title": "تحديث إصدار StremList",
-        "detail": "من 2.31.13 إلى 2.31.15.",
+        "detail": "من 2.31.15 إلى 2.31.16.",
         "source": "StremList",
         "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.31.13",
-        "new_version": "2.31.15"
+        "old_version": "2.31.15",
+        "new_version": "2.31.16"
       }
     ]
   },
-  "change_count": 1,
+  "change_count": 2,
   "proactive_monitoring": {
     "status": "critical",
     "alert_count": 5,
