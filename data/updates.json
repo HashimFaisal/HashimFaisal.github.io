@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.10",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio TV: 1.2.0-beta.10",
+      "en": "New Nuvio TV app release: 1.2.0-beta.10"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio TV برقم 1.2.0-beta.10. اضغط للتفاصيل.",
+      "en": "A new Nuvio TV release (1.2.0-beta.10) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.10",
+    "publishedAt": "2026-12-24T11:31:46.399758Z",
+    "expiresAt": "2026-12-25T11:31:46.399758Z"
+  },
+  {
     "id": "addon:TheSubtitleDB:version:0.2.3",
     "type": "addon",
     "title": {
@@ -43,20 +58,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-23T16:04:26.063839Z",
     "expiresAt": "2026-12-24T16:04:26.063839Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.10",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.10",
-      "en": "StremList updated to version 2.31.10"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.9 إلى 2.31.10.",
-      "en": "Updated from version 2.31.9 to 2.31.10."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-23T08:37:40.363237Z",
-    "expiresAt": "2026-12-24T08:37:40.363237Z"
   }
 ]
