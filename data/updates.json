@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:StremList:version:2.31.15",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.31.15",
+      "en": "StremList updated to version 2.31.15"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.31.13 إلى 2.31.15.",
+      "en": "Updated from version 2.31.13 to 2.31.15."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-24T15:40:17.062879Z",
+    "expiresAt": "2026-12-25T15:40:17.062879Z"
+  },
+  {
     "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.10",
     "type": "app",
     "title": {

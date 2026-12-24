@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T07:59:55.295870+00:00",
+  "checked_at": "2026-12-24T15:40:17.062235+00:00",
   "ok": false,
   "passed": 91,
   "total": 96,
@@ -394,10 +394,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.9/app-full-arm64-v8a-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.10/app-full-arm64-v8a-release.apk",
         "card": "Nuvio TV",
         "label": "تنزيل APK · ARM64",
-        "tag": "1.2.0-beta.9",
+        "tag": "1.2.0-beta.10",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -409,10 +409,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.9/app-full-armeabi-v7a-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.10/app-full-armeabi-v7a-release.apk",
         "card": "Nuvio TV",
         "label": "تنزيل APK · ARMv7",
-        "tag": "1.2.0-beta.9",
+        "tag": "1.2.0-beta.10",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -424,10 +424,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.9/app-full-universal-release.apk",
+        "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.10/app-full-universal-release.apk",
         "card": "Nuvio TV",
         "label": "تنزيل APK · Universal",
-        "tag": "1.2.0-beta.9",
+        "tag": "1.2.0-beta.10",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -689,8 +689,9 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "5 failure(s): categories 3 network, 2 upstream.",
+  "diagnostic_summary": "5 failure(s): categories 1 missing_resource, 3 network, 1 upstream.",
   "failure_categories": [
+    "missing_resource",
     "network",
     "upstream"
   ],
@@ -711,13 +712,13 @@
       "name": "Best of IMDb",
       "type": "manifest",
       "ok": false,
-      "http_status": 503,
-      "error": "HTTP 503: Service Unavailable",
+      "http_status": 404,
+      "error": "HTTP 404: Not Found",
       "url": "https://bestofimdb.netlify.app/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
+      "failure_code": "not_found",
+      "failure_category": "missing_resource",
       "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "recommended_action": "Confirm the resource URL, release tag, or asset name."
     },
     {
       "name": "TMDB Collections",
@@ -1086,7 +1087,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.31.13",
+      "version": "2.31.15",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -1175,13 +1176,13 @@
       "name": "Best of IMDb",
       "type": "manifest",
       "ok": false,
-      "http_status": 503,
-      "error": "HTTP 503: Service Unavailable",
+      "http_status": 404,
+      "error": "HTTP 404: Not Found",
       "url": "https://bestofimdb.netlify.app/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
+      "failure_code": "not_found",
+      "failure_category": "missing_resource",
       "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "recommended_action": "Confirm the resource URL, release tag, or asset name."
     },
     {
       "name": "TMDB Collections",
@@ -1712,10 +1713,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.9/app-full-arm64-v8a-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.10/app-full-arm64-v8a-release.apk",
       "card": "Nuvio TV",
       "label": "تنزيل APK · ARM64",
-      "tag": "1.2.0-beta.9",
+      "tag": "1.2.0-beta.10",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1727,10 +1728,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.9/app-full-armeabi-v7a-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.10/app-full-armeabi-v7a-release.apk",
       "card": "Nuvio TV",
       "label": "تنزيل APK · ARMv7",
-      "tag": "1.2.0-beta.9",
+      "tag": "1.2.0-beta.10",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1742,10 +1743,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.9/app-full-universal-release.apk",
+      "url": "https://github.com/NuvioMedia/NuvioTV/releases/download/1.2.0-beta.10/app-full-universal-release.apk",
       "card": "Nuvio TV",
       "label": "تنزيل APK · Universal",
-      "tag": "1.2.0-beta.9",
+      "tag": "1.2.0-beta.10",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2077,13 +2078,26 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 1,
+    "by_type": {
+      "version": 1
+    },
+    "events": [
+      {
+        "date": "2026-12-24T15:40:17.062879+00:00",
+        "type": "version",
+        "title": "تحديث إصدار StremList",
+        "detail": "من 2.31.13 إلى 2.31.15.",
+        "source": "StremList",
+        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+        "old_version": "2.31.13",
+        "new_version": "2.31.15"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 1,
   "proactive_monitoring": {
-    "status": "attention",
+    "status": "critical",
     "alert_count": 5,
     "alerts": [
       {
@@ -2094,11 +2108,11 @@
         "recommended_action": "Retry after a short delay; check network reachability if persistent."
       },
       {
-        "severity": "medium",
-        "code": "upstream_server_error",
+        "severity": "high",
+        "code": "not_found",
         "resource": "Best of IMDb",
-        "message": "HTTP 503: Service Unavailable",
-        "recommended_action": "Retry later and check the upstream service status."
+        "message": "HTTP 404: Not Found",
+        "recommended_action": "Confirm the resource URL, release tag, or asset name."
       },
       {
         "severity": "medium",
@@ -2122,7 +2136,7 @@
         "recommended_action": "Check DNS resolution and network connectivity."
       }
     ],
-    "summary": "5 warning(s) detected; 0 high-priority."
+    "summary": "5 warning(s) detected; 1 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
@@ -2181,7 +2195,7 @@
         "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
         "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
         "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
+        "recommended_action": "Confirm the resource URL, release tag, or asset name.",
         "previous_score": 75,
         "score_delta": 0,
         "trend": "stable",
