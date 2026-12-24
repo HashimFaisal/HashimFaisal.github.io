@@ -43,35 +43,5 @@
     "url": "https://api.thesubtitledb.org/integrations/stremio/manifest.json",
     "publishedAt": "2026-12-23T21:25:19.520820Z",
     "expiresAt": "2026-12-24T21:25:19.520820Z"
-  },
-  {
-    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.9.2",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.9.2",
-      "en": "New Nuvio Arc app release: 1.2.0-arc.9.2"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.9.2. اضغط للتفاصيل.",
-      "en": "A new Nuvio Arc release (1.2.0-arc.9.2) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.9.2",
-    "publishedAt": "2026-12-23T17:21:47.950487Z",
-    "expiresAt": "2026-12-24T17:21:47.950487Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.13",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.13",
-      "en": "StremList updated to version 2.31.13"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.10 إلى 2.31.13.",
-      "en": "Updated from version 2.31.10 to 2.31.13."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-23T16:04:26.063839Z",
-    "expiresAt": "2026-12-24T16:04:26.063839Z"
   }
 ]
