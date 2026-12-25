@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:TMDB Collections:status:unavailable-to-available:2026-12-25T15:19:59.175747+00:00",
+    "type": "addon",
+    "title": {
+      "ar": "عاد المصدر للعمل: TMDB Collections",
+      "en": "Source is back online: TMDB Collections"
+    },
+    "description": {
+      "ar": "عاد TMDB Collections للاستجابة بنجاح بعد أن كان متعطلاً.",
+      "en": "TMDB Collections is responding successfully again after an outage."
+    },
+    "url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
+    "publishedAt": "2026-12-25T15:19:59.175747Z",
+    "expiresAt": "2026-12-26T15:19:59.175747Z"
+  },
+  {
     "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.9.3",
     "type": "app",
     "title": {

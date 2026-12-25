@@ -1,5 +1,5 @@
 {
-  "cached_at": "2026-12-25T07:46:28.873529+00:00",
+  "cached_at": "2026-12-25T15:19:59.173922+00:00",
   "release": {
     "url": "https://api.github.com/repos/NuvioMedia/NuvioMobile/releases/496937676",
     "assets_url": "https://api.github.com/repos/NuvioMedia/NuvioMobile/releases/496937676/assets",
@@ -69,7 +69,7 @@
         "state": "uploaded",
         "size": 67216229,
         "digest": "sha256:fe67e1b83db8a63ac61bfad44e21e2018a1388b75662f49ab31b4d8623f7fb2d",
-        "download_count": 18,
+        "download_count": 77,
         "created_at": "2026-12-25T04:40:50Z",
         "updated_at": "2026-12-25T04:40:54Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.11/androidApp-full-armeabi-v7a-release.apk"
@@ -105,7 +105,7 @@
         "state": "uploaded",
         "size": 93425280,
         "digest": "sha256:dfa61cb41d74484b98ff40434bec12c112448c6356b3c9b7ace37a52626fc02b",
-        "download_count": 73,
+        "download_count": 199,
         "created_at": "2026-12-25T04:40:50Z",
         "updated_at": "2026-12-25T04:41:21Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-full-release.ipa"
@@ -141,7 +141,7 @@
         "state": "uploaded",
         "size": 70094351,
         "digest": "sha256:0494d10833cbfd4189322d6520fb2b4db513c7aac1b3120b599045b6b1592c47",
-        "download_count": 1209,
+        "download_count": 5607,
         "created_at": "2026-12-25T04:40:50Z",
         "updated_at": "2026-12-25T04:41:07Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.11/androidApp-full-arm64-v8a-release.apk"
@@ -177,7 +177,7 @@
         "state": "uploaded",
         "size": 73171953,
         "digest": "sha256:c0da987616a1ff05be3240d255cbde1235d189be723e2fbe6bcd4effb636d224",
-        "download_count": 9,
+        "download_count": 22,
         "created_at": "2026-12-25T04:40:50Z",
         "updated_at": "2026-12-25T04:41:07Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.11/androidApp-full-x86-release.apk"
@@ -213,7 +213,7 @@
         "state": "uploaded",
         "size": 73194950,
         "digest": "sha256:68d3f85c9b3b258d9c1ff3b3438aa0a4e387fb34d26140857e2b29680b077297",
-        "download_count": 9,
+        "download_count": 25,
         "created_at": "2026-12-25T04:40:50Z",
         "updated_at": "2026-12-25T04:41:05Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.11/androidApp-full-x86_64-release.apk"
@@ -224,8 +224,8 @@
     "body": "> [!IMPORTANT]\r\n> **Beta builds are for testing purposes and may contain bugs, regressions, or unexpected issues.** If you prefer a reliable experience, we recommend staying on the **Stable** channel.\r\n\r\n- [fix(i18n): localize trailer category labels in media details (#3131)](https://github.com/NuvioMedia/NuvioMobile/pull/3131) @maximesourdin  \r\n- [Fix #3158: Remove Debrid API keys at sign-out (#3166)](https://github.com/NuvioMedia/NuvioMobile/pull/3166) @DAnaeto  \r\n- [Reload Debrid settings and clear the cloud library when the profile changes (#3153)](https://github.com/NuvioMedia/NuvioMobile/pull/3153) @DAnaeto  \r\n- [Keep the next profile's plugins when a refresh is cancelled by a profile switch (#3149)](https://github.com/NuvioMedia/NuvioMobile/pull/3149) @DAnaeto  \r\n- [Do not crash on unexpected plugin settings layouts (#3156)](https://github.com/NuvioMedia/NuvioMobile/pull/3156) @DAnaeto  \r\n- [Fix #3106: Limit the QuickJS stack on iOS so plugin recursion cannot crash the app (#3138)](https://github.com/NuvioMedia/NuvioMobile/pull/3138) @DAnaeto  \r\n- [fix(profiles): show the primary profile on new accounts (#3134)](https://github.com/NuvioMedia/NuvioMobile/pull/3134) @vinayworks666  \r\n- [i18n(vi): add subtitle sync strings to autosync_toast_strings (#3128)](https://github.com/NuvioMedia/NuvioMobile/pull/3128) @blueocean2308  \r\n- [fix(player): stop at the real position when the stream dies mid-way (#3124)](https://github.com/NuvioMedia/NuvioMobile/pull/3124) @kernexshadow  \r\n- [fix(ios): stop the vo thread from changing the video layer (#3123)](https://github.com/NuvioMedia/NuvioMobile/pull/3123) @Larson-Logan  \r\n- [fix(player): play a video file served at a playlist address (#3122)](https://github.com/NuvioMedia/NuvioMobile/pull/3122) @joaotolovi  \r\n- [feat(trailers): show addon trailer descriptions on trailer cards (#3116)](https://github.com/NuvioMedia/NuvioMobile/pull/3116) @skoruppa  \r\n- [fix(watch-progress): keep the credits marker when applying synced progress (#3115)](https://github.com/NuvioMedia/NuvioMobile/pull/3115) @ibrahim-iqbal  \r\n- [fix(trakt): download only the watchlist or lists that changed (#3114)](https://github.com/NuvioMedia/NuvioMobile/pull/3114) @skoruppa  \r\n- [fix(trackers): stop clearing and re-adding watched episodes (#3112)](https://github.com/NuvioMedia/NuvioMobile/pull/3112) @skoruppa  \r\n- [fix(player): show the next episode card after a short credits tail (#3111)](https://github.com/NuvioMedia/NuvioMobile/pull/3111) @skoruppa  \r\n- [Send NuvioMobile as the User-Agent (#3110)](https://github.com/NuvioMedia/NuvioMobile/pull/3110) @skoruppa  \r\n- [Add Slovenian translation (#3097)](https://github.com/NuvioMedia/NuvioMobile/pull/3097) @klemenko1  \r\n- [fix(simkl): read the anime watched fallback only while Simkl is the watch source (#3108)](https://github.com/NuvioMedia/NuvioMobile/pull/3108) @skoruppa  \r\n- [i18n(pt-BR): consolidated pt-BR catalog from the fork (#3107)](https://github.com/NuvioMedia/NuvioMobile/pull/3107) @jhojhocraazy  \r\n- [fix(streams): open the stream actions on long press for media server streams (#3105)](https://github.com/NuvioMedia/NuvioMobile/pull/3105) @skoruppa  \r\n- [fix(player): match numbered opening and ending chapters and longer end credits (#3104)](https://github.com/NuvioMedia/NuvioMobile/pull/3104) @skoruppa  \r\n- [i18n: add French strings for subtitle sync panel and subtitle toggle (#3103)](https://github.com/NuvioMedia/NuvioMobile/pull/3103) @SK-Gits  \r\n- [Update Hungarian translation (subtitle sync panel) (#3093)](https://github.com/NuvioMedia/NuvioMobile/pull/3093) @emgeje  \r\n- [feat(player): let the addon of the current episode supply the next one first (#3048)](https://github.com/NuvioMedia/NuvioMobile/pull/3048) @skoruppa  \r\n",
     "reactions": {
       "url": "https://api.github.com/repos/NuvioMedia/NuvioMobile/releases/496937676/reactions",
-      "total_count": 4,
-      "+1": 1,
+      "total_count": 5,
+      "+1": 2,
       "-1": 0,
       "laugh": 1,
       "hooray": 0,
@@ -305,7 +305,7 @@
         "state": "uploaded",
         "size": 69936384,
         "digest": "sha256:3218eb0d6d30729014aba4e4f4db6edef7116504c297bc3533cc775aba06ed90",
-        "download_count": 28348,
+        "download_count": 28661,
         "created_at": "2026-11-21T01:34:33Z",
         "updated_at": "2026-11-21T01:34:36Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa"
@@ -341,7 +341,7 @@
         "state": "uploaded",
         "size": 47968582,
         "digest": "sha256:0b4efac7c74ad80ace6fbafaa19680cd1f63dea76252ebbb60677ec4a0bbb1d2",
-        "download_count": 4871,
+        "download_count": 4924,
         "created_at": "2026-11-21T01:34:33Z",
         "updated_at": "2026-11-21T01:34:35Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/androidApp-full-x86-release.apk"
@@ -377,7 +377,7 @@
         "state": "uploaded",
         "size": 47551232,
         "digest": "sha256:17b40a124b8b238e25c6e5831e66dca49772f35bea145e5e6ec5499668848957",
-        "download_count": 85654,
+        "download_count": 86339,
         "created_at": "2026-11-21T01:34:33Z",
         "updated_at": "2026-11-21T01:34:35Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/androidApp-full-arm64-v8a-release.apk"
@@ -413,7 +413,7 @@
         "state": "uploaded",
         "size": 48941469,
         "digest": "sha256:944ca7cda8ee2ee4c51b8f7071a87c3f00f9538f7da03415ba23ad07a7f54620",
-        "download_count": 5808,
+        "download_count": 5882,
         "created_at": "2026-11-21T01:34:33Z",
         "updated_at": "2026-11-21T01:34:35Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/androidApp-full-x86_64-release.apk"
@@ -449,7 +449,7 @@
         "state": "uploaded",
         "size": 45901778,
         "digest": "sha256:c711efdf2de6b85eab7509a8e587105698fa3f3557cab302f7410dac420cf238",
-        "download_count": 10983,
+        "download_count": 11117,
         "created_at": "2026-11-21T01:34:33Z",
         "updated_at": "2026-11-21T01:34:35Z",
         "browser_download_url": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/androidApp-full-armeabi-v7a-release.apk"

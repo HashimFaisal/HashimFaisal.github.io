@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-25T07:46:28.874571+00:00",
+  "checked_at": "2026-12-25T15:19:59.174993+00:00",
   "ok": false,
-  "passed": 91,
+  "passed": 92,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
-    "healthy": 45,
-    "failed": 5
+    "healthy": 46,
+    "failed": 4
   },
   "source_retrieval": {
     "tested": 3,
@@ -439,10 +439,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.2/app-full-arm64-v8a-release.apk",
+        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.3/app-full-arm64-v8a-release.apk",
         "card": "Nuvio Arc",
         "label": "تنزيل APK · ARM64",
-        "tag": "1.2.0-arc.9.2",
+        "tag": "1.2.0-arc.9.3",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -454,10 +454,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.2/app-full-armeabi-v7a-release.apk",
+        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.3/app-full-armeabi-v7a-release.apk",
         "card": "Nuvio Arc",
         "label": "تنزيل APK · ARMv7",
-        "tag": "1.2.0-arc.9.2",
+        "tag": "1.2.0-arc.9.3",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -689,7 +689,7 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "5 failure(s): categories 1 missing_resource, 3 network, 1 upstream.",
+  "diagnostic_summary": "4 failure(s): categories 1 missing_resource, 2 network, 1 upstream.",
   "failure_categories": [
     "missing_resource",
     "network",
@@ -719,18 +719,6 @@
       "failure_category": "missing_resource",
       "severity": "warning",
       "recommended_action": "Confirm the resource URL, release tag, or asset name."
-    },
-    {
-      "name": "TMDB Collections",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 504,
-      "error": "HTTP 504: Gateway Timeout",
-      "url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
     },
     {
       "name": "DC Timeline",
@@ -1187,14 +1175,15 @@
     {
       "name": "TMDB Collections",
       "type": "manifest",
-      "ok": false,
-      "http_status": 504,
-      "error": "HTTP 504: Gateway Timeout",
+      "ok": true,
+      "http_status": 200,
+      "version": "2.2.1",
+      "manifest_id": "org.stremio.tmdbcollections",
       "url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Animes' season",
@@ -1758,10 +1747,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.2/app-full-arm64-v8a-release.apk",
+      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.3/app-full-arm64-v8a-release.apk",
       "card": "Nuvio Arc",
       "label": "تنزيل APK · ARM64",
-      "tag": "1.2.0-arc.9.2",
+      "tag": "1.2.0-arc.9.3",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1773,10 +1762,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.2/app-full-armeabi-v7a-release.apk",
+      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.3/app-full-armeabi-v7a-release.apk",
       "card": "Nuvio Arc",
       "label": "تنزيل APK · ARMv7",
-      "tag": "1.2.0-arc.9.2",
+      "tag": "1.2.0-arc.9.3",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2078,39 +2067,27 @@
     }
   ],
   "change_summary": {
-    "count": 2,
+    "count": 1,
     "by_type": {
-      "release": 1,
-      "version": 1
+      "status": 1
     },
     "events": [
       {
-        "date": "2026-12-25T07:46:28.875398+00:00",
-        "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.31.16 إلى 2.31.17.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.31.16",
-        "new_version": "2.31.17"
-      },
-      {
-        "date": "2026-12-25T07:46:28.875398+00:00",
-        "type": "release",
-        "channel": "beta",
-        "title": "صدور تحديث Nuvio: 1.1.0-beta.11",
-        "detail": "الإصدار السابق كان 1.1.0-beta.10.",
-        "source": "Nuvio App",
-        "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.11",
-        "old_version": "1.1.0-beta.10",
-        "new_version": "1.1.0-beta.11"
+        "date": "2026-12-25T15:19:59.175747+00:00",
+        "type": "status",
+        "title": "تغيرت حالة TMDB Collections",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
+        "source": "TMDB Collections",
+        "source_url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
+        "old_status": "unavailable",
+        "new_status": "available"
       }
     ]
   },
-  "change_count": 2,
+  "change_count": 1,
   "proactive_monitoring": {
     "status": "critical",
-    "alert_count": 5,
+    "alert_count": 4,
     "alerts": [
       {
         "severity": "medium",
@@ -2128,13 +2105,6 @@
       },
       {
         "severity": "medium",
-        "code": "timeout",
-        "resource": "TMDB Collections",
-        "message": "HTTP 504: Gateway Timeout",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
-      {
-        "severity": "medium",
         "code": "upstream_server_error",
         "resource": "DC Timeline",
         "message": "HTTP 503: Service Unavailable",
@@ -2148,21 +2118,21 @@
         "recommended_action": "Check DNS resolution and network connectivity."
       }
     ],
-    "summary": "5 warning(s) detected; 1 high-priority."
+    "summary": "4 warning(s) detected; 1 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 5,
+      "evaluated_failure_count": 4,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 5,
-    "high_risk_count": 5,
+    "risk_count": 4,
+    "high_risk_count": 4,
     "medium_risk_count": 0,
     "risks": [
       {
@@ -2208,30 +2178,6 @@
         "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
         "evidence_count": 1,
         "recommended_action": "Confirm the resource URL, release tag, or asset name.",
-        "previous_score": 75,
-        "score_delta": 0,
-        "trend": "stable",
-        "trend_basis": "Score compared with the immediately previous saved risk forecast."
-      },
-      {
-        "resource": "TMDB Collections",
-        "score": 75,
-        "level": "high",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 25,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "consecutive_failure",
-          "recurring_outage_history"
-        ],
-        "confidence": "high",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
         "previous_score": 75,
         "score_delta": 0,
         "trend": "stable",
@@ -2288,15 +2234,17 @@
     ],
     "trend_summary": {
       "status": "stable",
-      "previous_total_score": 375,
-      "current_total_score": 375,
+      "previous_total_score": 300,
+      "current_total_score": 300,
       "total_score_delta": 0,
       "new_count": 0,
       "worsening_count": 0,
       "improving_count": 0,
-      "stable_count": 5,
+      "stable_count": 4,
       "baseline_count": 0,
-      "resolved_resources": [],
+      "resolved_resources": [
+        "TMDB Collections"
+      ],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
