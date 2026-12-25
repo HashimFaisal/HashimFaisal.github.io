@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.9.3",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.9.3",
+      "en": "New Nuvio Arc app release: 1.2.0-arc.9.3"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.9.3. اضغط للتفاصيل.",
+      "en": "A new Nuvio Arc release (1.2.0-arc.9.3) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.9.3",
+    "publishedAt": "2026-12-25T13:52:39.966321Z",
+    "expiresAt": "2026-12-26T13:52:39.966321Z"
+  },
+  {
     "id": "addon:StremList:version:2.31.17",
     "type": "addon",
     "title": {
@@ -103,20 +118,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-24T15:40:17.062879Z",
     "expiresAt": "2026-12-25T15:40:17.062879Z"
-  },
-  {
-    "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.10",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio TV: 1.2.0-beta.10",
-      "en": "New Nuvio TV app release: 1.2.0-beta.10"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio TV برقم 1.2.0-beta.10. اضغط للتفاصيل.",
-      "en": "A new Nuvio TV release (1.2.0-beta.10) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.10",
-    "publishedAt": "2026-12-24T11:31:46.399758Z",
-    "expiresAt": "2026-12-25T11:31:46.399758Z"
   }
 ]
