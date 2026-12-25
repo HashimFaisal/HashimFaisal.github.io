@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-12-04T23:46:01.452406+00:00",
-    "type": "release",
-    "channel": "beta",
-    "title": "صدور تحديث Nuvio: 1.1.0-beta.5",
-    "detail": "الإصدار السابق كان 1.1.0-beta.4.",
-    "source": "Nuvio App",
-    "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.5",
-    "old_version": "1.1.0-beta.4",
-    "new_version": "1.1.0-beta.5"
-  },
-  {
     "date": "2026-12-05T21:58:43.693606+00:00",
     "type": "version",
     "title": "تحديث إصدار Pictorium",
@@ -982,5 +971,15 @@
     "source_url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
     "old_status": "unavailable",
     "new_status": "available"
+  },
+  {
+    "date": "2026-12-25T20:51:01.111827+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.31.17 إلى 2.31.18.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.31.17",
+    "new_version": "2.31.18"
   }
 ]
