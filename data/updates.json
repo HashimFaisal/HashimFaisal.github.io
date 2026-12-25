@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:StremList:version:2.31.17",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.31.17",
+      "en": "StremList updated to version 2.31.17"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.31.16 إلى 2.31.17.",
+      "en": "Updated from version 2.31.16 to 2.31.17."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-25T07:46:28.875398Z",
+    "expiresAt": "2026-12-26T07:46:28.875398Z"
+  },
+  {
+    "id": "app:release:beta:1.1.0-beta.11",
+    "type": "app",
+    "title": {
+      "ar": "نسخة تجريبية جديدة من Nuvio: 1.1.0-beta.11",
+      "en": "New Nuvio beta release: 1.1.0-beta.11"
+    },
+    "description": {
+      "ar": "أصبحت النسخة التجريبية من Nuvio 1.1.0-beta.11 متاحة للتجربة.",
+      "en": "Nuvio beta version 1.1.0-beta.11 is now available for testing."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.11",
+    "publishedAt": "2026-12-25T07:46:28.875398Z",
+    "expiresAt": "2026-12-26T07:46:28.875398Z"
+  },
+  {
     "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.11",
     "type": "app",
     "title": {
