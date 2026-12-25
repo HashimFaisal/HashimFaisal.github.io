@@ -76,6 +76,7 @@
     "app:download-release:nuviocodeinexo:codeineXO/NuvioCodeineXO:v6.2.3",
     "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.4.7-lite",
     "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.0-lite",
-    "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.1-lite"
+    "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.1-lite",
+    "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.2-lite"
   ]
 }

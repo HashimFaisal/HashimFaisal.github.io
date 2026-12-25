@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuviotv-lite:hackerslash/NuvioTV-Lite:v2.5.2-lite",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق NuvioTV-Lite: v2.5.2-lite",
+      "en": "New NuvioTV-Lite app release: v2.5.2-lite"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من NuvioTV-Lite برقم v2.5.2-lite. اضغط للتفاصيل.",
+      "en": "A new NuvioTV-Lite release (v2.5.2-lite) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/hackerslash/NuvioTV-Lite/releases/tag/v2.5.2-lite",
+    "publishedAt": "2026-12-25T19:52:09.337321Z",
+    "expiresAt": "2026-12-26T19:52:09.337321Z"
+  },
+  {
     "id": "addon:TMDB Collections:status:unavailable-to-available:2026-12-25T15:19:59.175747+00:00",
     "type": "addon",
     "title": {
@@ -118,20 +133,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-24T20:57:23.972607Z",
     "expiresAt": "2026-12-25T20:57:23.972607Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.15",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.15",
-      "en": "StremList updated to version 2.31.15"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.13 إلى 2.31.15.",
-      "en": "Updated from version 2.31.13 to 2.31.15."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-24T15:40:17.062879Z",
-    "expiresAt": "2026-12-25T15:40:17.062879Z"
   }
 ]
