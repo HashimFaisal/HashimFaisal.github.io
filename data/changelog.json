@@ -2,15 +2,6 @@
   {
     "date": "2026-12-07T13:03:09.403339+00:00",
     "type": "added",
-    "title": "إضافة مصدر جديد: Radios",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "Radios",
-    "source_url": "https://1fe84bc728af-stremio-radios.baby-beamup.club/manifest.json",
-    "new_version": "1.0.0"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
     "title": "إضافة مصدر جديد: Peario",
     "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
     "source": "Peario",
@@ -981,5 +972,15 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.31.19",
     "new_version": "2.31.23"
+  },
+  {
+    "date": "2026-12-26T22:45:01.259741+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.31.23 إلى 2.31.25.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.31.23",
+    "new_version": "2.31.25"
   }
 ]
