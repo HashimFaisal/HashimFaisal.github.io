@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-26T01:03:33.854345+00:00",
+  "checked_at": "2026-12-26T07:14:34.793837+00:00",
   "ok": false,
-  "passed": 91,
+  "passed": 92,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
@@ -62,7 +62,7 @@
     "provider_bundle": {
       "name": "ALL-IN-ONE provider bundle",
       "type": "provider_bundle",
-      "ok": false,
+      "ok": true,
       "http_status": 200,
       "enabled_provider_count": 66,
       "sampled_provider_files": [
@@ -71,19 +71,18 @@
         "providers/1shows.js"
       ],
       "available_provider_files": [
+        "providers/allanime.js",
         "providers/4khdhub.js",
         "providers/1shows.js"
       ],
-      "failed_provider_files": [
-        "providers/allanime.js"
-      ],
-      "probe_status": "provider_files_missing",
+      "failed_provider_files": [],
+      "probe_status": "bundle_files_available",
       "note": "Checks registry integrity and sample source-file availability; actual scraper execution requires the Nuvio app runtime.",
-      "error": "One or more sampled provider source files could not be fetched.",
-      "failure_code": "provider_source_file_missing",
-      "failure_category": "provider_bundle",
-      "severity": "warning",
-      "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths."
+      "error": null,
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     "note": "Stream URLs are counted but never stored. ALL-IN-ONE provider files are integrity-checked; scraper execution requires the Nuvio app runtime."
   },
@@ -300,75 +299,75 @@
         "recommended_action": "No action required."
       },
       {
-        "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل APK · ARM64",
+        "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل APK · ARM64",
         "type": "version_download",
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-arm64-v8a-release.apk",
-        "card": "Nuvio Enhanced 1.1.0-beta.10",
+        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-arm64-v8a-release.apk",
+        "card": "Nuvio Enhanced 1.1.0-beta.11",
         "label": "تنزيل APK · ARM64",
-        "tag": "1.1.0-beta.10",
+        "tag": "1.1.0-beta.11",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
         "recommended_action": "No action required."
       },
       {
-        "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل APK · ARMv7",
+        "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل APK · ARMv7",
         "type": "version_download",
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-armeabi-v7a-release.apk",
-        "card": "Nuvio Enhanced 1.1.0-beta.10",
+        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-armeabi-v7a-release.apk",
+        "card": "Nuvio Enhanced 1.1.0-beta.11",
         "label": "تنزيل APK · ARMv7",
-        "tag": "1.1.0-beta.10",
+        "tag": "1.1.0-beta.11",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
         "recommended_action": "No action required."
       },
       {
-        "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل APK · x86",
+        "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل APK · x86",
         "type": "version_download",
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-x86-release.apk",
-        "card": "Nuvio Enhanced 1.1.0-beta.10",
+        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-x86-release.apk",
+        "card": "Nuvio Enhanced 1.1.0-beta.11",
         "label": "تنزيل APK · x86",
-        "tag": "1.1.0-beta.10",
+        "tag": "1.1.0-beta.11",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
         "recommended_action": "No action required."
       },
       {
-        "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل APK · x86_64",
+        "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل APK · x86_64",
         "type": "version_download",
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-x86_64-release.apk",
-        "card": "Nuvio Enhanced 1.1.0-beta.10",
+        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-x86_64-release.apk",
+        "card": "Nuvio Enhanced 1.1.0-beta.11",
         "label": "تنزيل APK · x86_64",
-        "tag": "1.1.0-beta.10",
+        "tag": "1.1.0-beta.11",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
         "recommended_action": "No action required."
       },
       {
-        "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل ملف IPA · iOS",
+        "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل ملف IPA · iOS",
         "type": "version_download",
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-enhanced-release.ipa",
-        "card": "Nuvio Enhanced 1.1.0-beta.10",
+        "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-enhanced-release.ipa",
+        "card": "Nuvio Enhanced 1.1.0-beta.11",
         "label": "تنزيل ملف IPA · iOS",
-        "tag": "1.1.0-beta.10",
+        "tag": "1.1.0-beta.11",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -690,11 +689,10 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "5 failure(s): categories 1 missing_resource, 2 network, 1 provider_bundle, 1 upstream.",
+  "diagnostic_summary": "4 failure(s): categories 1 missing_resource, 2 network, 1 upstream.",
   "failure_categories": [
     "missing_resource",
     "network",
-    "provider_bundle",
     "upstream"
   ],
   "diagnostics": [
@@ -744,32 +742,6 @@
       "failure_category": "network",
       "severity": "warning",
       "recommended_action": "Check DNS resolution and network connectivity."
-    },
-    {
-      "name": "ALL-IN-ONE provider bundle",
-      "type": "provider_bundle",
-      "ok": false,
-      "http_status": 200,
-      "enabled_provider_count": 66,
-      "sampled_provider_files": [
-        "providers/allanime.js",
-        "providers/4khdhub.js",
-        "providers/1shows.js"
-      ],
-      "available_provider_files": [
-        "providers/4khdhub.js",
-        "providers/1shows.js"
-      ],
-      "failed_provider_files": [
-        "providers/allanime.js"
-      ],
-      "probe_status": "provider_files_missing",
-      "note": "Checks registry integrity and sample source-file availability; actual scraper execution requires the Nuvio app runtime.",
-      "error": "One or more sampled provider source files could not be fetched.",
-      "failure_code": "provider_source_file_missing",
-      "failure_category": "provider_bundle",
-      "severity": "warning",
-      "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths."
     }
   ],
   "checks": [
@@ -1477,7 +1449,7 @@
     {
       "name": "ALL-IN-ONE provider bundle",
       "type": "provider_bundle",
-      "ok": false,
+      "ok": true,
       "http_status": 200,
       "enabled_provider_count": 66,
       "sampled_provider_files": [
@@ -1486,19 +1458,18 @@
         "providers/1shows.js"
       ],
       "available_provider_files": [
+        "providers/allanime.js",
         "providers/4khdhub.js",
         "providers/1shows.js"
       ],
-      "failed_provider_files": [
-        "providers/allanime.js"
-      ],
-      "probe_status": "provider_files_missing",
+      "failed_provider_files": [],
+      "probe_status": "bundle_files_available",
       "note": "Checks registry integrity and sample source-file availability; actual scraper execution requires the Nuvio app runtime.",
-      "error": "One or more sampled provider source files could not be fetched.",
-      "failure_code": "provider_source_file_missing",
-      "failure_category": "provider_bundle",
-      "severity": "warning",
-      "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths."
+      "error": null,
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Nuvio Mobile · تنزيل APK · ARM64",
@@ -1636,75 +1607,75 @@
       "recommended_action": "No action required."
     },
     {
-      "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل APK · ARM64",
+      "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل APK · ARM64",
       "type": "version_download",
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-arm64-v8a-release.apk",
-      "card": "Nuvio Enhanced 1.1.0-beta.10",
+      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-arm64-v8a-release.apk",
+      "card": "Nuvio Enhanced 1.1.0-beta.11",
       "label": "تنزيل APK · ARM64",
-      "tag": "1.1.0-beta.10",
+      "tag": "1.1.0-beta.11",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
       "recommended_action": "No action required."
     },
     {
-      "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل APK · ARMv7",
+      "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل APK · ARMv7",
       "type": "version_download",
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-armeabi-v7a-release.apk",
-      "card": "Nuvio Enhanced 1.1.0-beta.10",
+      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-armeabi-v7a-release.apk",
+      "card": "Nuvio Enhanced 1.1.0-beta.11",
       "label": "تنزيل APK · ARMv7",
-      "tag": "1.1.0-beta.10",
+      "tag": "1.1.0-beta.11",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
       "recommended_action": "No action required."
     },
     {
-      "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل APK · x86",
+      "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل APK · x86",
       "type": "version_download",
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-x86-release.apk",
-      "card": "Nuvio Enhanced 1.1.0-beta.10",
+      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-x86-release.apk",
+      "card": "Nuvio Enhanced 1.1.0-beta.11",
       "label": "تنزيل APK · x86",
-      "tag": "1.1.0-beta.10",
+      "tag": "1.1.0-beta.11",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
       "recommended_action": "No action required."
     },
     {
-      "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل APK · x86_64",
+      "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل APK · x86_64",
       "type": "version_download",
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-x86_64-release.apk",
-      "card": "Nuvio Enhanced 1.1.0-beta.10",
+      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-x86_64-release.apk",
+      "card": "Nuvio Enhanced 1.1.0-beta.11",
       "label": "تنزيل APK · x86_64",
-      "tag": "1.1.0-beta.10",
+      "tag": "1.1.0-beta.11",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
       "recommended_action": "No action required."
     },
     {
-      "name": "Nuvio Enhanced 1.1.0-beta.10 · تنزيل ملف IPA · iOS",
+      "name": "Nuvio Enhanced 1.1.0-beta.11 · تنزيل ملف IPA · iOS",
       "type": "version_download",
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-enhanced-release.ipa",
-      "card": "Nuvio Enhanced 1.1.0-beta.10",
+      "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-enhanced-release.ipa",
+      "card": "Nuvio Enhanced 1.1.0-beta.11",
       "label": "تنزيل ملف IPA · iOS",
-      "tag": "1.1.0-beta.10",
+      "tag": "1.1.0-beta.11",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2096,27 +2067,14 @@
     }
   ],
   "change_summary": {
-    "count": 1,
-    "by_type": {
-      "version": 1
-    },
-    "events": [
-      {
-        "date": "2026-12-26T01:03:33.855417+00:00",
-        "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.31.18 إلى 2.31.19.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.31.18",
-        "new_version": "2.31.19"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 1,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "critical",
-    "alert_count": 5,
+    "alert_count": 4,
     "alerts": [
       {
         "severity": "medium",
@@ -2145,31 +2103,24 @@
         "resource": "Watch Atlas",
         "message": "<urlopen error [Errno -2] Name or service not known>",
         "recommended_action": "Check DNS resolution and network connectivity."
-      },
-      {
-        "severity": "medium",
-        "code": "provider_source_file_missing",
-        "resource": "ALL-IN-ONE provider bundle",
-        "message": "One or more sampled provider source files could not be fetched.",
-        "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths."
       }
     ],
-    "summary": "5 warning(s) detected; 1 high-priority."
+    "summary": "4 warning(s) detected; 1 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 5,
+      "evaluated_failure_count": 4,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 5,
+    "risk_count": 4,
     "high_risk_count": 4,
-    "medium_risk_count": 1,
+    "medium_risk_count": 0,
     "risks": [
       {
         "resource": "IMDB Catalogs",
@@ -2266,28 +2217,6 @@
         "score_delta": 0,
         "trend": "stable",
         "trend_basis": "Score compared with the immediately previous saved risk forecast."
-      },
-      {
-        "resource": "ALL-IN-ONE provider bundle",
-        "score": 45,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 0
-        },
-        "signals": [
-          "current_check_failed"
-        ],
-        "confidence": "low",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
-        "evidence_count": 0,
-        "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
       }
     ],
     "trend_summary": {
@@ -2295,12 +2224,14 @@
       "previous_total_score": 300,
       "current_total_score": 300,
       "total_score_delta": 0,
-      "new_count": 1,
+      "new_count": 0,
       "worsening_count": 0,
       "improving_count": 0,
       "stable_count": 4,
       "baseline_count": 0,
-      "resolved_resources": [],
+      "resolved_resources": [
+        "ALL-IN-ONE provider bundle"
+      ],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
