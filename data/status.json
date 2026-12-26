@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-25T20:51:01.110955+00:00",
+  "checked_at": "2026-12-26T01:03:33.854345+00:00",
   "ok": false,
-  "passed": 92,
+  "passed": 91,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
@@ -62,7 +62,7 @@
     "provider_bundle": {
       "name": "ALL-IN-ONE provider bundle",
       "type": "provider_bundle",
-      "ok": true,
+      "ok": false,
       "http_status": 200,
       "enabled_provider_count": 66,
       "sampled_provider_files": [
@@ -71,18 +71,19 @@
         "providers/1shows.js"
       ],
       "available_provider_files": [
-        "providers/allanime.js",
         "providers/4khdhub.js",
         "providers/1shows.js"
       ],
-      "failed_provider_files": [],
-      "probe_status": "bundle_files_available",
+      "failed_provider_files": [
+        "providers/allanime.js"
+      ],
+      "probe_status": "provider_files_missing",
       "note": "Checks registry integrity and sample source-file availability; actual scraper execution requires the Nuvio app runtime.",
-      "error": null,
-      "failure_code": "healthy",
-      "failure_category": "healthy",
-      "severity": "info",
-      "recommended_action": "No action required."
+      "error": "One or more sampled provider source files could not be fetched.",
+      "failure_code": "provider_source_file_missing",
+      "failure_category": "provider_bundle",
+      "severity": "warning",
+      "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths."
     },
     "note": "Stream URLs are counted but never stored. ALL-IN-ONE provider files are integrity-checked; scraper execution requires the Nuvio app runtime."
   },
@@ -689,10 +690,11 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "4 failure(s): categories 1 missing_resource, 2 network, 1 upstream.",
+  "diagnostic_summary": "5 failure(s): categories 1 missing_resource, 2 network, 1 provider_bundle, 1 upstream.",
   "failure_categories": [
     "missing_resource",
     "network",
+    "provider_bundle",
     "upstream"
   ],
   "diagnostics": [
@@ -742,6 +744,32 @@
       "failure_category": "network",
       "severity": "warning",
       "recommended_action": "Check DNS resolution and network connectivity."
+    },
+    {
+      "name": "ALL-IN-ONE provider bundle",
+      "type": "provider_bundle",
+      "ok": false,
+      "http_status": 200,
+      "enabled_provider_count": 66,
+      "sampled_provider_files": [
+        "providers/allanime.js",
+        "providers/4khdhub.js",
+        "providers/1shows.js"
+      ],
+      "available_provider_files": [
+        "providers/4khdhub.js",
+        "providers/1shows.js"
+      ],
+      "failed_provider_files": [
+        "providers/allanime.js"
+      ],
+      "probe_status": "provider_files_missing",
+      "note": "Checks registry integrity and sample source-file availability; actual scraper execution requires the Nuvio app runtime.",
+      "error": "One or more sampled provider source files could not be fetched.",
+      "failure_code": "provider_source_file_missing",
+      "failure_category": "provider_bundle",
+      "severity": "warning",
+      "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths."
     }
   ],
   "checks": [
@@ -1075,7 +1103,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.31.18",
+      "version": "2.31.19",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -1449,7 +1477,7 @@
     {
       "name": "ALL-IN-ONE provider bundle",
       "type": "provider_bundle",
-      "ok": true,
+      "ok": false,
       "http_status": 200,
       "enabled_provider_count": 66,
       "sampled_provider_files": [
@@ -1458,18 +1486,19 @@
         "providers/1shows.js"
       ],
       "available_provider_files": [
-        "providers/allanime.js",
         "providers/4khdhub.js",
         "providers/1shows.js"
       ],
-      "failed_provider_files": [],
-      "probe_status": "bundle_files_available",
+      "failed_provider_files": [
+        "providers/allanime.js"
+      ],
+      "probe_status": "provider_files_missing",
       "note": "Checks registry integrity and sample source-file availability; actual scraper execution requires the Nuvio app runtime.",
-      "error": null,
-      "failure_code": "healthy",
-      "failure_category": "healthy",
-      "severity": "info",
-      "recommended_action": "No action required."
+      "error": "One or more sampled provider source files could not be fetched.",
+      "failure_code": "provider_source_file_missing",
+      "failure_category": "provider_bundle",
+      "severity": "warning",
+      "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths."
     },
     {
       "name": "Nuvio Mobile · تنزيل APK · ARM64",
@@ -2073,21 +2102,21 @@
     },
     "events": [
       {
-        "date": "2026-12-25T20:51:01.111827+00:00",
+        "date": "2026-12-26T01:03:33.855417+00:00",
         "type": "version",
         "title": "تحديث إصدار StremList",
-        "detail": "من 2.31.17 إلى 2.31.18.",
+        "detail": "من 2.31.18 إلى 2.31.19.",
         "source": "StremList",
         "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.31.17",
-        "new_version": "2.31.18"
+        "old_version": "2.31.18",
+        "new_version": "2.31.19"
       }
     ]
   },
   "change_count": 1,
   "proactive_monitoring": {
     "status": "critical",
-    "alert_count": 4,
+    "alert_count": 5,
     "alerts": [
       {
         "severity": "medium",
@@ -2116,24 +2145,31 @@
         "resource": "Watch Atlas",
         "message": "<urlopen error [Errno -2] Name or service not known>",
         "recommended_action": "Check DNS resolution and network connectivity."
+      },
+      {
+        "severity": "medium",
+        "code": "provider_source_file_missing",
+        "resource": "ALL-IN-ONE provider bundle",
+        "message": "One or more sampled provider source files could not be fetched.",
+        "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths."
       }
     ],
-    "summary": "4 warning(s) detected; 1 high-priority."
+    "summary": "5 warning(s) detected; 1 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 4,
+      "evaluated_failure_count": 5,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 4,
+    "risk_count": 5,
     "high_risk_count": 4,
-    "medium_risk_count": 0,
+    "medium_risk_count": 1,
     "risks": [
       {
         "resource": "IMDB Catalogs",
@@ -2230,6 +2266,28 @@
         "score_delta": 0,
         "trend": "stable",
         "trend_basis": "Score compared with the immediately previous saved risk forecast."
+      },
+      {
+        "resource": "ALL-IN-ONE provider bundle",
+        "score": 45,
+        "level": "medium",
+        "score_breakdown": {
+          "current_failure": 45,
+          "consecutive_failure": 0,
+          "outage_history": 0
+        },
+        "signals": [
+          "current_check_failed"
+        ],
+        "confidence": "low",
+        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
+        "confidence_details": "Low confidence from 1 distinct signal(s): current_check_failed.",
+        "evidence_count": 0,
+        "recommended_action": "Check the ALL-IN-ONE repository manifest and sampled provider source-file paths.",
+        "previous_score": null,
+        "score_delta": null,
+        "trend": "new",
+        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
       }
     ],
     "trend_summary": {
@@ -2237,7 +2295,7 @@
       "previous_total_score": 300,
       "current_total_score": 300,
       "total_score_delta": 0,
-      "new_count": 0,
+      "new_count": 1,
       "worsening_count": 0,
       "improving_count": 0,
       "stable_count": 4,
