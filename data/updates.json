@@ -1,5 +1,50 @@
 [
   {
+    "id": "addon:Nuvio Catalog:status:available-to-unavailable:2026-12-27T20:12:08.241912+00:00",
+    "type": "addon",
+    "title": {
+      "ar": "تعطل المصدر: Nuvio Catalog",
+      "en": "Source is unavailable: Nuvio Catalog"
+    },
+    "description": {
+      "ar": "فشل فحص Nuvio Catalog بعد أن كان متاحاً.",
+      "en": "Nuvio Catalog failed its health check after being available."
+    },
+    "url": "https://catalog.nuvio.tv/manifest.json",
+    "publishedAt": "2026-12-27T20:12:08.241912Z",
+    "expiresAt": "2026-12-28T20:12:08.241912Z"
+  },
+  {
+    "id": "addon:RosettaSubs:version:1.2.0",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث RosettaSubs إلى الإصدار 1.2.0",
+      "en": "RosettaSubs updated to version 1.2.0"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.1.8 إلى 1.2.0.",
+      "en": "Updated from version 1.1.8 to 1.2.0."
+    },
+    "url": "https://rosettasubs.onrender.com/manifest.json",
+    "publishedAt": "2026-12-27T20:12:08.241912Z",
+    "expiresAt": "2026-12-28T20:12:08.241912Z"
+  },
+  {
+    "id": "addon:StremList:version:2.31.27",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.31.27",
+      "en": "StremList updated to version 2.31.27"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.31.25 إلى 2.31.27.",
+      "en": "Updated from version 2.31.25 to 2.31.27."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-27T20:12:08.241912Z",
+    "expiresAt": "2026-12-28T20:12:08.241912Z"
+  },
+  {
     "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.12",
     "type": "app",
     "title": {
@@ -103,35 +148,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-26T22:45:01.259741Z",
     "expiresAt": "2026-12-27T22:45:01.259741Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.23",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.23",
-      "en": "StremList updated to version 2.31.23"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.19 إلى 2.31.23.",
-      "en": "Updated from version 2.31.19 to 2.31.23."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-26T19:00:51.097787Z",
-    "expiresAt": "2026-12-27T19:00:51.097787Z"
-  },
-  {
-    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.10",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.10",
-      "en": "New Nuvio Arc app release: 1.2.0-arc.10"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.10. اضغط للتفاصيل.",
-      "en": "A new Nuvio Arc release (1.2.0-arc.10) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.10",
-    "publishedAt": "2026-12-26T18:08:05.607458Z",
-    "expiresAt": "2026-12-27T18:08:05.607458Z"
   }
 ]
