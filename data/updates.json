@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:TheSubtitleDB:version:0.2.4",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث TheSubtitleDB إلى الإصدار 0.2.4",
+      "en": "TheSubtitleDB updated to version 0.2.4"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 0.2.3 إلى 0.2.4.",
+      "en": "Updated from version 0.2.3 to 0.2.4."
+    },
+    "url": "https://api.thesubtitledb.org/integrations/stremio/manifest.json",
+    "publishedAt": "2026-12-27T08:41:28.449157Z",
+    "expiresAt": "2026-12-28T08:41:28.449157Z"
+  },
+  {
     "id": "app:release:beta:1.1.0-beta.12",
     "type": "app",
     "title": {
@@ -103,20 +118,5 @@
     "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
     "publishedAt": "2026-12-26T14:17:26.498921Z",
     "expiresAt": "2026-12-27T14:17:26.498921Z"
-  },
-  {
-    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.11",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.11",
-      "en": "New Nuvio Enhanced app release: 1.1.0-beta.11"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.11. اضغط للتفاصيل.",
-      "en": "A new Nuvio Enhanced release (1.1.0-beta.11) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.11",
-    "publishedAt": "2026-12-26T05:57:24.813912Z",
-    "expiresAt": "2026-12-27T05:57:24.813912Z"
   }
 ]

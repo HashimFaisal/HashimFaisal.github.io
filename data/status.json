@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T02:00:55.297545+00:00",
+  "checked_at": "2026-12-27T08:41:28.448308+00:00",
   "ok": false,
   "passed": 92,
   "total": 96,
@@ -815,7 +815,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "0.2.3",
+      "version": "0.2.4",
       "manifest_id": "org.thesubtitledb.stremio",
       "url": "https://api.thesubtitledb.org/integrations/stremio/manifest.json",
       "failure_code": "healthy",
@@ -2069,19 +2069,18 @@
   "change_summary": {
     "count": 1,
     "by_type": {
-      "release": 1
+      "version": 1
     },
     "events": [
       {
-        "date": "2026-12-27T02:00:55.298404+00:00",
-        "type": "release",
-        "channel": "beta",
-        "title": "صدور تحديث Nuvio: 1.1.0-beta.12",
-        "detail": "الإصدار السابق كان 1.1.0-beta.11.",
-        "source": "Nuvio App",
-        "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.12",
-        "old_version": "1.1.0-beta.11",
-        "new_version": "1.1.0-beta.12"
+        "date": "2026-12-27T08:41:28.449157+00:00",
+        "type": "version",
+        "title": "تحديث إصدار TheSubtitleDB",
+        "detail": "من 0.2.3 إلى 0.2.4.",
+        "source": "TheSubtitleDB",
+        "source_url": "https://api.thesubtitledb.org/integrations/stremio/manifest.json",
+        "old_version": "0.2.3",
+        "new_version": "0.2.4"
       }
     ]
   },
