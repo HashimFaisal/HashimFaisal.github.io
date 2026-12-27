@@ -2,15 +2,6 @@
   {
     "date": "2026-12-07T13:03:09.403339+00:00",
     "type": "added",
-    "title": "إضافة مصدر جديد: Peario",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "Peario",
-    "source_url": "https://addon.peario.xyz/manifest.json",
-    "new_version": "0.1.0"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
     "title": "إضافة مصدر جديد: Streaming Catalogs",
     "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
     "source": "Streaming Catalogs",
@@ -982,5 +973,16 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.31.23",
     "new_version": "2.31.25"
+  },
+  {
+    "date": "2026-12-27T02:00:55.298404+00:00",
+    "type": "release",
+    "channel": "beta",
+    "title": "صدور تحديث Nuvio: 1.1.0-beta.12",
+    "detail": "الإصدار السابق كان 1.1.0-beta.11.",
+    "source": "Nuvio App",
+    "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.12",
+    "old_version": "1.1.0-beta.11",
+    "new_version": "1.1.0-beta.12"
   }
 ]
