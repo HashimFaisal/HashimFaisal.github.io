@@ -1,5 +1,35 @@
 [
   {
+    "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.12",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Mobile: 1.1.0-beta.12",
+      "en": "New Nuvio Mobile app release: 1.1.0-beta.12"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Mobile برقم 1.1.0-beta.12. اضغط للتفاصيل.",
+      "en": "A new Nuvio Mobile release (1.1.0-beta.12) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.12",
+    "publishedAt": "2026-12-27T01:32:08.568539Z",
+    "expiresAt": "2026-12-28T01:32:08.568539Z"
+  },
+  {
+    "id": "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.12",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Mobile for iOS: 1.1.0-beta.12",
+      "en": "New Nuvio Mobile for iOS app release: 1.1.0-beta.12"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Mobile for iOS برقم 1.1.0-beta.12. اضغط للتفاصيل.",
+      "en": "A new Nuvio Mobile for iOS release (1.1.0-beta.12) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.12",
+    "publishedAt": "2026-12-27T01:32:08.568539Z",
+    "expiresAt": "2026-12-28T01:32:08.568539Z"
+  },
+  {
     "id": "addon:StremList:version:2.31.25",
     "type": "addon",
     "title": {
@@ -73,20 +103,5 @@
     "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.11",
     "publishedAt": "2026-12-26T05:57:24.813912Z",
     "expiresAt": "2026-12-27T05:57:24.813912Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.19",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.19",
-      "en": "StremList updated to version 2.31.19"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.18 إلى 2.31.19.",
-      "en": "Updated from version 2.31.18 to 2.31.19."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-26T01:03:33.855417Z",
-    "expiresAt": "2026-12-27T01:03:33.855417Z"
   }
 ]
