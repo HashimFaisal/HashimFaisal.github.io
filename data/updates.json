@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.12",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.12",
+      "en": "New Nuvio Enhanced app release: 1.1.0-beta.12"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.12. اضغط للتفاصيل.",
+      "en": "A new Nuvio Enhanced release (1.1.0-beta.12) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.12",
+    "publishedAt": "2026-12-27T16:14:17.555426Z",
+    "expiresAt": "2026-12-28T16:14:17.555426Z"
+  },
+  {
     "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.10.1",
     "type": "app",
     "title": {
