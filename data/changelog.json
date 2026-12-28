@@ -2,15 +2,6 @@
   {
     "date": "2026-12-07T13:03:09.403339+00:00",
     "type": "added",
-    "title": "إضافة مصدر جديد: TMDB Collections",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "TMDB Collections",
-    "source_url": "https://61ab9c85a149-tmdb-collections.baby-beamup.club/manifest.json",
-    "new_version": "2.2.1"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
     "title": "إضافة مصدر جديد: Animes' season",
     "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
     "source": "Animes' season",
@@ -988,5 +979,15 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.31.25",
     "new_version": "2.31.27"
+  },
+  {
+    "date": "2026-12-28T00:01:39.361605+00:00",
+    "type": "status",
+    "title": "تغيرت حالة Nuvio Catalog",
+    "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
+    "source": "Nuvio Catalog",
+    "source_url": "https://catalog.nuvio.tv/manifest.json",
+    "old_status": "unavailable",
+    "new_status": "available"
   }
 ]

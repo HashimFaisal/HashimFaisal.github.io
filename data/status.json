@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-27T20:12:08.241261+00:00",
+  "checked_at": "2026-12-28T00:01:39.360747+00:00",
   "ok": false,
-  "passed": 91,
+  "passed": 92,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
-    "healthy": 45,
-    "failed": 5
+    "healthy": 46,
+    "failed": 4
   },
   "source_retrieval": {
     "tested": 3,
@@ -689,24 +689,13 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "5 failure(s): categories 1 missing_resource, 3 network, 1 upstream.",
+  "diagnostic_summary": "4 failure(s): categories 1 missing_resource, 2 network, 1 upstream.",
   "failure_categories": [
     "missing_resource",
     "network",
     "upstream"
   ],
   "diagnostics": [
-    {
-      "name": "Nuvio Catalog",
-      "type": "manifest",
-      "ok": false,
-      "error": "The read operation timed out",
-      "url": "https://catalog.nuvio.tv/manifest.json",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
-    },
     {
       "name": "IMDB Catalogs",
       "type": "manifest",
@@ -876,13 +865,15 @@
     {
       "name": "Nuvio Catalog",
       "type": "manifest",
-      "ok": false,
-      "error": "The read operation timed out",
+      "ok": true,
+      "http_status": 200,
+      "version": "1.2.0",
+      "manifest_id": "com.nuvio.tmdb.catalogs",
       "url": "https://catalog.nuvio.tv/manifest.json",
-      "failure_code": "timeout",
-      "failure_category": "network",
-      "severity": "warning",
-      "recommended_action": "Retry after a short delay; check network reachability if persistent."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "The Movie Database Addon",
@@ -2076,56 +2067,28 @@
     }
   ],
   "change_summary": {
-    "count": 3,
+    "count": 1,
     "by_type": {
-      "status": 1,
-      "version": 2
+      "status": 1
     },
     "events": [
       {
-        "date": "2026-12-27T20:12:08.241912+00:00",
+        "date": "2026-12-28T00:01:39.361605+00:00",
         "type": "status",
         "title": "تغيرت حالة Nuvio Catalog",
-        "detail": "الحالة السابقة: متاح. الحالة الجديدة: متعطل.",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
         "source": "Nuvio Catalog",
         "source_url": "https://catalog.nuvio.tv/manifest.json",
-        "old_status": "available",
-        "new_status": "unavailable"
-      },
-      {
-        "date": "2026-12-27T20:12:08.241912+00:00",
-        "type": "version",
-        "title": "تحديث إصدار RosettaSubs",
-        "detail": "من 1.1.8 إلى 1.2.0.",
-        "source": "RosettaSubs",
-        "source_url": "https://rosettasubs.onrender.com/manifest.json",
-        "old_version": "1.1.8",
-        "new_version": "1.2.0"
-      },
-      {
-        "date": "2026-12-27T20:12:08.241912+00:00",
-        "type": "version",
-        "title": "تحديث إصدار StremList",
-        "detail": "من 2.31.25 إلى 2.31.27.",
-        "source": "StremList",
-        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-        "old_version": "2.31.25",
-        "new_version": "2.31.27"
+        "old_status": "unavailable",
+        "new_status": "available"
       }
     ]
   },
-  "change_count": 3,
+  "change_count": 1,
   "proactive_monitoring": {
     "status": "critical",
-    "alert_count": 5,
+    "alert_count": 4,
     "alerts": [
-      {
-        "severity": "medium",
-        "code": "timeout",
-        "resource": "Nuvio Catalog",
-        "message": "The read operation timed out",
-        "recommended_action": "Retry after a short delay; check network reachability if persistent."
-      },
       {
         "severity": "medium",
         "code": "timeout",
@@ -2155,46 +2118,23 @@
         "recommended_action": "Check DNS resolution and network connectivity."
       }
     ],
-    "summary": "5 warning(s) detected; 1 high-priority."
+    "summary": "4 warning(s) detected; 1 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 5,
+      "evaluated_failure_count": 4,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 5,
+    "risk_count": 4,
     "high_risk_count": 4,
-    "medium_risk_count": 1,
+    "medium_risk_count": 0,
     "risks": [
-      {
-        "resource": "Nuvio Catalog",
-        "score": 50,
-        "level": "medium",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 0,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "recurring_outage_history"
-        ],
-        "confidence": "medium",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "Medium confidence from 2 distinct signal(s): current_check_failed, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry after a short delay; check network reachability if persistent.",
-        "previous_score": null,
-        "score_delta": null,
-        "trend": "new",
-        "trend_basis": "No matching risk in the previous forecast; baseline for trend comparison."
-      },
       {
         "resource": "IMDB Catalogs",
         "score": 75,
@@ -2297,12 +2237,14 @@
       "previous_total_score": 300,
       "current_total_score": 300,
       "total_score_delta": 0,
-      "new_count": 1,
+      "new_count": 0,
       "worsening_count": 0,
       "improving_count": 0,
       "stable_count": 4,
       "baseline_count": 0,
-      "resolved_resources": [],
+      "resolved_resources": [
+        "Nuvio Catalog"
+      ],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
