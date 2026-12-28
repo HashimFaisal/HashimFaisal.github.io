@@ -118,50 +118,5 @@
     "url": "https://api.thesubtitledb.org/integrations/stremio/manifest.json",
     "publishedAt": "2026-12-27T08:41:28.449157Z",
     "expiresAt": "2026-12-28T08:41:28.449157Z"
-  },
-  {
-    "id": "app:release:beta:1.1.0-beta.12",
-    "type": "app",
-    "title": {
-      "ar": "نسخة تجريبية جديدة من Nuvio: 1.1.0-beta.12",
-      "en": "New Nuvio beta release: 1.1.0-beta.12"
-    },
-    "description": {
-      "ar": "أصبحت النسخة التجريبية من Nuvio 1.1.0-beta.12 متاحة للتجربة.",
-      "en": "Nuvio beta version 1.1.0-beta.12 is now available for testing."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.12",
-    "publishedAt": "2026-12-27T02:00:55.298404Z",
-    "expiresAt": "2026-12-28T02:00:55.298404Z"
-  },
-  {
-    "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.12",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Mobile: 1.1.0-beta.12",
-      "en": "New Nuvio Mobile app release: 1.1.0-beta.12"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Mobile برقم 1.1.0-beta.12. اضغط للتفاصيل.",
-      "en": "A new Nuvio Mobile release (1.1.0-beta.12) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.12",
-    "publishedAt": "2026-12-27T01:32:08.568539Z",
-    "expiresAt": "2026-12-28T01:32:08.568539Z"
-  },
-  {
-    "id": "app:download-release:nuvio-mobile-for-ios:NuvioMedia/NuvioMobile:1.1.0-beta.12",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Mobile for iOS: 1.1.0-beta.12",
-      "en": "New Nuvio Mobile for iOS app release: 1.1.0-beta.12"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Mobile for iOS برقم 1.1.0-beta.12. اضغط للتفاصيل.",
-      "en": "A new Nuvio Mobile for iOS release (1.1.0-beta.12) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.12",
-    "publishedAt": "2026-12-27T01:32:08.568539Z",
-    "expiresAt": "2026-12-28T01:32:08.568539Z"
   }
 ]

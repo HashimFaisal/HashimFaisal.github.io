@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T00:01:39.360747+00:00",
+  "checked_at": "2026-12-28T06:02:17.463102+00:00",
   "ok": false,
   "passed": 92,
   "total": 96,
@@ -439,10 +439,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.10.1/app-full-arm64-v8a-release.apk",
+        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.10.2/app-full-arm64-v8a-release.apk",
         "card": "Nuvio Arc",
         "label": "تنزيل APK · ARM64",
-        "tag": "1.2.0-arc.10.1",
+        "tag": "1.2.0-arc.10.2",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -454,10 +454,10 @@
         "ok": true,
         "http_status": 200,
         "size_bytes": null,
-        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.10.1/app-full-armeabi-v7a-release.apk",
+        "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.10.2/app-full-armeabi-v7a-release.apk",
         "card": "Nuvio Arc",
         "label": "تنزيل APK · ARMv7",
-        "tag": "1.2.0-arc.10.1",
+        "tag": "1.2.0-arc.10.2",
         "failure_code": "healthy",
         "failure_category": "healthy",
         "severity": "info",
@@ -1747,10 +1747,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.10.1/app-full-arm64-v8a-release.apk",
+      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.10.2/app-full-arm64-v8a-release.apk",
       "card": "Nuvio Arc",
       "label": "تنزيل APK · ARM64",
-      "tag": "1.2.0-arc.10.1",
+      "tag": "1.2.0-arc.10.2",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -1762,10 +1762,10 @@
       "ok": true,
       "http_status": 200,
       "size_bytes": null,
-      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.10.1/app-full-armeabi-v7a-release.apk",
+      "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.10.2/app-full-armeabi-v7a-release.apk",
       "card": "Nuvio Arc",
       "label": "تنزيل APK · ARMv7",
-      "tag": "1.2.0-arc.10.1",
+      "tag": "1.2.0-arc.10.2",
       "failure_code": "healthy",
       "failure_category": "healthy",
       "severity": "info",
@@ -2067,24 +2067,11 @@
     }
   ],
   "change_summary": {
-    "count": 1,
-    "by_type": {
-      "status": 1
-    },
-    "events": [
-      {
-        "date": "2026-12-28T00:01:39.361605+00:00",
-        "type": "status",
-        "title": "تغيرت حالة Nuvio Catalog",
-        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
-        "source": "Nuvio Catalog",
-        "source_url": "https://catalog.nuvio.tv/manifest.json",
-        "old_status": "unavailable",
-        "new_status": "available"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 1,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "critical",
     "alert_count": 4,
@@ -2242,9 +2229,7 @@
       "improving_count": 0,
       "stable_count": 4,
       "baseline_count": 0,
-      "resolved_resources": [
-        "Nuvio Catalog"
-      ],
+      "resolved_resources": [],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
