@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T06:02:17.463102+00:00",
+  "checked_at": "2026-12-28T16:22:07.111914+00:00",
   "ok": false,
   "passed": 92,
   "total": 96,
@@ -841,7 +841,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "1.20261221.0901",
+      "version": "1.20261228.0901",
       "manifest_id": "com.digok.nuvio.catalog",
       "url": "https://digok.github.io/nuvio-catalog/manifest.json",
       "failure_code": "healthy",
@@ -1010,7 +1010,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.0.8",
+      "version": "2.0.9",
       "manifest_id": "org.pictorium.3JC6nzYt",
       "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
       "failure_code": "healthy",
@@ -1075,7 +1075,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.31.27",
+      "version": "2.31.33",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -2067,11 +2067,44 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 3,
+    "by_type": {
+      "version": 3
+    },
+    "events": [
+      {
+        "date": "2026-12-28T16:22:07.113002+00:00",
+        "type": "version",
+        "title": "تحديث إصدار Rodrigo's Catalog",
+        "detail": "من 1.20261221.0901 إلى 1.20261228.0901.",
+        "source": "Rodrigo's Catalog",
+        "source_url": "https://digok.github.io/nuvio-catalog/manifest.json",
+        "old_version": "1.20261221.0901",
+        "new_version": "1.20261228.0901"
+      },
+      {
+        "date": "2026-12-28T16:22:07.113002+00:00",
+        "type": "version",
+        "title": "تحديث إصدار Pictorium",
+        "detail": "من 2.0.8 إلى 2.0.9.",
+        "source": "Pictorium",
+        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+        "old_version": "2.0.8",
+        "new_version": "2.0.9"
+      },
+      {
+        "date": "2026-12-28T16:22:07.113002+00:00",
+        "type": "version",
+        "title": "تحديث إصدار StremList",
+        "detail": "من 2.31.27 إلى 2.31.33.",
+        "source": "StremList",
+        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+        "old_version": "2.31.27",
+        "new_version": "2.31.33"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 3,
   "proactive_monitoring": {
     "status": "critical",
     "alert_count": 4,

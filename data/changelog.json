@@ -2,33 +2,6 @@
   {
     "date": "2026-12-07T13:03:09.403339+00:00",
     "type": "added",
-    "title": "إضافة مصدر جديد: Animes' season",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "Animes' season",
-    "source_url": "https://victorgveloso.github.io/animes-season-addon/manifest.json",
-    "new_version": "1.21.1"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: MCU Timeline – Official Chronology",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "MCU Timeline – Official Chronology",
-    "source_url": "https://0f9587522331-mcu-timeline-stremio-addon.baby-beamup.club/manifest.json",
-    "new_version": "3.3.0"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: DC Timeline",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "DC Timeline",
-    "source_url": "https://dc-timeline-stremio.onrender.com/manifest.json",
-    "new_version": "3.2.0"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
     "title": "إضافة مصدر جديد: Christmas Movies",
     "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
     "source": "Christmas Movies",
@@ -989,5 +962,35 @@
     "source_url": "https://catalog.nuvio.tv/manifest.json",
     "old_status": "unavailable",
     "new_status": "available"
+  },
+  {
+    "date": "2026-12-28T16:22:07.113002+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Rodrigo's Catalog",
+    "detail": "من 1.20261221.0901 إلى 1.20261228.0901.",
+    "source": "Rodrigo's Catalog",
+    "source_url": "https://digok.github.io/nuvio-catalog/manifest.json",
+    "old_version": "1.20261221.0901",
+    "new_version": "1.20261228.0901"
+  },
+  {
+    "date": "2026-12-28T16:22:07.113002+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Pictorium",
+    "detail": "من 2.0.8 إلى 2.0.9.",
+    "source": "Pictorium",
+    "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "old_version": "2.0.8",
+    "new_version": "2.0.9"
+  },
+  {
+    "date": "2026-12-28T16:22:07.113002+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.31.27 إلى 2.31.33.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.31.27",
+    "new_version": "2.31.33"
   }
 ]

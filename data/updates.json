@@ -1,5 +1,50 @@
 [
   {
+    "id": "addon:Rodrigo's Catalog:version:1.20261228.0901",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Rodrigo's Catalog إلى الإصدار 1.20261228.0901",
+      "en": "Rodrigo's Catalog updated to version 1.20261228.0901"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.20261221.0901 إلى 1.20261228.0901.",
+      "en": "Updated from version 1.20261221.0901 to 1.20261228.0901."
+    },
+    "url": "https://digok.github.io/nuvio-catalog/manifest.json",
+    "publishedAt": "2026-12-28T16:22:07.113002Z",
+    "expiresAt": "2026-12-29T16:22:07.113002Z"
+  },
+  {
+    "id": "addon:Pictorium:version:2.0.9",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Pictorium إلى الإصدار 2.0.9",
+      "en": "Pictorium updated to version 2.0.9"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.0.8 إلى 2.0.9.",
+      "en": "Updated from version 2.0.8 to 2.0.9."
+    },
+    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "publishedAt": "2026-12-28T16:22:07.113002Z",
+    "expiresAt": "2026-12-29T16:22:07.113002Z"
+  },
+  {
+    "id": "addon:StremList:version:2.31.33",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.31.33",
+      "en": "StremList updated to version 2.31.33"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.31.27 إلى 2.31.33.",
+      "en": "Updated from version 2.31.27 to 2.31.33."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-28T16:22:07.113002Z",
+    "expiresAt": "2026-12-29T16:22:07.113002Z"
+  },
+  {
     "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.10.2",
     "type": "app",
     "title": {
@@ -73,50 +118,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-27T20:12:08.241912Z",
     "expiresAt": "2026-12-28T20:12:08.241912Z"
-  },
-  {
-    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.12",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.12",
-      "en": "New Nuvio Enhanced app release: 1.1.0-beta.12"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.12. اضغط للتفاصيل.",
-      "en": "A new Nuvio Enhanced release (1.1.0-beta.12) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.12",
-    "publishedAt": "2026-12-27T16:14:17.555426Z",
-    "expiresAt": "2026-12-28T16:14:17.555426Z"
-  },
-  {
-    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.10.1",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.10.1",
-      "en": "New Nuvio Arc app release: 1.2.0-arc.10.1"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.10.1. اضغط للتفاصيل.",
-      "en": "A new Nuvio Arc release (1.2.0-arc.10.1) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.10.1",
-    "publishedAt": "2026-12-27T08:52:35.432685Z",
-    "expiresAt": "2026-12-28T08:52:35.432685Z"
-  },
-  {
-    "id": "addon:TheSubtitleDB:version:0.2.4",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث TheSubtitleDB إلى الإصدار 0.2.4",
-      "en": "TheSubtitleDB updated to version 0.2.4"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 0.2.3 إلى 0.2.4.",
-      "en": "Updated from version 0.2.3 to 0.2.4."
-    },
-    "url": "https://api.thesubtitledb.org/integrations/stremio/manifest.json",
-    "publishedAt": "2026-12-27T08:41:28.449157Z",
-    "expiresAt": "2026-12-28T08:41:28.449157Z"
   }
 ]
