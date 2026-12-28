@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-arc:ysosrs123/NuvioTV-Fork:1.2.0-arc.10.2",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Arc: 1.2.0-arc.10.2",
+      "en": "New Nuvio Arc app release: 1.2.0-arc.10.2"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Arc برقم 1.2.0-arc.10.2. اضغط للتفاصيل.",
+      "en": "A new Nuvio Arc release (1.2.0-arc.10.2) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.10.2",
+    "publishedAt": "2026-12-28T01:10:47.364623Z",
+    "expiresAt": "2026-12-29T01:10:47.364623Z"
+  },
+  {
     "id": "addon:Nuvio Catalog:status:unavailable-to-available:2026-12-28T00:01:39.361605+00:00",
     "type": "addon",
     "title": {
