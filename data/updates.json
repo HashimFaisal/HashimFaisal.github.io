@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:CinemaBox:version:2.9.1",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث CinemaBox إلى الإصدار 2.9.1",
+      "en": "CinemaBox updated to version 2.9.1"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.9.0 إلى 2.9.1.",
+      "en": "Updated from version 2.9.0 to 2.9.1."
+    },
+    "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+    "publishedAt": "2026-12-29T16:29:49.902700Z",
+    "expiresAt": "2026-12-30T16:29:49.902700Z"
+  },
+  {
+    "id": "addon:Pictorium:version:2.1.0",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Pictorium إلى الإصدار 2.1.0",
+      "en": "Pictorium updated to version 2.1.0"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.0.9 إلى 2.1.0.",
+      "en": "Updated from version 2.0.9 to 2.1.0."
+    },
+    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
+    "publishedAt": "2026-12-29T16:29:49.902700Z",
+    "expiresAt": "2026-12-30T16:29:49.902700Z"
+  },
+  {
     "id": "app:download-release:nuvio-mobile:NuvioMedia/NuvioMobile:1.1.0-beta.13",
     "type": "app",
     "title": {
@@ -73,50 +103,5 @@
     "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "publishedAt": "2026-12-29T00:49:16.935148Z",
     "expiresAt": "2026-12-30T00:49:16.935148Z"
-  },
-  {
-    "id": "addon:Rodrigo's Catalog:version:1.20261228.0901",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث Rodrigo's Catalog إلى الإصدار 1.20261228.0901",
-      "en": "Rodrigo's Catalog updated to version 1.20261228.0901"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.20261221.0901 إلى 1.20261228.0901.",
-      "en": "Updated from version 1.20261221.0901 to 1.20261228.0901."
-    },
-    "url": "https://digok.github.io/nuvio-catalog/manifest.json",
-    "publishedAt": "2026-12-28T16:22:07.113002Z",
-    "expiresAt": "2026-12-29T16:22:07.113002Z"
-  },
-  {
-    "id": "addon:Pictorium:version:2.0.9",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث Pictorium إلى الإصدار 2.0.9",
-      "en": "Pictorium updated to version 2.0.9"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.0.8 إلى 2.0.9.",
-      "en": "Updated from version 2.0.8 to 2.0.9."
-    },
-    "url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
-    "publishedAt": "2026-12-28T16:22:07.113002Z",
-    "expiresAt": "2026-12-29T16:22:07.113002Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.33",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.33",
-      "en": "StremList updated to version 2.31.33"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.27 إلى 2.31.33.",
-      "en": "Updated from version 2.31.27 to 2.31.33."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-28T16:22:07.113002Z",
-    "expiresAt": "2026-12-29T16:22:07.113002Z"
   }
 ]
