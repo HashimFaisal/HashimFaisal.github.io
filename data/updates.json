@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:StremList:version:2.31.39",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث StremList إلى الإصدار 2.31.39",
+      "en": "StremList updated to version 2.31.39"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.31.33 إلى 2.31.39.",
+      "en": "Updated from version 2.31.33 to 2.31.39."
+    },
+    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "publishedAt": "2026-12-29T00:49:16.935148Z",
+    "expiresAt": "2026-12-30T00:49:16.935148Z"
+  },
+  {
     "id": "addon:Rodrigo's Catalog:version:1.20261228.0901",
     "type": "addon",
     "title": {
@@ -58,65 +73,5 @@
     "url": "https://github.com/ysosrs123/NuvioTV-Fork/releases/tag/1.2.0-arc.10.2",
     "publishedAt": "2026-12-28T01:10:47.364623Z",
     "expiresAt": "2026-12-29T01:10:47.364623Z"
-  },
-  {
-    "id": "addon:Nuvio Catalog:status:unavailable-to-available:2026-12-28T00:01:39.361605+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: Nuvio Catalog",
-      "en": "Source is back online: Nuvio Catalog"
-    },
-    "description": {
-      "ar": "عاد Nuvio Catalog للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "Nuvio Catalog is responding successfully again after an outage."
-    },
-    "url": "https://catalog.nuvio.tv/manifest.json",
-    "publishedAt": "2026-12-28T00:01:39.361605Z",
-    "expiresAt": "2026-12-29T00:01:39.361605Z"
-  },
-  {
-    "id": "addon:Nuvio Catalog:status:available-to-unavailable:2026-12-27T20:12:08.241912+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "تعطل المصدر: Nuvio Catalog",
-      "en": "Source is unavailable: Nuvio Catalog"
-    },
-    "description": {
-      "ar": "فشل فحص Nuvio Catalog بعد أن كان متاحاً.",
-      "en": "Nuvio Catalog failed its health check after being available."
-    },
-    "url": "https://catalog.nuvio.tv/manifest.json",
-    "publishedAt": "2026-12-27T20:12:08.241912Z",
-    "expiresAt": "2026-12-28T20:12:08.241912Z"
-  },
-  {
-    "id": "addon:RosettaSubs:version:1.2.0",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث RosettaSubs إلى الإصدار 1.2.0",
-      "en": "RosettaSubs updated to version 1.2.0"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 1.1.8 إلى 1.2.0.",
-      "en": "Updated from version 1.1.8 to 1.2.0."
-    },
-    "url": "https://rosettasubs.onrender.com/manifest.json",
-    "publishedAt": "2026-12-27T20:12:08.241912Z",
-    "expiresAt": "2026-12-28T20:12:08.241912Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.27",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.27",
-      "en": "StremList updated to version 2.31.27"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.25 إلى 2.31.27.",
-      "en": "Updated from version 2.31.25 to 2.31.27."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-27T20:12:08.241912Z",
-    "expiresAt": "2026-12-28T20:12:08.241912Z"
   }
 ]

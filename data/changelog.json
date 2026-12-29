@@ -2,15 +2,6 @@
   {
     "date": "2026-12-07T13:03:09.403339+00:00",
     "type": "added",
-    "title": "إضافة مصدر جديد: Christmas Movies",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "Christmas Movies",
-    "source_url": "https://cinemeta-catalogs.strem.io/christmaspopular/manifest.json",
-    "new_version": "1.0.0"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
     "title": "إضافة مصدر جديد: AIOCatalogs",
     "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
     "source": "AIOCatalogs",
@@ -992,5 +983,15 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.31.27",
     "new_version": "2.31.33"
+  },
+  {
+    "date": "2026-12-29T00:49:16.935148+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.31.33 إلى 2.31.39.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.31.33",
+    "new_version": "2.31.39"
   }
 ]
