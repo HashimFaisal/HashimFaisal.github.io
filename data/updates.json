@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:release:beta:1.1.0-beta.13",
+    "type": "app",
+    "title": {
+      "ar": "نسخة تجريبية جديدة من Nuvio: 1.1.0-beta.13",
+      "en": "New Nuvio beta release: 1.1.0-beta.13"
+    },
+    "description": {
+      "ar": "أصبحت النسخة التجريبية من Nuvio 1.1.0-beta.13 متاحة للتجربة.",
+      "en": "Nuvio beta version 1.1.0-beta.13 is now available for testing."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.13",
+    "publishedAt": "2026-12-29T08:02:14.078462Z",
+    "expiresAt": "2026-12-30T08:02:14.078462Z"
+  },
+  {
     "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.11",
     "type": "app",
     "title": {

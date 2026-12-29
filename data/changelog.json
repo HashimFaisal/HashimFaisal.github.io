@@ -2,15 +2,6 @@
   {
     "date": "2026-12-07T13:03:09.403339+00:00",
     "type": "added",
-    "title": "إضافة مصدر جديد: AIOCatalogs",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "AIOCatalogs",
-    "source_url": "https://aio.pantelx.com/manifest.json",
-    "new_version": "1.5.1"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
     "title": "إضافة مصدر جديد: Watch Atlas",
     "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
     "source": "Watch Atlas",
@@ -993,5 +984,16 @@
     "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
     "old_version": "2.31.33",
     "new_version": "2.31.39"
+  },
+  {
+    "date": "2026-12-29T08:02:14.078462+00:00",
+    "type": "release",
+    "channel": "beta",
+    "title": "صدور تحديث Nuvio: 1.1.0-beta.13",
+    "detail": "الإصدار السابق كان 1.1.0-beta.12.",
+    "source": "Nuvio App",
+    "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.13",
+    "old_version": "1.1.0-beta.12",
+    "new_version": "1.1.0-beta.13"
   }
 ]
