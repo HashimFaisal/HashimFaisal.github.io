@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.13",
+    "type": "app",
+    "title": {
+      "ar": "تحديث جديد لتطبيق Nuvio Enhanced: 1.1.0-beta.13",
+      "en": "New Nuvio Enhanced app release: 1.1.0-beta.13"
+    },
+    "description": {
+      "ar": "صدر إصدار جديد من Nuvio Enhanced برقم 1.1.0-beta.13. اضغط للتفاصيل.",
+      "en": "A new Nuvio Enhanced release (1.1.0-beta.13) is available. Open the release notes for details."
+    },
+    "url": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/tag/1.1.0-beta.13",
+    "publishedAt": "2026-12-29T18:52:02.920979Z",
+    "expiresAt": "2026-12-30T18:52:02.920979Z"
+  },
+  {
     "id": "addon:CinemaBox:version:2.9.1",
     "type": "addon",
     "title": {
