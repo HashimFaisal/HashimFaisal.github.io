@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:RosettaSubs:version:1.3.0",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث RosettaSubs إلى الإصدار 1.3.0",
+      "en": "RosettaSubs updated to version 1.3.0"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.2.0 إلى 1.3.0.",
+      "en": "Updated from version 1.2.0 to 1.3.0."
+    },
+    "url": "https://rosettasubs.onrender.com/manifest.json",
+    "publishedAt": "2026-12-29T22:24:09.148062Z",
+    "expiresAt": "2026-12-30T22:24:09.148062Z"
+  },
+  {
     "id": "app:download-release:nuvio-enhanced:luqmanfadlli/NuvioMobile-Enhanced:1.1.0-beta.13",
     "type": "app",
     "title": {
