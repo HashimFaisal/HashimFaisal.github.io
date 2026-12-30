@@ -2,15 +2,6 @@
   {
     "date": "2026-12-07T13:03:09.403339+00:00",
     "type": "added",
-    "title": "إضافة مصدر جديد: SubSync",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "SubSync",
-    "source_url": "https://aa70b04b669d-subsync.baby-beamup.club/manifest.json",
-    "new_version": "0.2.0"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
     "title": "إضافة مصدر جديد: Trakt Tv",
     "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
     "source": "Trakt Tv",
@@ -999,5 +990,15 @@
     "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
     "old_version": "2.9.1",
     "new_version": "2.10.0"
+  },
+  {
+    "date": "2026-12-30T23:33:08.125202+00:00",
+    "type": "version",
+    "title": "تحديث إصدار StremList",
+    "detail": "من 2.31.39 إلى 2.31.40.",
+    "source": "StremList",
+    "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+    "old_version": "2.31.39",
+    "new_version": "2.31.40"
   }
 ]

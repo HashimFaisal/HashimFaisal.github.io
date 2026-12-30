@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T18:00:55.009147+00:00",
+  "checked_at": "2026-12-30T23:33:08.124094+00:00",
   "ok": false,
   "passed": 92,
   "total": 96,
@@ -1075,7 +1075,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.31.39",
+      "version": "2.31.40",
       "manifest_id": "com.stremlist.fc69e82a393cea05",
       "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
       "failure_code": "healthy",
@@ -2067,11 +2067,24 @@
     }
   ],
   "change_summary": {
-    "count": 0,
-    "by_type": {},
-    "events": []
+    "count": 1,
+    "by_type": {
+      "version": 1
+    },
+    "events": [
+      {
+        "date": "2026-12-30T23:33:08.125202+00:00",
+        "type": "version",
+        "title": "تحديث إصدار StremList",
+        "detail": "من 2.31.39 إلى 2.31.40.",
+        "source": "StremList",
+        "source_url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
+        "old_version": "2.31.39",
+        "new_version": "2.31.40"
+      }
+    ]
   },
-  "change_count": 0,
+  "change_count": 1,
   "proactive_monitoring": {
     "status": "critical",
     "alert_count": 4,
