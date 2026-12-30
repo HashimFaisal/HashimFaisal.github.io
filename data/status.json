@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T22:24:09.147021+00:00",
+  "checked_at": "2026-12-30T02:59:45.650430+00:00",
   "ok": false,
   "passed": 92,
   "total": 96,
@@ -763,7 +763,7 @@
       "type": "manifest",
       "ok": true,
       "http_status": 200,
-      "version": "2.9.1",
+      "version": "2.10.0",
       "manifest_id": "cinemabox",
       "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
       "failure_code": "healthy",
@@ -2073,14 +2073,14 @@
     },
     "events": [
       {
-        "date": "2026-12-29T22:24:09.148062+00:00",
+        "date": "2026-12-30T02:59:45.651183+00:00",
         "type": "version",
-        "title": "تحديث إصدار RosettaSubs",
-        "detail": "من 1.2.0 إلى 1.3.0.",
-        "source": "RosettaSubs",
-        "source_url": "https://rosettasubs.onrender.com/manifest.json",
-        "old_version": "1.2.0",
-        "new_version": "1.3.0"
+        "title": "تحديث إصدار CinemaBox",
+        "detail": "من 2.9.1 إلى 2.10.0.",
+        "source": "CinemaBox",
+        "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+        "old_version": "2.9.1",
+        "new_version": "2.10.0"
       }
     ]
   },

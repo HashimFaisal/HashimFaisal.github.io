@@ -1,5 +1,20 @@
 [
   {
+    "id": "addon:CinemaBox:version:2.10.0",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث CinemaBox إلى الإصدار 2.10.0",
+      "en": "CinemaBox updated to version 2.10.0"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 2.9.1 إلى 2.10.0.",
+      "en": "Updated from version 2.9.1 to 2.10.0."
+    },
+    "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
+    "publishedAt": "2026-12-30T02:59:45.651183Z",
+    "expiresAt": "2026-12-31T02:59:45.651183Z"
+  },
+  {
     "id": "addon:RosettaSubs:version:1.3.0",
     "type": "addon",
     "title": {
@@ -103,35 +118,5 @@
     "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0-beta.13",
     "publishedAt": "2026-12-29T08:02:14.078462Z",
     "expiresAt": "2026-12-30T08:02:14.078462Z"
-  },
-  {
-    "id": "app:download-release:nuvio-tv:NuvioMedia/NuvioTV:1.2.0-beta.11",
-    "type": "app",
-    "title": {
-      "ar": "تحديث جديد لتطبيق Nuvio TV: 1.2.0-beta.11",
-      "en": "New Nuvio TV app release: 1.2.0-beta.11"
-    },
-    "description": {
-      "ar": "صدر إصدار جديد من Nuvio TV برقم 1.2.0-beta.11. اضغط للتفاصيل.",
-      "en": "A new Nuvio TV release (1.2.0-beta.11) is available. Open the release notes for details."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioTV/releases/tag/1.2.0-beta.11",
-    "publishedAt": "2026-12-29T02:26:40.491594Z",
-    "expiresAt": "2026-12-30T02:26:40.491594Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.39",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.39",
-      "en": "StremList updated to version 2.31.39"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.33 إلى 2.31.39.",
-      "en": "Updated from version 2.31.33 to 2.31.39."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-29T00:49:16.935148Z",
-    "expiresAt": "2026-12-30T00:49:16.935148Z"
   }
 ]
