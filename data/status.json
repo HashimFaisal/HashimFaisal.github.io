@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T02:59:45.650430+00:00",
+  "checked_at": "2026-12-30T10:33:07.084526+00:00",
   "ok": false,
   "passed": 92,
   "total": 96,
@@ -2067,24 +2067,11 @@
     }
   ],
   "change_summary": {
-    "count": 1,
-    "by_type": {
-      "version": 1
-    },
-    "events": [
-      {
-        "date": "2026-12-30T02:59:45.651183+00:00",
-        "type": "version",
-        "title": "تحديث إصدار CinemaBox",
-        "detail": "من 2.9.1 إلى 2.10.0.",
-        "source": "CinemaBox",
-        "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
-        "old_version": "2.9.1",
-        "new_version": "2.10.0"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 1,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "critical",
     "alert_count": 4,
