@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T03:54:00.395793+00:00",
+  "checked_at": "2026-12-31T12:05:17.243307+00:00",
   "ok": false,
   "passed": 92,
   "total": 96,
@@ -676,13 +676,13 @@
     ]
   },
   "stable_release": {
-    "tag": "1.0.1",
-    "app_version": "1.0.1",
+    "tag": "1.1.0",
+    "app_version": "1.1.0",
     "channel": "stable",
     "repository": "NuvioMedia/NuvioMobile",
-    "name": "1.0.1",
-    "published_at": "2026-11-21T14:50:47Z",
-    "html_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.0.1"
+    "name": "1.1.0",
+    "published_at": "2026-12-31T11:31:20Z",
+    "html_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0"
   },
   "release_error": null,
   "release_fallback_used": false,
@@ -1986,7 +1986,7 @@
       "type": "release",
       "channel": "stable",
       "ok": true,
-      "tag": "1.0.1",
+      "tag": "1.1.0",
       "error": null,
       "failure_code": "healthy",
       "failure_category": "healthy",
@@ -2069,18 +2069,19 @@
   "change_summary": {
     "count": 1,
     "by_type": {
-      "version": 1
+      "release": 1
     },
     "events": [
       {
-        "date": "2026-12-31T03:54:00.396436+00:00",
-        "type": "version",
-        "title": "تحديث إصدار CinemaBox",
-        "detail": "من 2.10.0 إلى 2.10.1.",
-        "source": "CinemaBox",
-        "source_url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
-        "old_version": "2.10.0",
-        "new_version": "2.10.1"
+        "date": "2026-12-31T12:05:17.244389+00:00",
+        "type": "release",
+        "channel": "stable",
+        "title": "صدور إصدار مستقر من Nuvio: 1.1.0",
+        "detail": "الإصدار المستقر السابق كان 1.0.1.",
+        "source": "Nuvio App",
+        "source_url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0",
+        "old_version": "1.0.1",
+        "new_version": "1.1.0"
       }
     ]
   },

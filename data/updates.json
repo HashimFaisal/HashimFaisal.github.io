@@ -1,5 +1,20 @@
 [
   {
+    "id": "app:release:stable:1.1.0",
+    "type": "app",
+    "title": {
+      "ar": "إصدار مستقر جديد من Nuvio: 1.1.0",
+      "en": "New Nuvio stable release: 1.1.0"
+    },
+    "description": {
+      "ar": "أصبح الإصدار المستقر من Nuvio 1.1.0 متاحاً.",
+      "en": "Nuvio stable version 1.1.0 is now available."
+    },
+    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0",
+    "publishedAt": "2026-12-31T12:05:17.244389Z",
+    "expiresAt": "2027-01-01T12:05:17.244389Z"
+  },
+  {
     "id": "addon:CinemaBox:version:2.10.1",
     "type": "addon",
     "title": {
