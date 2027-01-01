@@ -1,23 +1,5 @@
 [
   {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: DoesTheDogDie (Jump Scares)",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "DoesTheDogDie (Jump Scares)",
-    "source_url": "https://a00f518e60ff-doesthedogdie.baby-beamup.club/manifest.json",
-    "new_version": "1.0.1"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
-    "title": "إضافة مصدر جديد: Discussio",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "Discussio",
-    "source_url": "https://discussio.elfhosted.com/manifest.json",
-    "new_version": "1.4.0"
-  },
-  {
     "date": "2026-12-08T00:51:36.459894+00:00",
     "type": "version",
     "title": "تحديث إصدار Subtitles: Extended",
@@ -1005,5 +987,25 @@
     "source_url": "https://dc-timeline-stremio.onrender.com/manifest.json",
     "old_status": "unavailable",
     "new_status": "available"
+  },
+  {
+    "date": "2027-01-01T17:17:07.135127+00:00",
+    "type": "version",
+    "title": "تحديث إصدار Animes' season",
+    "detail": "من 1.21.1 إلى 1.22.1.",
+    "source": "Animes' season",
+    "source_url": "https://victorgveloso.github.io/animes-season-addon/manifest.json",
+    "old_version": "1.21.1",
+    "new_version": "1.22.1"
+  },
+  {
+    "date": "2027-01-01T17:17:07.135127+00:00",
+    "type": "version",
+    "title": "تحديث إصدار SubSync",
+    "detail": "من 0.2.0 إلى 0.2.1.",
+    "source": "SubSync",
+    "source_url": "https://aa70b04b669d-subsync.baby-beamup.club/manifest.json",
+    "old_version": "0.2.0",
+    "new_version": "0.2.1"
   }
 ]

@@ -1,5 +1,35 @@
 [
   {
+    "id": "addon:Animes' season:version:1.22.1",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث Animes' season إلى الإصدار 1.22.1",
+      "en": "Animes' season updated to version 1.22.1"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 1.21.1 إلى 1.22.1.",
+      "en": "Updated from version 1.21.1 to 1.22.1."
+    },
+    "url": "https://victorgveloso.github.io/animes-season-addon/manifest.json",
+    "publishedAt": "2027-01-01T17:17:07.135127Z",
+    "expiresAt": "2027-01-02T17:17:07.135127Z"
+  },
+  {
+    "id": "addon:SubSync:version:0.2.1",
+    "type": "addon",
+    "title": {
+      "ar": "تحديث SubSync إلى الإصدار 0.2.1",
+      "en": "SubSync updated to version 0.2.1"
+    },
+    "description": {
+      "ar": "تم تحديث الإصدار من 0.2.0 إلى 0.2.1.",
+      "en": "Updated from version 0.2.0 to 0.2.1."
+    },
+    "url": "https://aa70b04b669d-subsync.baby-beamup.club/manifest.json",
+    "publishedAt": "2027-01-01T17:17:07.135127Z",
+    "expiresAt": "2027-01-02T17:17:07.135127Z"
+  },
+  {
     "id": "addon:DC Timeline:status:unavailable-to-available:2027-01-01T01:21:54.875138+00:00",
     "type": "addon",
     "title": {
@@ -88,20 +118,5 @@
     "url": "https://github.com/hackerslash/NuvioTV-Lite/releases/tag/v2.5.3-lite",
     "publishedAt": "2026-12-31T18:49:16.706455Z",
     "expiresAt": "2027-01-01T18:49:16.706455Z"
-  },
-  {
-    "id": "app:release:stable:1.1.0",
-    "type": "app",
-    "title": {
-      "ar": "إصدار مستقر جديد من Nuvio: 1.1.0",
-      "en": "New Nuvio stable release: 1.1.0"
-    },
-    "description": {
-      "ar": "أصبح الإصدار المستقر من Nuvio 1.1.0 متاحاً.",
-      "en": "Nuvio stable version 1.1.0 is now available."
-    },
-    "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0",
-    "publishedAt": "2026-12-31T12:05:17.244389Z",
-    "expiresAt": "2027-01-01T12:05:17.244389Z"
   }
 ]
