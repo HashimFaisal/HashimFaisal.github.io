@@ -103,20 +103,5 @@
     "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
     "publishedAt": "2026-12-31T03:54:00.396436Z",
     "expiresAt": "2027-01-01T03:54:00.396436Z"
-  },
-  {
-    "id": "addon:StremList:version:2.31.40",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث StremList إلى الإصدار 2.31.40",
-      "en": "StremList updated to version 2.31.40"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.31.39 إلى 2.31.40.",
-      "en": "Updated from version 2.31.39 to 2.31.40."
-    },
-    "url": "https://api.stremlist.com/sl_pBMWqhwNW09oljTtzD3Abn/manifest.json",
-    "publishedAt": "2026-12-30T23:33:08.125202Z",
-    "expiresAt": "2026-12-31T23:33:08.125202Z"
   }
 ]
