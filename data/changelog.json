@@ -2,15 +2,6 @@
   {
     "date": "2026-12-07T13:03:09.403339+00:00",
     "type": "added",
-    "title": "إضافة مصدر جديد: Watch Next",
-    "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
-    "source": "Watch Next",
-    "source_url": "https://099757617587-watch-next.baby-beamup.club/manifest.json",
-    "new_version": "0.0.1"
-  },
-  {
-    "date": "2026-12-07T13:03:09.403339+00:00",
-    "type": "added",
     "title": "إضافة مصدر جديد: DoesTheDogDie (Jump Scares)",
     "detail": "تم إدراج Manifest والتحقق من استجابته وصحة بنيته.",
     "source": "DoesTheDogDie (Jump Scares)",
@@ -1004,5 +995,15 @@
     "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
     "old_version": "2.1.0",
     "new_version": "2.1.1"
+  },
+  {
+    "date": "2027-01-01T01:21:54.875138+00:00",
+    "type": "status",
+    "title": "تغيرت حالة DC Timeline",
+    "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
+    "source": "DC Timeline",
+    "source_url": "https://dc-timeline-stremio.onrender.com/manifest.json",
+    "old_status": "unavailable",
+    "new_status": "available"
   }
 ]

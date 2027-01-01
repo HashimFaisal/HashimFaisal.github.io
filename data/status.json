@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-31T19:57:21.168808+00:00",
+  "checked_at": "2027-01-01T01:21:54.874273+00:00",
   "ok": false,
-  "passed": 92,
+  "passed": 93,
   "total": 96,
   "manifest_coverage": {
     "configured": 50,
-    "healthy": 46,
-    "failed": 4
+    "healthy": 47,
+    "failed": 3
   },
   "source_retrieval": {
     "tested": 3,
@@ -689,11 +689,10 @@
   "release_cache_timestamp": null,
   "release_cache_age_seconds": null,
   "release_cache_stale": false,
-  "diagnostic_summary": "4 failure(s): categories 1 missing_resource, 2 network, 1 upstream.",
+  "diagnostic_summary": "3 failure(s): categories 1 missing_resource, 2 network.",
   "failure_categories": [
     "missing_resource",
-    "network",
-    "upstream"
+    "network"
   ],
   "diagnostics": [
     {
@@ -719,18 +718,6 @@
       "failure_category": "missing_resource",
       "severity": "warning",
       "recommended_action": "Confirm the resource URL, release tag, or asset name."
-    },
-    {
-      "name": "DC Timeline",
-      "type": "manifest",
-      "ok": false,
-      "http_status": 503,
-      "error": "HTTP 503: Service Unavailable",
-      "url": "https://dc-timeline-stremio.onrender.com/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
     },
     {
       "name": "Watch Atlas",
@@ -1214,14 +1201,15 @@
     {
       "name": "DC Timeline",
       "type": "manifest",
-      "ok": false,
-      "http_status": 503,
-      "error": "HTTP 503: Service Unavailable",
+      "ok": true,
+      "http_status": 200,
+      "version": "3.2.0",
+      "manifest_id": "community.dc.timeline.catalog",
       "url": "https://dc-timeline-stremio.onrender.com/manifest.json",
-      "failure_code": "upstream_server_error",
-      "failure_category": "upstream",
-      "severity": "warning",
-      "recommended_action": "Retry later and check the upstream service status."
+      "failure_code": "healthy",
+      "failure_category": "healthy",
+      "severity": "info",
+      "recommended_action": "No action required."
     },
     {
       "name": "Christmas Movies",
@@ -2069,25 +2057,25 @@
   "change_summary": {
     "count": 1,
     "by_type": {
-      "version": 1
+      "status": 1
     },
     "events": [
       {
-        "date": "2026-12-31T19:57:21.169917+00:00",
-        "type": "version",
-        "title": "تحديث إصدار Pictorium",
-        "detail": "من 2.1.0 إلى 2.1.1.",
-        "source": "Pictorium",
-        "source_url": "https://pictorium.elfhosted.com/c/eyJnbG9iYWxCYWRnZXMiOnRydWUsInJhbmtpbmdCYWRnZXMiOnRydWUsImJhZGdlU3R5bGUiOiJzaGFkb3ciLCJyYW5raW5nQmFkZ2VTdHlsZSI6ImRlZmF1bHQiLCJibHVyRW5hYmxlZCI6dHJ1ZSwiYmx1ckludGVuc2l0eSI6MjAsImJsdXJGYWRlIjo1MCwiYmx1ckRhcmtuZXNzIjozMCwiZ3JhZGllbnRIZWlnaHQiOjMwLCJuZXR3b3JrTG9nbyI6dHJ1ZSwiYXV0b1JvdGF0ZUNsZWFuIjpmYWxzZSwiY3VzdG9tQ2F0YWxvZ3MiOltdLCJzdHJlYW1pbmdTZWxlY3Rpb25zIjpbXSwicmFua2luZ1NvdXJjZU1vdmllIjoiIiwicmFua2luZ1NvdXJjZVNlcmllcyI6IiIsImRpc2FibGVkQ29udGVudFRhZ3MiOltdLCJkaXNhYmxlZE5ldHdvcmtzIjpbXX0.3vwp6MkTYSzNqyRgzkNTqwXZ_XxVgn2KpzTLIhMEsyk/manifest.json",
-        "old_version": "2.1.0",
-        "new_version": "2.1.1"
+        "date": "2027-01-01T01:21:54.875138+00:00",
+        "type": "status",
+        "title": "تغيرت حالة DC Timeline",
+        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
+        "source": "DC Timeline",
+        "source_url": "https://dc-timeline-stremio.onrender.com/manifest.json",
+        "old_status": "unavailable",
+        "new_status": "available"
       }
     ]
   },
   "change_count": 1,
   "proactive_monitoring": {
     "status": "critical",
-    "alert_count": 4,
+    "alert_count": 3,
     "alerts": [
       {
         "severity": "medium",
@@ -2105,34 +2093,27 @@
       },
       {
         "severity": "medium",
-        "code": "upstream_server_error",
-        "resource": "DC Timeline",
-        "message": "HTTP 503: Service Unavailable",
-        "recommended_action": "Retry later and check the upstream service status."
-      },
-      {
-        "severity": "medium",
         "code": "dns_failure",
         "resource": "Watch Atlas",
         "message": "<urlopen error [Errno -2] Name or service not known>",
         "recommended_action": "Check DNS resolution and network connectivity."
       }
     ],
-    "summary": "4 warning(s) detected; 1 high-priority."
+    "summary": "3 warning(s) detected; 1 high-priority."
   },
   "risk_forecast": {
     "status": "attention",
     "integrity": {
       "input_result_count": 96,
-      "evaluated_failure_count": 4,
+      "evaluated_failure_count": 3,
       "ignored_malformed_result_count": 0,
       "duplicate_failure_count": 0,
       "history_window_size": 100,
       "history_evidence_deduplicated": true
     },
     "overall_level": "high",
-    "risk_count": 4,
-    "high_risk_count": 4,
+    "risk_count": 3,
+    "high_risk_count": 3,
     "medium_risk_count": 0,
     "risks": [
       {
@@ -2184,30 +2165,6 @@
         "trend_basis": "Score compared with the immediately previous saved risk forecast."
       },
       {
-        "resource": "DC Timeline",
-        "score": 75,
-        "level": "high",
-        "score_breakdown": {
-          "current_failure": 45,
-          "consecutive_failure": 25,
-          "outage_history": 5
-        },
-        "signals": [
-          "current_check_failed",
-          "consecutive_failure",
-          "recurring_outage_history"
-        ],
-        "confidence": "high",
-        "confidence_basis": "Number of distinct evidence signals; not predictive accuracy.",
-        "confidence_details": "High confidence from 3 distinct signal(s): current_check_failed, consecutive_failure, recurring_outage_history.",
-        "evidence_count": 1,
-        "recommended_action": "Retry later and check the upstream service status.",
-        "previous_score": 75,
-        "score_delta": 0,
-        "trend": "stable",
-        "trend_basis": "Score compared with the immediately previous saved risk forecast."
-      },
-      {
         "resource": "Watch Atlas",
         "score": 75,
         "level": "high",
@@ -2234,15 +2191,17 @@
     ],
     "trend_summary": {
       "status": "stable",
-      "previous_total_score": 300,
-      "current_total_score": 300,
+      "previous_total_score": 225,
+      "current_total_score": 225,
       "total_score_delta": 0,
       "new_count": 0,
       "worsening_count": 0,
       "improving_count": 0,
-      "stable_count": 4,
+      "stable_count": 3,
       "baseline_count": 0,
-      "resolved_resources": [],
+      "resolved_resources": [
+        "DC Timeline"
+      ],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
