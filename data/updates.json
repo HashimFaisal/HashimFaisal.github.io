@@ -103,20 +103,5 @@
     "url": "https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.1.0",
     "publishedAt": "2026-12-31T12:05:17.244389Z",
     "expiresAt": "2027-01-01T12:05:17.244389Z"
-  },
-  {
-    "id": "addon:CinemaBox:version:2.10.1",
-    "type": "addon",
-    "title": {
-      "ar": "تحديث CinemaBox إلى الإصدار 2.10.1",
-      "en": "CinemaBox updated to version 2.10.1"
-    },
-    "description": {
-      "ar": "تم تحديث الإصدار من 2.10.0 إلى 2.10.1.",
-      "en": "Updated from version 2.10.0 to 2.10.1."
-    },
-    "url": "https://raw.githubusercontent.com/HashimFaisal/CinemaBox2/main/manifest.json",
-    "publishedAt": "2026-12-31T03:54:00.396436Z",
-    "expiresAt": "2027-01-01T03:54:00.396436Z"
   }
 ]
