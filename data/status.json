@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T17:17:07.134051+00:00",
+  "checked_at": "2027-01-01T22:51:47.891349+00:00",
   "ok": false,
   "passed": 93,
   "total": 96,
@@ -2055,34 +2055,11 @@
     }
   ],
   "change_summary": {
-    "count": 2,
-    "by_type": {
-      "version": 2
-    },
-    "events": [
-      {
-        "date": "2027-01-01T17:17:07.135127+00:00",
-        "type": "version",
-        "title": "تحديث إصدار Animes' season",
-        "detail": "من 1.21.1 إلى 1.22.1.",
-        "source": "Animes' season",
-        "source_url": "https://victorgveloso.github.io/animes-season-addon/manifest.json",
-        "old_version": "1.21.1",
-        "new_version": "1.22.1"
-      },
-      {
-        "date": "2027-01-01T17:17:07.135127+00:00",
-        "type": "version",
-        "title": "تحديث إصدار SubSync",
-        "detail": "من 0.2.0 إلى 0.2.1.",
-        "source": "SubSync",
-        "source_url": "https://aa70b04b669d-subsync.baby-beamup.club/manifest.json",
-        "old_version": "0.2.0",
-        "new_version": "0.2.1"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 2,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "critical",
     "alert_count": 3,
