@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T01:21:54.874273+00:00",
+  "checked_at": "2027-01-01T08:53:42.161883+00:00",
   "ok": false,
   "passed": 93,
   "total": 96,
@@ -2055,24 +2055,11 @@
     }
   ],
   "change_summary": {
-    "count": 1,
-    "by_type": {
-      "status": 1
-    },
-    "events": [
-      {
-        "date": "2027-01-01T01:21:54.875138+00:00",
-        "type": "status",
-        "title": "تغيرت حالة DC Timeline",
-        "detail": "الحالة السابقة: متعطل. الحالة الجديدة: متاح.",
-        "source": "DC Timeline",
-        "source_url": "https://dc-timeline-stremio.onrender.com/manifest.json",
-        "old_status": "unavailable",
-        "new_status": "available"
-      }
-    ]
+    "count": 0,
+    "by_type": {},
+    "events": []
   },
-  "change_count": 1,
+  "change_count": 0,
   "proactive_monitoring": {
     "status": "critical",
     "alert_count": 3,
@@ -2199,9 +2186,7 @@
       "improving_count": 0,
       "stable_count": 3,
       "baseline_count": 0,
-      "resolved_resources": [
-        "DC Timeline"
-      ],
+      "resolved_resources": [],
       "basis": "Comparison of risks with valid numeric prior scores only; resolved and incomparable risks are excluded from trend totals. Not a statistical prediction."
     },
     "note": "Evidence-based risk indicators, not certainty or a statistical prediction."
