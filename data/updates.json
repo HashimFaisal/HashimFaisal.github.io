@@ -28,20 +28,5 @@
     "url": "https://aa70b04b669d-subsync.baby-beamup.club/manifest.json",
     "publishedAt": "2027-01-01T17:17:07.135127Z",
     "expiresAt": "2027-01-02T17:17:07.135127Z"
-  },
-  {
-    "id": "addon:DC Timeline:status:unavailable-to-available:2027-01-01T01:21:54.875138+00:00",
-    "type": "addon",
-    "title": {
-      "ar": "عاد المصدر للعمل: DC Timeline",
-      "en": "Source is back online: DC Timeline"
-    },
-    "description": {
-      "ar": "عاد DC Timeline للاستجابة بنجاح بعد أن كان متعطلاً.",
-      "en": "DC Timeline is responding successfully again after an outage."
-    },
-    "url": "https://dc-timeline-stremio.onrender.com/manifest.json",
-    "publishedAt": "2027-01-01T01:21:54.875138Z",
-    "expiresAt": "2027-01-02T01:21:54.875138Z"
   }
 ]
